@@ -1,0 +1,1397 @@
+{
+  "signal_records": [
+    {
+      "signal_index": 140,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 1.0
+    },
+    {
+      "signal_index": 141,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9983862595990336
+    },
+    {
+      "signal_index": 142,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9979942581352409
+    },
+    {
+      "signal_index": 143,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9937987523292764
+    },
+    {
+      "signal_index": 144,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9841663200748078
+    },
+    {
+      "signal_index": 145,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9832716979625316
+    },
+    {
+      "signal_index": 146,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9834726535934815
+    },
+    {
+      "signal_index": 147,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9841466613728754
+    },
+    {
+      "signal_index": 148,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9920571603973404
+    },
+    {
+      "signal_index": 149,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9914077341261756
+    },
+    {
+      "signal_index": 150,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9989845026892601
+    },
+    {
+      "signal_index": 151,
+      "priority_global": [
+        1,
+        3,
+        4
+      ],
+      "signal_nav": 0.9996669511613202
+    }
+  ],
+  "opening_records": [
+    {
+      "open_index": 141,
+      "date": "20240717",
+      "nav_before": 1.0,
+      "nav_after": 0.9990009990009991,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.0031533705599485597,
+          "value": 0.33300033300033305,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 141
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033852445332425265,
+          "value": 0.33300033300033305,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 141
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0033387642425064725,
+          "value": 0.33300033300033305,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 141
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "BUY",
+          "value": 0.33300033300033305,
+          "cost": 0.00033300033300033305,
+          "adjusted_units": 0.0031533705599485597,
+          "original_share_equivalent": 0.0031533705599485597,
+          "raw_open": 105.60139592530642,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.33300033300033305,
+          "cost": 0.00033300033300033305,
+          "adjusted_units": 0.0033852445332425265,
+          "original_share_equivalent": 0.0033852445332425265,
+          "raw_open": 98.36817687181127,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.33300033300033305,
+          "cost": 0.00033300033300033305,
+          "adjusted_units": 0.0033387642425064725,
+          "original_share_equivalent": 0.0033387642425064725,
+          "raw_open": 99.73760014583824,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 0.0009990009990009992,
+      "turnover": 0.9990009990009991,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 140
+    },
+    {
+      "open_index": 142,
+      "date": "20240718",
+      "nav_before": 0.9985046245316345,
+      "nav_after": 0.9985022685113165,
+      "cash": 5.4969050145015075e-17,
+      "cash_weight": 5.5051502513829375e-17,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.003156266117096984,
+          "value": 0.3328340895037722,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 142
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.003394131702416451,
+          "value": 0.3328340895037722,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 142
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0033269771922382007,
+          "value": 0.3328340895037722,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 142
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 4,
+          "side": "SELL",
+          "value": 0.0011791881691067818,
+          "cost": 1.1791881691067819e-06,
+          "adjusted_units": 1.1787050268271642e-05,
+          "original_share_equivalent": 1.1787050268271642e-05,
+          "raw_open": 100.04098924401113,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 1,
+          "side": "BUY",
+          "value": 0.0003053418474068259,
+          "cost": 3.0534184740682594e-07,
+          "adjusted_units": 2.895557148424364e-06,
+          "original_share_equivalent": 2.895557148424364e-06,
+          "raw_open": 105.45184631323184,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.0008714903013820052,
+          "cost": 8.714903013820052e-07,
+          "adjusted_units": 8.887169173924437e-06,
+          "original_share_equivalent": 8.887169173924437e-06,
+          "raw_open": 98.06163068652023,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 2.3560203178956127e-06,
+      "turnover": 0.002356020317895613,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 141
+    },
+    {
+      "open_index": 143,
+      "date": "20240719",
+      "nav_before": 0.9938995050971986,
+      "nav_after": 0.9938949334975702,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.0031361513843765885,
+          "value": 0.33129831116585673,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 143
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033924605969956486,
+          "value": 0.33129831116585673,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 143
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0033500679441121096,
+          "value": 0.33129831116585673,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 143
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "SELL",
+          "value": 0.00212489008439376,
+          "cost": 2.12489008439376e-06,
+          "adjusted_units": 2.0114732720395345e-05,
+          "original_share_equivalent": 2.0114732720395345e-05,
+          "raw_open": 105.63849462634056,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "SELL",
+          "value": 0.0001631955295758325,
+          "cost": 1.631955295758325e-07,
+          "adjusted_units": 1.671105420802117e-06,
+          "original_share_equivalent": 1.671105420802117e-06,
+          "raw_open": 97.6572318803801,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.0022835140143414034,
+          "cost": 2.2835140143414035e-06,
+          "adjusted_units": 2.3090751873909006e-05,
+          "original_share_equivalent": 2.3090751873909006e-05,
+          "raw_open": 98.89301252773932,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 4.571599628310996e-06,
+      "turnover": 0.004571599628310996,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 142
+    },
+    {
+      "open_index": 144,
+      "date": "20240722",
+      "nav_before": 0.9841717647279654,
+      "nav_after": 0.9841649006618086,
+      "cash": 9.063930161978817e-17,
+      "cash_weight": 9.209767749168572e-17,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.003144924291189679,
+          "value": 0.3280549668872695,
+          "weight": 0.33333333333333326,
+          "mark_source_index": 144
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033573021764255746,
+          "value": 0.3280549668872695,
+          "weight": 0.33333333333333326,
+          "mark_source_index": 144
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0033759335225001046,
+          "value": 0.3280549668872695,
+          "weight": 0.33333333333333326,
+          "mark_source_index": 144
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 3,
+          "side": "SELL",
+          "value": 0.003435465111515268,
+          "cost": 3.435465111515268e-06,
+          "adjusted_units": 3.515842057007405e-05,
+          "original_share_equivalent": 3.515842057007405e-05,
+          "raw_open": 97.71386358690549,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 1,
+          "side": "BUY",
+          "value": 0.0009151239863344207,
+          "cost": 9.151239863344207e-07,
+          "adjusted_units": 8.772906813090336e-06,
+          "original_share_equivalent": 8.772906813090336e-06,
+          "raw_open": 104.31251645907543,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.002513477059023883,
+          "cost": 2.513477059023883e-06,
+          "adjusted_units": 2.586557838799478e-05,
+          "original_share_equivalent": 2.586557838799478e-05,
+          "raw_open": 97.17459324978735,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 6.864066156873571e-06,
+      "turnover": 0.006864066156873572,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 143
+    },
+    {
+      "open_index": 145,
+      "date": "20240723",
+      "nav_before": 0.9835732565905438,
+      "nav_after": 0.983570595542145,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.0031322003367536496,
+          "value": 0.327856865180715,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 145
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033600090698239684,
+          "value": 0.32785686518071505,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 145
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0033869362153617732,
+          "value": 0.32785686518071505,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 145
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "SELL",
+          "value": 0.0013318547237060052,
+          "cost": 1.3318547237060052e-06,
+          "adjusted_units": 1.2723954436029513e-05,
+          "original_share_equivalent": 1.2723954436029513e-05,
+          "raw_open": 104.67301894249852,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.0002641283298744912,
+          "cost": 2.641283298744912e-07,
+          "adjusted_units": 2.7068933983937507e-06,
+          "original_share_equivalent": 2.7068933983937507e-06,
+          "raw_open": 97.57618457794565,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.0010650653454327141,
+          "cost": 1.0650653454327141e-06,
+          "adjusted_units": 1.1002692861668474e-05,
+          "original_share_equivalent": 1.1002692861668474e-05,
+          "raw_open": 96.80042502533377,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 2.6610483990132107e-06,
+      "turnover": 0.0026610483990132106,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 144
+    },
+    {
+      "open_index": 146,
+      "date": "20240724",
+      "nav_before": 0.983807826123761,
+      "nav_after": 0.9837976456397699,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.0031472631154314946,
+          "value": 0.32793254854659,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 146
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033086008739338433,
+          "value": 0.32793254854659,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 146
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.003423640058995186,
+          "value": 0.32793254854659,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 146
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 3,
+          "side": "SELL",
+          "value": 0.005095332237637584,
+          "cost": 5.095332237637585e-06,
+          "adjusted_units": 5.140819589012492e-05,
+          "original_share_equivalent": 5.140819589012492e-05,
+          "raw_open": 99.1151731628138,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 1,
+          "side": "BUY",
+          "value": 0.0015694828232820646,
+          "cost": 1.5694828232820645e-06,
+          "adjusted_units": 1.5062778677844945e-05,
+          "original_share_equivalent": 1.5062778677844945e-05,
+          "raw_open": 104.19610198419332,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.0035156689303644795,
+          "cost": 3.5156689303644794e-06,
+          "adjusted_units": 3.670384363341279e-05,
+          "original_share_equivalent": 3.670384363341279e-05,
+          "raw_open": 95.78476209407243,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 1.0180483991284129e-05,
+      "turnover": 0.010180483991284128,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 145
+    },
+    {
+      "open_index": 147,
+      "date": "20240725",
+      "nav_before": 0.9839389518174123,
+      "nav_after": 0.9839314515847396,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.0031335777924283723,
+          "value": 0.32797715052824655,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 147
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.00334683052746901,
+          "value": 0.32797715052824655,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 147
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0033995771834052957,
+          "value": 0.3279771505282465,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 147
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "SELL",
+          "value": 0.0014323797077794298,
+          "cost": 1.4323797077794298e-06,
+          "adjusted_units": 1.3685323003122133e-05,
+          "original_share_equivalent": 1.3685323003122133e-05,
+          "raw_open": 104.66539280458711,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "SELL",
+          "value": 0.002321486744884693,
+          "cost": 2.321486744884693e-06,
+          "adjusted_units": 2.4062875589890036e-05,
+          "original_share_equivalent": 2.4062875589890036e-05,
+          "raw_open": 96.47586533091085,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.0037463662199914705,
+          "cost": 3.7463662199914705e-06,
+          "adjusted_units": 3.8229653535166864e-05,
+          "original_share_equivalent": 3.8229653535166864e-05,
+          "raw_open": 97.9963424608399,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 7.500232672655593e-06,
+      "turnover": 0.0075002326726555935,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 146
+    },
+    {
+      "open_index": 148,
+      "date": "20240726",
+      "nav_before": 0.9920120242735788,
+      "nav_after": 0.992009018911759,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.0031193880053541866,
+          "value": 0.33066967297058636,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 148
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033523545006763603,
+          "value": 0.3306696729705863,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 148
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0034094373551324365,
+          "value": 0.3306696729705863,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 148
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "SELL",
+          "value": 0.001504183590912589,
+          "cost": 1.504183590912589e-06,
+          "adjusted_units": 1.4189787074185941e-05,
+          "original_share_equivalent": 1.4189787074185941e-05,
+          "raw_open": 106.00466258221728,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.0005448738829990085,
+          "cost": 5.448738829990085e-07,
+          "adjusted_units": 5.523973207350078e-06,
+          "original_share_equivalent": 5.523973207350078e-06,
+          "raw_open": 98.63803869903121,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.0009563043460937282,
+          "cost": 9.563043460937282e-07,
+          "adjusted_units": 9.860171727140756e-06,
+          "original_share_equivalent": 9.860171727140756e-06,
+          "raw_open": 96.98658122367576,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 3.0053618200053253e-06,
+      "turnover": 0.0030053618200053256,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 147
+    },
+    {
+      "open_index": 149,
+      "date": "20240729",
+      "nav_before": 0.9917232283326689,
+      "nav_after": 0.991717228575626,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.003117479704055202,
+          "value": 0.33057240952520867,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 149
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.003324192785876271,
+          "value": 0.33057240952520867,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 149
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0034406291537589775,
+          "value": 0.3305724095252087,
+          "weight": 0.33333333333333337,
+          "mark_source_index": 149
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "SELL",
+          "value": 0.00020235312444372155,
+          "cost": 2.0235312444372156e-07,
+          "adjusted_units": 1.908301298984702e-06,
+          "original_share_equivalent": 1.908301298984702e-06,
+          "raw_open": 106.0383517798694,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "SELL",
+          "value": 0.0028005252756040933,
+          "cost": 2.8005252756040933e-06,
+          "adjusted_units": 2.81617148000894e-05,
+          "original_share_equivalent": 2.81617148000894e-05,
+          "raw_open": 99.44441577809044,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.0029968786430050187,
+          "cost": 2.996878643005019e-06,
+          "adjusted_units": 3.119179862654087e-05,
+          "original_share_equivalent": 3.119179862654087e-05,
+          "raw_open": 96.07905843733542,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 5.9997570430528335e-06,
+      "turnover": 0.0059997570430528335,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 148
+    },
+    {
+      "open_index": 150,
+      "date": "20240730",
+      "nav_before": 1.0003501768840093,
+      "nav_after": 1.0003482906308445,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.003117539725091994,
+          "value": 0.3334494302102815,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 150
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033335477661608497,
+          "value": 0.3334494302102815,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 150
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0034309154668463264,
+          "value": 0.3334494302102815,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 150
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 4,
+          "side": "SELL",
+          "value": 0.0009440697089636574,
+          "cost": 9.440697089636574e-07,
+          "adjusted_units": 9.713686912650933e-06,
+          "original_share_equivalent": 9.713686912650933e-06,
+          "raw_open": 97.18963741091117,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 1,
+          "side": "BUY",
+          "value": 6.419799676637972e-06,
+          "cost": 6.4197996766379715e-09,
+          "adjusted_units": 6.002103679238649e-08,
+          "original_share_equivalent": 6.002103679238649e-08,
+          "raw_open": 106.95915998325951,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.000935763656122357,
+          "cost": 9.357636561223571e-07,
+          "adjusted_units": 9.354980284578725e-06,
+          "original_share_equivalent": 9.354980284578725e-06,
+          "raw_open": 100.02839425166106,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 1.8862531647626524e-06,
+      "turnover": 0.0018862531647626524,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 149
+    },
+    {
+      "open_index": 151,
+      "date": "20240731",
+      "nav_before": 1.0001214342047164,
+      "nav_after": 1.0001179433414293,
+      "cash": 7.806255641895632e-18,
+      "cash_weight": 7.805335054598317e-18,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.003121996274591483,
+          "value": 0.3333726477804764,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 151
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.003346273556923376,
+          "value": 0.3333726477804764,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 151
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.003413028083271602,
+          "value": 0.3333726477804764,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 151
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 4,
+          "side": "SELL",
+          "value": 0.0017471770752190419,
+          "cost": 1.7471770752190418e-06,
+          "adjusted_units": 1.7887383574724558e-05,
+          "original_share_equivalent": 1.7887383574724558e-05,
+          "raw_open": 97.67650298995424,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 1,
+          "side": "BUY",
+          "value": 0.0004758787570314227,
+          "cost": 4.758787570314227e-07,
+          "adjusted_units": 4.4565494994887665e-06,
+          "original_share_equivalent": 4.4565494994887665e-06,
+          "raw_open": 106.78188519750833,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.0012678074549004603,
+          "cost": 1.2678074549004603e-06,
+          "adjusted_units": 1.2725790762526346e-05,
+          "original_share_equivalent": 1.2725790762526346e-05,
+          "raw_open": 99.62504323375917,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 3.4908632871509246e-06,
+      "turnover": 0.003490863287150925,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 150
+    },
+    {
+      "open_index": 152,
+      "date": "20240801",
+      "nav_before": 1.0171304638119807,
+      "nav_after": 1.0171266190087844,
+      "cash": 0.0,
+      "cash_weight": 0.0,
+      "holdings": [
+        {
+          "asset_index": 1,
+          "asset": "ASSET_B",
+          "units": 0.003104376561733587,
+          "value": 0.3390422063362615,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 152
+        },
+        {
+          "asset_index": 3,
+          "asset": "ASSET_D",
+          "units": 0.0033511485893565353,
+          "value": 0.3390422063362615,
+          "weight": 0.3333333333333333,
+          "mark_source_index": 152
+        },
+        {
+          "asset_index": 4,
+          "asset": "ASSET_E",
+          "units": 0.0034274566143079658,
+          "value": 0.3390422063362614,
+          "weight": 0.33333333333333326,
+          "mark_source_index": 152
+        }
+      ],
+      "planned_priority": [
+        1,
+        3,
+        4
+      ],
+      "actual_new_target_names": [
+        1,
+        3,
+        4
+      ],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "SELL",
+          "value": 0.00192432399986181,
+          "cost": 1.92432399986181e-06,
+          "adjusted_units": 1.7619712857895924e-05,
+          "original_share_equivalent": 1.7619712857895924e-05,
+          "raw_open": 109.21426560021735,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "BUY",
+          "value": 0.0004932164922046844,
+          "cost": 4.932164922046845e-07,
+          "adjusted_units": 4.875032433159137e-06,
+          "original_share_equivalent": 4.875032433159137e-06,
+          "raw_open": 101.17194069313472,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "BUY",
+          "value": 0.0014272627044610298,
+          "cost": 1.4272627044610298e-06,
+          "adjusted_units": 1.4428531036363872e-05,
+          "original_share_equivalent": 1.4428531036363872e-05,
+          "raw_open": 98.91947425998771,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 3.844803196527525e-06,
+      "turnover": 0.0038448031965275242,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": 151
+    },
+    {
+      "open_index": 153,
+      "date": "20240802",
+      "nav_before": 1.0167782372067384,
+      "nav_after": 1.0157614589695316,
+      "cash": 1.0157614589695316,
+      "cash_weight": 1.0,
+      "holdings": [],
+      "planned_priority": [],
+      "actual_new_target_names": [],
+      "trades": [
+        {
+          "asset_index": 1,
+          "side": "SELL",
+          "value": 0.3400758344631029,
+          "cost": 0.0003400758344631029,
+          "adjusted_units": 0.003104376561733587,
+          "original_share_equivalent": 0.003104376561733587,
+          "raw_open": 109.54722395958088,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 3,
+          "side": "SELL",
+          "value": 0.3372483031001556,
+          "cost": 0.0003372483031001556,
+          "adjusted_units": 0.0033511485893565353,
+          "original_share_equivalent": 0.0033511485893565353,
+          "raw_open": 100.63663072752966,
+          "adjustment_factor": 1.0
+        },
+        {
+          "asset_index": 4,
+          "side": "SELL",
+          "value": 0.3394540996434799,
+          "cost": 0.0003394540996434799,
+          "adjusted_units": 0.003427456614307966,
+          "original_share_equivalent": 0.003427456614307966,
+          "raw_open": 99.0396488832051,
+          "adjustment_factor": 1.0
+        }
+      ],
+      "cost": 0.0010167782372067385,
+      "turnover": 1.0167782372067384,
+      "delayed_exits": [],
+      "pending_exit_names": [],
+      "blocked_entry_names": [],
+      "locked_names": [],
+      "stale_mark_names": [],
+      "signal_index": null,
+      "purpose": "COMMON_TERMINAL_EXIT"
+    }
+  ],
+  "interval_records": [
+    {
+      "signal_index": 140,
+      "signal_date": "20240716",
+      "entry_date": "20240717",
+      "exit_date": "20240718",
+      "net_return": -0.0014977314886834847,
+      "net_loss": 0.0014977314886834847,
+      "gross_return": -0.0004963744693646799,
+      "cost_fraction": 0.0010013570193188948,
+      "cost_value": 0.0010013570193188948,
+      "turnover_fraction": 1.0013570193188948,
+      "turnover_value": 1.0013570193188948,
+      "nav_denominator": 1.0,
+      "nav_end": 0.9985022685113165,
+      "open_to_open_after_entry_return": -0.0004992292201723147
+    },
+    {
+      "signal_index": 141,
+      "signal_date": "20240717",
+      "entry_date": "20240718",
+      "exit_date": "20240719",
+      "net_return": -0.004614245915150028,
+      "net_loss": 0.004614245915150028,
+      "gross_return": -0.004609667458222456,
+      "cost_fraction": 4.578456927420775e-06,
+      "cost_value": 4.571599628310996e-06,
+      "turnover_fraction": 0.0045784569274207754,
+      "turnover_value": 0.004571599628310996,
+      "nav_denominator": 0.9985022685113165,
+      "nav_end": 0.9938949334975702,
+      "open_to_open_after_entry_return": -0.004614245915150028
+    },
+    {
+      "signal_index": 142,
+      "signal_date": "20240718",
+      "entry_date": "20240719",
+      "exit_date": "20240722",
+      "net_return": -0.009789800217132716,
+      "net_loss": 0.009789800217132716,
+      "gross_return": -0.009782893987987658,
+      "cost_fraction": 6.906229145085336e-06,
+      "cost_value": 6.864066156873571e-06,
+      "turnover_fraction": 0.006906229145085337,
+      "turnover_value": 0.006864066156873572,
+      "nav_denominator": 0.9938949334975702,
+      "nav_end": 0.9841649006618086,
+      "open_to_open_after_entry_return": -0.009789800217132716
+    },
+    {
+      "signal_index": 143,
+      "signal_date": "20240719",
+      "entry_date": "20240722",
+      "exit_date": "20240723",
+      "net_return": -0.0006038674202504257,
+      "net_loss": 0.0006038674202504257,
+      "gross_return": -0.0006011635558908054,
+      "cost_fraction": 2.7038643597467964e-06,
+      "cost_value": 2.6610483990132107e-06,
+      "turnover_fraction": 0.0027038643597467964,
+      "turnover_value": 0.0026610483990132106,
+      "nav_denominator": 0.9841649006618086,
+      "nav_end": 0.983570595542145,
+      "open_to_open_after_entry_return": -0.0006038674202504257
+    },
+    {
+      "signal_index": 144,
+      "signal_date": "20240722",
+      "entry_date": "20240723",
+      "exit_date": "20240724",
+      "net_return": 0.00023084270580464583,
+      "net_loss": -0.00023084270580464583,
+      "gross_return": 0.00024119324295710984,
+      "cost_fraction": 1.0350537152518917e-05,
+      "cost_value": 1.0180483991284129e-05,
+      "turnover_fraction": 0.010350537152518916,
+      "turnover_value": 0.010180483991284128,
+      "nav_denominator": 0.983570595542145,
+      "nav_end": 0.9837976456397699,
+      "open_to_open_after_entry_return": 0.00023084270580464583
+    },
+    {
+      "signal_index": 145,
+      "signal_date": "20240723",
+      "entry_date": "20240724",
+      "exit_date": "20240725",
+      "net_return": 0.00013600962104631797,
+      "net_loss": -0.00013600962104631797,
+      "gross_return": 0.00014363337650652355,
+      "cost_fraction": 7.623755460177122e-06,
+      "cost_value": 7.500232672655593e-06,
+      "turnover_fraction": 0.007623755460177122,
+      "turnover_value": 0.0075002326726555935,
+      "nav_denominator": 0.9837976456397699,
+      "nav_end": 0.9839314515847396,
+      "open_to_open_after_entry_return": 0.00013600962104631797
+    },
+    {
+      "signal_index": 146,
+      "signal_date": "20240724",
+      "entry_date": "20240725",
+      "exit_date": "20240726",
+      "net_return": 0.0082094817825058,
+      "net_loss": -0.0082094817825058,
+      "gross_return": 0.00821253622477916,
+      "cost_fraction": 3.0544422735596362e-06,
+      "cost_value": 3.0053618200053253e-06,
+      "turnover_fraction": 0.003054442273559637,
+      "turnover_value": 0.0030053618200053256,
+      "nav_denominator": 0.9839314515847396,
+      "nav_end": 0.992009018911759,
+      "open_to_open_after_entry_return": 0.0082094817825058
+    },
+    {
+      "signal_index": 147,
+      "signal_date": "20240725",
+      "entry_date": "20240726",
+      "exit_date": "20240729",
+      "net_return": -0.00029414080978118484,
+      "net_loss": 0.00029414080978118484,
+      "gross_return": -0.0002880927225879216,
+      "cost_fraction": 6.048087193435611e-06,
+      "cost_value": 5.9997570430528335e-06,
+      "turnover_fraction": 0.00604808719343561,
+      "turnover_value": 0.0059997570430528335,
+      "nav_denominator": 0.992009018911759,
+      "nav_end": 0.991717228575626,
+      "open_to_open_after_entry_return": -0.00029414080978118484
+    },
+    {
+      "signal_index": 148,
+      "signal_date": "20240726",
+      "entry_date": "20240729",
+      "exit_date": "20240730",
+      "net_return": 0.008703148242785952,
+      "net_loss": -0.008703148242785952,
+      "gross_return": 0.008705050249840354,
+      "cost_fraction": 1.9020070544421435e-06,
+      "cost_value": 1.8862531647626524e-06,
+      "turnover_fraction": 0.0019020070544421433,
+      "turnover_value": 0.0018862531647626524,
+      "nav_denominator": 0.991717228575626,
+      "nav_end": 1.0003482906308445,
+      "open_to_open_after_entry_return": 0.008703148242785952
+    },
+    {
+      "signal_index": 149,
+      "signal_date": "20240729",
+      "entry_date": "20240730",
+      "exit_date": "20240731",
+      "net_return": -0.00023026708954532182,
+      "net_loss": 0.00023026708954532182,
+      "gross_return": -0.00022677744166985428,
+      "cost_fraction": 3.4896478754909447e-06,
+      "cost_value": 3.4908632871509246e-06,
+      "turnover_fraction": 0.0034896478754909447,
+      "turnover_value": 0.003490863287150925,
+      "nav_denominator": 1.0003482906308445,
+      "nav_end": 1.0001179433414293,
+      "open_to_open_after_entry_return": -0.00023026708954532182
+    },
+    {
+      "signal_index": 150,
+      "signal_date": "20240730",
+      "entry_date": "20240731",
+      "exit_date": "20240801",
+      "net_return": 0.0170066698438871,
+      "net_loss": -0.0170066698438871,
+      "gross_return": 0.01701051419366792,
+      "cost_fraction": 3.844349781068722e-06,
+      "cost_value": 3.844803196527525e-06,
+      "turnover_fraction": 0.003844349781068722,
+      "turnover_value": 0.0038448031965275242,
+      "nav_denominator": 1.0001179433414293,
+      "nav_end": 1.0171266190087844,
+      "open_to_open_after_entry_return": 0.0170066698438871
+    },
+    {
+      "signal_index": 151,
+      "signal_date": "20240731",
+      "entry_date": "20240801",
+      "exit_date": "20240802",
+      "net_return": -0.001342173151050896,
+      "net_loss": 0.001342173151050896,
+      "gross_return": -0.00034251566671758207,
+      "cost_fraction": 0.0009996574843332824,
+      "cost_value": 0.0010167782372067385,
+      "turnover_fraction": 0.9996574843332824,
+      "turnover_value": 1.0167782372067384,
+      "nav_denominator": 1.0171266190087844,
+      "nav_end": 1.0157614589695316,
+      "open_to_open_after_entry_return": -0.001342173151050896
+    }
+  ],
+  "nav_path": [
+    1.0,
+    0.9990009990009991,
+    0.9985022685113165,
+    0.9938949334975702,
+    0.9841649006618086,
+    0.983570595542145,
+    0.9837976456397699,
+    0.9839314515847396,
+    0.992009018911759,
+    0.991717228575626,
+    1.0003482906308445,
+    1.0001179433414293,
+    1.0171266190087844,
+    1.0157614589695316
+  ],
+  "terminal_positions_at_primary_horizon": [],
+  "liquidation_tail": [],
+  "remaining_positions_after_observed_tail": [],
+  "summary": {
+    "cvar95_net_loss": 0.009789800217132716,
+    "mean_net_return": 0.00132616050870298,
+    "maximum_drawdown": 0.016429404457855012,
+    "terminal_nav": 1.0157614589695316,
+    "primary_cost_value": 0.00206813972588527,
+    "primary_turnover_value": 2.0681397258852705,
+    "delayed_exit_count": 0,
+    "liquidation_tail_cost_value": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "qf.remote-research-campaign.v1",
+  "campaign_id": "e01_e07_remote_20260907T160709Z",
+  "created_at": "2026-09-07T16:07:09.256598+00:00",
+  "source_commit": "cd6e11f8d587567da6a99741d22bba3b42d7d330",
+  "protocol": "04_experiments/protocols/research_revision_20260907/experiment_registry.json",
+  "protocol_sha256": "d9da448b2e77a553994bd17f5b14b4c1001a937956717c30db1f04ae2870c9b5",
+  "stage": "DATA_AND_IMPLEMENTATION_PREPARATION",
+  "remote_root": "/home/admin/.local/share/qf-remote-experiments/campaigns/e01_e07_remote_20260907T160709Z",
+  "remote_checkout": "/home/admin/.local/share/qf-remote-experiments/checkouts/algorithm-experiments-20260908",
+  "code_root": "05_code/experiments/remote_20260908",
+  "local_retention": [
+    "RESULTS",
+    "DERIVED_RESEARCH_OUTPUTS",
+    "CIRCUITS",
+    "INDICES",
+    "COVERAGE",
+    "MANIFESTS",
+    "RECEIPTS"
+  ],
+  "downloaded_source_data_location": "REMOTE_ONLY",
+  "hardware_targets": [
+    "tianyan176",
+    "tianyan-287"
+  ],
+  "logical_preproduction_count": 1000,
+  "target_artifact_count": 2000,
+  "hardware_submission_stage": "PREPRODUCTION",
+  "cpu_slots": 16,
+  "memory_mib": 24576,
+  "incremental_spend_max": 0,
+  "user_authorization": "2026-09-08 Asia/Shanghai: perform parallel remote experiments through classical, SDK simulation, cloud ideal/noisy simulation and prepare thousands of target circuit artifacts; Gitee SSH may synchronize code and results."
+}

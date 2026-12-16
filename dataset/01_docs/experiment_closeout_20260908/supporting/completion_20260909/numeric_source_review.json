@@ -1,0 +1,207 @@
+{
+  "schema_version": "qf.manuscript-numeric-review.v1",
+  "status": "PASS",
+  "observed_at": "2026-09-09T01:16:16.418566+00:00",
+  "reviewed_source_groups": 7,
+  "primary_comparisons": 15,
+  "facts_equal_to_source_json": true,
+  "holm_independently_recomputed": true,
+  "source_sha_verified": true,
+  "rows": [
+    {
+      "experiment": "E02",
+      "comparison": "selected_vs_fixed",
+      "effect": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E02_mapping_v1/result.json",
+      "source_sha256": "9ef2c585bd17b17d576ef48e284306041bc114b9a6d01411da47375f970f41d2"
+    },
+    {
+      "experiment": "E02",
+      "comparison": "selected_vs_classical",
+      "effect": -0.0005830380932203005,
+      "ci95": [
+        -0.0009172197433005078,
+        -0.00027126216354105925
+      ],
+      "p_raw": 0.0014992503748125937,
+      "p_holm": 0.0029985007496251873,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E02_mapping_v1/result.json",
+      "source_sha256": "9ef2c585bd17b17d576ef48e284306041bc114b9a6d01411da47375f970f41d2"
+    },
+    {
+      "experiment": "E03",
+      "comparison": "local_message_vs_validation_classical",
+      "effect": 8.833674153143484e-05,
+      "ci95": [
+        4.093744250579759e-05,
+        0.000148670295146732
+      ],
+      "p_raw": 0.0034982508745627187,
+      "p_holm": 0.010494752623688156,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_v1/report_E03_stats.json",
+      "source_sha256": "83d5d9224ea5bd0e40da0b5b11e9133941705a4c3c3020880858c90efb3e5de3"
+    },
+    {
+      "experiment": "E03",
+      "comparison": "directional_vs_self",
+      "effect": 7.53994397749147e-05,
+      "ci95": [
+        3.54658488056033e-05,
+        0.0001273521894791349
+      ],
+      "p_raw": 0.004497751124437781,
+      "p_holm": 0.010494752623688156,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_v1/report_E03_stats.json",
+      "source_sha256": "83d5d9224ea5bd0e40da0b5b11e9133941705a4c3c3020880858c90efb3e5de3"
+    },
+    {
+      "experiment": "E03",
+      "comparison": "directional_vs_reverse",
+      "effect": 0.00010149815182847535,
+      "ci95": [
+        5.430431968567405e-05,
+        0.00015735732358970948
+      ],
+      "p_raw": 0.0009995002498750624,
+      "p_holm": 0.00399800099950025,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_v1/report_E03_stats.json",
+      "source_sha256": "83d5d9224ea5bd0e40da0b5b11e9133941705a4c3c3020880858c90efb3e5de3"
+    },
+    {
+      "experiment": "E03",
+      "comparison": "directional_vs_random",
+      "effect": -3.575920527831844e-05,
+      "ci95": [
+        -9.941543185763915e-05,
+        3.016431654895348e-05
+      ],
+      "p_raw": 0.2733633183408296,
+      "p_holm": 0.2733633183408296,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_v1/report_E03_stats.json",
+      "source_sha256": "83d5d9224ea5bd0e40da0b5b11e9133941705a4c3c3020880858c90efb3e5de3"
+    },
+    {
+      "experiment": "E04",
+      "comparison": "quantum_mean_vs_classical_mean_cvar",
+      "effect": 0.00941191823706828,
+      "ci95": [
+        0.005976444309053102,
+        0.013364337180900488
+      ],
+      "p_raw": 0.0004997501249375312,
+      "p_holm": 0.0014992503748125937,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E04.json",
+      "source_sha256": "9bf9cf45585b2b79bfaebddef133e734dcc36e91c3919d9cb18df86675808353"
+    },
+    {
+      "experiment": "E04",
+      "comparison": "factor_vs_shrinkage_cvar",
+      "effect": 0.0014133302458495187,
+      "ci95": [
+        -0.00016196260269724493,
+        0.0033556580968002324
+      ],
+      "p_raw": 0.12043978010994502,
+      "p_holm": 0.24087956021989004,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E04.json",
+      "source_sha256": "9bf9cf45585b2b79bfaebddef133e734dcc36e91c3919d9cb18df86675808353"
+    },
+    {
+      "experiment": "E04",
+      "comparison": "quantum_risk_vs_factor_cvar",
+      "effect": -0.001580736433903232,
+      "ci95": [
+        -0.0038498930129836893,
+        0.0002968481668950205
+      ],
+      "p_raw": 0.13793103448275862,
+      "p_holm": 0.24087956021989004,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E04.json",
+      "source_sha256": "9bf9cf45585b2b79bfaebddef133e734dcc36e91c3919d9cb18df86675808353"
+    },
+    {
+      "experiment": "E05",
+      "comparison": "qaoa_vs_uniform",
+      "effect": -0.0016276386630874108,
+      "ci95": [
+        -0.0020506441669383268,
+        -0.0012668678722810342
+      ],
+      "p_raw": 0.0004997501249375312,
+      "p_holm": 0.0009995002498750624,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e05_summary.json",
+      "source_sha256": "63a75b4a34819caedf003de5df4a2ea2db331f3b7f20d781e8b1e6ae7931d79b"
+    },
+    {
+      "experiment": "E05",
+      "comparison": "qaoa_vs_local",
+      "effect": 0.0024316311321353652,
+      "ci95": [
+        0.0019194191522332693,
+        0.0029751967390986307
+      ],
+      "p_raw": 0.0004997501249375312,
+      "p_holm": 0.0009995002498750624,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e05_summary.json",
+      "source_sha256": "63a75b4a34819caedf003de5df4a2ea2db331f3b7f20d781e8b1e6ae7931d79b"
+    },
+    {
+      "experiment": "E06",
+      "comparison": "noise_qas_vs_fixed",
+      "effect": -8.770881877982886e-05,
+      "ci95": [
+        -0.0003046350104760755,
+        0.00016856894455536553
+      ],
+      "p_raw": 0.46776611694152925,
+      "p_holm": 0.46776611694152925,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e06_summary.json",
+      "source_sha256": "ca7f35b715039350d18e89b393f961b419c5cf7d75c34b61b02c7241117c05b0"
+    },
+    {
+      "experiment": "E06",
+      "comparison": "noise_qas_vs_resource",
+      "effect": 0.0002280377589733406,
+      "ci95": [
+        0.00012352463505153978,
+        0.0003344793485535131
+      ],
+      "p_raw": 0.0004997501249375312,
+      "p_holm": 0.0009995002498750624,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e06_summary.json",
+      "source_sha256": "ca7f35b715039350d18e89b393f961b419c5cf7d75c34b61b02c7241117c05b0"
+    },
+    {
+      "experiment": "E07",
+      "comparison": "integrated_vs_classical_cvar",
+      "effect": 0.00941191823706828,
+      "ci95": [
+        0.005976444309053102,
+        0.013364337180900488
+      ],
+      "p_raw": 0.0004997501249375312,
+      "p_holm": 0.0009995002498750624,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E07.json",
+      "source_sha256": "234f0be4672cbb7c25618910e7842149b4d3f15c68652dc581f93e40be540b0c"
+    },
+    {
+      "experiment": "E07",
+      "comparison": "integrated_vs_fixed_map_cvar",
+      "effect": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E07.json",
+      "source_sha256": "234f0be4672cbb7c25618910e7842149b4d3f15c68652dc581f93e40be540b0c"
+    }
+  ]
+}

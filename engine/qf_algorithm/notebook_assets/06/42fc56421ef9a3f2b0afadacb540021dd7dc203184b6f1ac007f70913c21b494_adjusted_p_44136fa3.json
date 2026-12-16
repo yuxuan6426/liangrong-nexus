@@ -1,0 +1,28 @@
+{
+  "title": "实验组内Holm校正p值",
+  "run_id": "notebook_06_20260909T155631_ff8bee673ba44bd283ce7a1a944a8bdd",
+  "result_sha256": "4e301d50dc1497cbba432b95f3ac14ba54692d800755cb76955fc145113f2014",
+  "selection": {},
+  "png": "adjusted_p_44136fa3.png",
+  "svg": "adjusted_p_44136fa3.svg",
+  "png_sha256": "28b34b97662d9030160f4046f5e4f104008aeb79373aebcfe0ffafeef221d04c",
+  "svg_sha256": "ed709e45645bedc75b1ab679e47a0356bff717a9802eb9be704c09edcbd33898",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

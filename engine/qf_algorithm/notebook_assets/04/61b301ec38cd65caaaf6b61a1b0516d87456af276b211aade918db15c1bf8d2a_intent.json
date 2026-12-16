@@ -1,0 +1,19 @@
+{
+  "request": {
+    "topic": "qaoa",
+    "mode": "compute",
+    "seed": 2026090801,
+    "shots": 1024,
+    "data_root": "<WORKSPACE_ROOT>",
+    "run_id": "notebook_04_20260909T162340_41810c08dac74b4c8406f9f3a94213ec",
+    "api_sha256": "0e596689343a62fd8067b327d16be370d2949475b8db1bd23763b0f788a5836c",
+    "implementation_sha256": "868f2e78765ed643ad3307a6dccf73b6f5d399c9be0db01a794f8c5f1c2f98d9",
+    "risk_lambda": 0.1,
+    "cost": 0.001,
+    "qaoa_gamma": 0.6,
+    "qaoa_beta": 0.25,
+    "qaoa_mode": "fixed"
+  },
+  "request_sha256": "fec1c6e59a5763c897002baed51bbccd27bff9e6686eec23ffef340464439536",
+  "state": "RUNNING"
+}

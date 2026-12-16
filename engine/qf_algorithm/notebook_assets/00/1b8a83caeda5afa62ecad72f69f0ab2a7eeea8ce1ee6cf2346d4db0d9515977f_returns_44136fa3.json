@@ -1,0 +1,28 @@
+{
+  "title": "资产收益序列",
+  "run_id": "notebook_00_20260909T152527_2fe5a2c88f664c959fc32e9459dc76d5",
+  "result_sha256": "bc19ff4724e627e2731415f1486e869896bbd03cae2f0fe498e8a06dedab1b87",
+  "selection": {},
+  "png": "returns_44136fa3.png",
+  "svg": "returns_44136fa3.svg",
+  "png_sha256": "533e11ea380ee30d2683eb10ab74c5616b059944313e3ef16af33bf431285586",
+  "svg_sha256": "7a7f08b606f661008950692f0e8d7859a7a8258bbf31129a98e14ff3c4b44125",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "数据区间：2024-01-02至2024-08-16；资产顺序沿用输入记录。",
+  "drawing_implementation_sha256": "438fa2d2fa5861680b62eeb2af32d3f9ed7c2a0dea0761117b844c3be6bde88a",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

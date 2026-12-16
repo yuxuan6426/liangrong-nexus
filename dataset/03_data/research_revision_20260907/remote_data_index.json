@@ -1,0 +1,130 @@
+{
+  "schema_version": "qf.remote-data-index.v1",
+  "observed_at": "2026-09-07T11:33:58.308393+00:00",
+  "remote_summary_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/summary.json",
+  "local_summary_sha256": "159061a386909b5ea9ad22204695df9f2183191788133d67ad1ab1b8f52c1ab2",
+  "probe_script_sha256": "975a6407c89ffb9c1a48f10f2ecaafde74a83f7f91c3fb6721e43dc918b2fdeb",
+  "source_commit": "797e1d6def1f5f62786d3f6afeafb74acdbab825",
+  "raw_files": [
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/01_trade_cal.json",
+      "sha256": "83d58ff718544cba3ffeb88efe3fbbcfd51039391885a25c4801978efae6604d",
+      "bytes": 511,
+      "api": "trade_cal",
+      "params": {
+        "exchange": "SSE",
+        "start_date": "20250101",
+        "end_date": "20250110"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/02_index_weight.json",
+      "sha256": "83357d2ea3086caf51637b7249199e7478b1cf2b77221237d5f5f8e61a5d349c",
+      "bytes": 13057,
+      "api": "index_weight",
+      "params": {
+        "index_code": "399300.SZ",
+        "start_date": "20160101",
+        "end_date": "20160131"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/03_index_weight.json",
+      "sha256": "d30413d7b80b5cfd018103f42f690cab4bc50948626005b97277e4b5c4d00921",
+      "bytes": 13061,
+      "api": "index_weight",
+      "params": {
+        "index_code": "399300.SZ",
+        "start_date": "20250101",
+        "end_date": "20250131"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/04_daily.json",
+      "sha256": "8cf7cc6198e11da2a917210d4f105e97a29948f012425fff9e57021dc388dfd4",
+      "bytes": 1570,
+      "api": "daily",
+      "params": {
+        "ts_code": "600000.SH",
+        "start_date": "20250101",
+        "end_date": "20250131"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/05_adj_factor.json",
+      "sha256": "37673e344b110959598f203d1caa684fce3dca193ebd02bf20583a3f6bf3347c",
+      "bytes": 773,
+      "api": "adj_factor",
+      "params": {
+        "ts_code": "600000.SH",
+        "start_date": "20250101",
+        "end_date": "20250131"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/06_daily_basic.json",
+      "sha256": "1c290cf49c0015930892bfe049224b719de52d97718b3576333ed0df59961688",
+      "bytes": 1275,
+      "api": "daily_basic",
+      "params": {
+        "ts_code": "600000.SH",
+        "start_date": "20250101",
+        "end_date": "20250131"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/07_index_daily.json",
+      "sha256": "a3e9b4dd4393e853e822825312a854c2d222e9c4861fa826b2766b8280262e94",
+      "bytes": 987,
+      "api": "index_daily",
+      "params": {
+        "ts_code": "000300.SH",
+        "start_date": "20250101",
+        "end_date": "20250131"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/08_stock_basic.json",
+      "sha256": "653b19ac2e029ff83c3e91b783261d4677b9994c370cb2530eaae5f621f5b067",
+      "bytes": 269,
+      "api": "stock_basic",
+      "params": {
+        "ts_code": "600000.SH",
+        "list_status": "L"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/09_suspend_d.json",
+      "sha256": "ad73b1ea622868b318aff2474d4e7161c482444444d6d3b5cf878cf4f85280e0",
+      "bytes": 776,
+      "api": "suspend_d",
+      "params": {
+        "trade_date": "20250102"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/10_stk_limit.json",
+      "sha256": "5adc4c1bd0e4bcdb9e3c010e87bd17374bb381af147c15dc2178363bfe3367f0",
+      "bytes": 952,
+      "api": "stk_limit",
+      "params": {
+        "ts_code": "600000.SH",
+        "start_date": "20250101",
+        "end_date": "20250131"
+      }
+    },
+    {
+      "remote_path": "/home/admin/.local/share/qf-remote-experiments/research_revision_20260907/data_probe/11_fina_indicator.json",
+      "sha256": "ee9c54e0fa7210767053829259df56089cd33f7f674207fe2e20cb657d95fdd9",
+      "bytes": 352,
+      "api": "fina_indicator",
+      "params": {
+        "ts_code": "600000.SH",
+        "start_date": "20240101",
+        "end_date": "20241231"
+      }
+    }
+  ],
+  "classification": "INTERFACE_AND_SAMPLED_COVERAGE",
+  "new_formal_experiments": 0
+}

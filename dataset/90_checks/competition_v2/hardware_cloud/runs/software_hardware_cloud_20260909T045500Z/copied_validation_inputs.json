@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/analysis_plan.json",
+      "target_path": "independent/analysis_plan.json",
+      "sha256": "f48919bde62cb2e86ed83a5be5caf4a71dfee546055a08f322daded57bfb57fb",
+      "bytes": 3764,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    },
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/source_manifest.json",
+      "target_path": "independent/source_manifest.json",
+      "sha256": "7c58a770a1570b9268b721aacf3a7c66495bf4d1fb43cba0a7a4f2b5d81cede6",
+      "bytes": 1400560,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    },
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/summary.json",
+      "target_path": "independent/summary.json",
+      "sha256": "4fa722c233722e82649ed91f875eb213e868d7de345c0d42290ff705e1a0b443",
+      "bytes": 24147,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    },
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/per_circuit.csv",
+      "target_path": "independent/per_circuit.csv",
+      "sha256": "031d3ef9c9d87b522b2339a8f7427729c2b3416acc5369c91848b00352a894dc",
+      "bytes": 1107965,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    },
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/terminal_failures.csv",
+      "target_path": "independent/terminal_failures.csv",
+      "sha256": "6834cc4c206241e3a91ea52486dae2e4845d1b19fdb36d4ee86f0bcf2fd942b6",
+      "bytes": 423,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    },
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/analyze_cloud.py",
+      "target_path": "independent/analyze_cloud.py",
+      "sha256": "eb435f9b84b7e72e34818b7abfc5c23951b9a658694153b28ff65244cea3af3b",
+      "bytes": 24314,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    },
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/verify_independently.py",
+      "target_path": "independent/verify_independently.py",
+      "sha256": "ac88554484826b0bc7e299aa1af8e573e149a11cc2d024b45c5802750ab11ab9",
+      "bytes": 10972,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    },
+    {
+      "source_path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/validation_plan_v2.json",
+      "target_path": "independent/validation_plan_v2.json",
+      "sha256": "b02aeb05d975233b179d3dc889b101c97d3bc3a167499b2b53cc8321fc035e43",
+      "bytes": 667,
+      "transform": "BYTE_IDENTICAL_VALIDATION_INPUT"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Keep LF line endings across scripts, skills, and source code
+*.py text eol=lf
+*.sh text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+
+# Preserve exact bytes on all scientific datasets, receipts, and notebooks (overrides rules above!)
+dataset/** -text
+engine/qf_algorithm/notebooks/** -text
+engine/qf_algorithm/notebooks_executed/** -text
+engine/qf_algorithm/notebook_assets/** -text
+docs/** -text

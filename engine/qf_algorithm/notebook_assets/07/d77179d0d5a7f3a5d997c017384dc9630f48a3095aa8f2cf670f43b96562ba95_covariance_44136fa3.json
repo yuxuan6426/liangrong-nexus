@@ -1,0 +1,28 @@
+{
+  "title": "决策时点协方差",
+  "run_id": "notebook_07_20260909T155642_768dc71629be4874a7be42d922b4a3c9",
+  "result_sha256": "ce5e199014e9e5eb564bd485c6d96e85eeec3d9807234c476460d7bd09ec8560",
+  "selection": {},
+  "png": "covariance_44136fa3.png",
+  "svg": "covariance_44136fa3.svg",
+  "png_sha256": "31d57f7ebff6bda642ea6d8905c4c1962dfa5d52487bc1b29ae9572711794122",
+  "svg_sha256": "5e1982f39a585519b0781f1f146284c2ff0d650be2c882fdbbc3cf421620d1d5",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "单位：单期简单收益率方差；图中行列采用同一资产轴。",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

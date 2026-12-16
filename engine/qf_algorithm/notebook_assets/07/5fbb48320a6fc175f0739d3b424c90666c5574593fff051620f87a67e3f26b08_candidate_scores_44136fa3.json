@@ -1,0 +1,28 @@
+{
+  "title": "候选质量与代理预测",
+  "run_id": "notebook_07_20260909T155642_768dc71629be4874a7be42d922b4a3c9",
+  "result_sha256": "ce5e199014e9e5eb564bd485c6d96e85eeec3d9807234c476460d7bd09ec8560",
+  "selection": {},
+  "png": "candidate_scores_44136fa3.png",
+  "svg": "candidate_scores_44136fa3.svg",
+  "png_sha256": "537959ab3a56a12df3c9dc0471737352056ee585a83a7215245b031e3ae7cc3a",
+  "svg_sha256": "81472500311bbf799e1f204ab79608037e75fc94f535f357461cf424d3f0374f",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

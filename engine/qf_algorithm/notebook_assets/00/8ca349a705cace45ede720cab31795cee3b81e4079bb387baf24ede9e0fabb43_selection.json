@@ -1,0 +1,23 @@
+{
+  "origin": "LOCAL_LEARNED_PROXY",
+  "provider_calls": 0,
+  "decision": {
+    "schemaVersion": "qf.qas30.ai-selection-decision.v2",
+    "stage": "LLM_QAS_AUGMENT",
+    "targetStage": "R2_LLM",
+    "selectedBundleId": "learned_top5",
+    "selectedCandidateIds": [
+      "qas_03",
+      "qas_05",
+      "qas_04",
+      "qas_00",
+      "qas_01"
+    ],
+    "reasonCodes": [
+      "LOCAL_OBJECTIVE_QUALITY"
+    ]
+  },
+  "training_candidates": 4,
+  "heldout_candidates": 2,
+  "heldout_mae": 0.00019127451326039248
+}

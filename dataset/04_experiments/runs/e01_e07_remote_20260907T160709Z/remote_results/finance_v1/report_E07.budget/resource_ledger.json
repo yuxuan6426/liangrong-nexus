@@ -1,0 +1,1 @@
+{"active":{},"caps":{"cpu_seconds":10000},"cpu_accounting":"PROCESS_SELF_INCLUDING_THREADS_SINGLE_PROCESS_LEDGER","phase_reservations":{"work":{"cpu_seconds":10000}},"phase_used":{"work":{"cpu_seconds":2.7105871089999996}},"updated_at":"2026-09-07T18:25:41.375106+00:00","used":{"cpu_seconds":2.7113407409999994},"wall_seconds":2.732783813000424}

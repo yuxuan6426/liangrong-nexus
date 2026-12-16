@@ -1,0 +1,28 @@
+{
+  "title": "评价期收益预测：ASSET_A",
+  "run_id": "notebook_00_20260909T152527_2fe5a2c88f664c959fc32e9459dc76d5",
+  "result_sha256": "bc19ff4724e627e2731415f1486e869896bbd03cae2f0fe498e8a06dedab1b87",
+  "selection": {},
+  "png": "prediction_44136fa3.png",
+  "svg": "prediction_44136fa3.svg",
+  "png_sha256": "fb7b40df39fd3c080ed2b5bea3b1cdaae565ba45a1092b71f70cab8bcb841c0f",
+  "svg_sha256": "685f81b6c0a4322fd09c398321f50b537ee23190fbc2ee94a701321f257b80bf",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "438fa2d2fa5861680b62eeb2af32d3f9ed7c2a0dea0761117b844c3be6bde88a",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

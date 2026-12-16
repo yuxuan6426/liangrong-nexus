@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "qf.portfolio-solution.v1",
+  "bit_order": "array q0...q5; string q5...q0",
+  "configuration": {
+    "risk_lambda": 1.0,
+    "cost": 0.001,
+    "k": 3
+  },
+  "chosen_bitvector": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "chosen_basket": [
+    2,
+    4,
+    5
+  ],
+  "chosen_assets": [
+    "000027.SZ",
+    "000100.SZ",
+    "000338.SZ"
+  ],
+  "exhaustive_bitvector": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "exhaustive_basket": [
+    2,
+    4,
+    5
+  ],
+  "exhaustive_assets": [
+    "000027.SZ",
+    "000100.SZ",
+    "000338.SZ"
+  ],
+  "chosen_components": {
+    "expected_return": 0.05947505987072813,
+    "negative_return": -0.05947505987072813,
+    "variance": 0.0024545780335063334,
+    "risk_penalty": 0.0024545780335063334,
+    "turnover": 1.3333333333333333,
+    "transaction_cost": 0.0013333333333333333,
+    "objective": -0.055687148503888464
+  },
+  "exhaustive_components": {
+    "expected_return": 0.05947505987072813,
+    "negative_return": -0.05947505987072813,
+    "variance": 0.0024545780335063334,
+    "risk_penalty": 0.0024545780335063334,
+    "turnover": 1.3333333333333333,
+    "transaction_cost": 0.0013333333333333333,
+    "objective": -0.055687148503888464
+  }
+}

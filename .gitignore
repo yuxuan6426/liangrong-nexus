@@ -1,0 +1,48 @@
+# Secrets & Local Credentials (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+credentials.toml
+passwords.txt
+
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+.conda/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build & Runtime State
+.runtime/
+outputs/
+_exports/
+app/dist/
+app/dist-electron/
+app/dist-server/
+app/dist-companion/
+app/dist-native/
+app/*.tsbuildinfo
+app/release/
+website/dist/
+website/*.tsbuildinfo
+app/.openmausbot/
+app/.mausbot/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+.DS_Store
+Thumbs.db
+app/electron/vendor/electron-updater.cjs
+
+# Keep archived dataset logs tracked in dataset_slim_manifest_sha256.json
+!dataset/**/*.log

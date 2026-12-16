@@ -1,0 +1,1406 @@
+{
+  "development|full__none__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.0
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      1.0
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__correlation__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12234919463495005
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.05247852724530544
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__fevd__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12497376538607279
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.05473215727734175
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__reverse__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.11578871679848024
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.049485179432968894
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__random__2026090501": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12497376538607279
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.05473215727734175
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__random__2026090502": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12497376538607279
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.05473215727734175
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__random__2026090503": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12497376538607279
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.05473215727734175
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__random__2026090504": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12497376538607279
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.05473215727734175
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|full__random__2026090505": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12497376538607279
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.05473215727734175
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__none__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.0
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      1.0
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__correlation__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.12589656773198662
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.06823653006306142
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__fevd__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.1284169252120025
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.06793346083635453
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__reverse__0": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.08554272382404153
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.0709234165903752
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__random__2026090501": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.10531985118690873
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.07597072801480376
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__random__2026090502": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.10830497046123225
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.07890772358238482
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__random__2026090503": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.10589541373954987
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.07485884669850505
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__random__2026090504": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.1062098687633077
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.07474886811929136
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "development|sparse_top2__random__2026090505": {
+    "mean": [
+      0.0016459006450941834,
+      0.006953277391423142,
+      0.09762198789523518,
+      0.11314536143360665,
+      0.16755896704936635,
+      0.1062176702487599
+    ],
+    "scale": [
+      0.030389878526910576,
+      0.05956480312364495,
+      0.1117645088462435,
+      0.09527486026035753,
+      0.12224871745554115,
+      0.07580913235473612
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2021-12-24",
+    "fitLabelEnd": "2021-12-31",
+    "fitRows": 4170,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__none__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.0
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      1.0
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__correlation__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.12870207377684598
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.0565611999714201
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__fevd__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.13444378388263156
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.06479620355470925
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__reverse__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.11847509832149068
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.05071341050210264
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__random__2026090501": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.13444378388263156
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.06479620355470925
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__random__2026090502": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.13444378388263156
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.06479620355470925
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__random__2026090503": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.13444378388263156
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.06479620355470925
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__random__2026090504": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.13444378388263156
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.06479620355470925
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|full__random__2026090505": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.13444378388263156
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.06479620355470925
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__none__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.0
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      1.0
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__correlation__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.13735907988057058
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.07772428548637321
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__fevd__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.1408647669149
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.08020032208148273
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__reverse__0": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.08728661179394803
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.07382464304707066
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__random__2026090501": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.10674665994741377
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.07638493753377194
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__random__2026090502": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.11015459614879808
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.07970728962212212
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__random__2026090503": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.10883991801279716
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.07731406634421385
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__random__2026090504": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.10897401885607352
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.07859428176287221
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  },
+  "final|sparse_top2__random__2026090505": {
+    "mean": [
+      0.00151438674314751,
+      0.006464900041259643,
+      0.10023417639300221,
+      0.11539894809113818,
+      0.17115386701573432,
+      0.10805431931455259
+    ],
+    "scale": [
+      0.03099073102371903,
+      0.060214053538987206,
+      0.11398338386518878,
+      0.09818878532928181,
+      0.13057490340669,
+      0.07643819492015687
+    ],
+    "zeroVariance": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "featureOrder": [
+      "return_5",
+      "return_20",
+      "downside_5",
+      "downside_20",
+      "volatility_20",
+      "graph_downside_20"
+    ],
+    "fitDateStart": "2019-02-20",
+    "fitDateEnd": "2022-12-23",
+    "fitLabelEnd": "2022-12-30",
+    "fitRows": 5622,
+    "fitScope": "6_ASSETS_POOLED_TRAIN_ONLY"
+  }
+}

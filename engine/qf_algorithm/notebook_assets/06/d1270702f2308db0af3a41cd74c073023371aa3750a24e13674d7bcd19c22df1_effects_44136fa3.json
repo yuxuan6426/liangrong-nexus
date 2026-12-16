@@ -1,0 +1,28 @@
+{
+  "title": "十五项主比较的效应与区间",
+  "run_id": "notebook_06_20260909T152613_6152be98e1d642f98c3b81964f04cdc3",
+  "result_sha256": "e9f43024b6bd29b345806eabcee92a4cc6382cdd601e6d1c28b5f33efcd36658",
+  "selection": {},
+  "png": "effects_44136fa3.png",
+  "svg": "effects_44136fa3.svg",
+  "png_sha256": "50b1ed2a49f2bc74ced1123613526832081189c2b78cb2c01b0d899fed48dc06",
+  "svg_sha256": "9720fc6e0c5f002924cb1939681b399c10d812a43baf5ba26f90062ba5923682",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "三个面板分别使用MAE、CVaR95和组合目标的原指标差值及独立横轴。比较序号与上方复算表行顺序一致，比较方向、统计单位和条件沿用该行原实验定义。",
+  "drawing_implementation_sha256": "438fa2d2fa5861680b62eeb2af32d3f9ed7c2a0dea0761117b844c3be6bde88a",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

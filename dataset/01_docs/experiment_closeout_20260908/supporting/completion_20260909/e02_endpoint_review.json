@@ -1,0 +1,19 @@
+{
+  "schema_version": "qf.e02-endpoint-review.v1",
+  "status": "PASS",
+  "observed_at": "2026-09-09T01:24:02.982691+00:00",
+  "source": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E02_mapping_v1/predictions.csv",
+  "source_sha256": "17d5f7e0e566c126fee87b6422a4ee80cc9d49bf3722c73b6c7edf42ff46fdb9",
+  "asset_dates": 3456,
+  "dates": 576,
+  "seeds": 5,
+  "aggregation": "ASSET_MEAN_WITHIN_DATE_DATE_MEAN_WITHIN_SEED_SEED_MEAN",
+  "mae": {
+    "selected": 0.05218022770281881,
+    "fixed": 0.05218022770281881,
+    "classical": 0.05276326579603911
+  },
+  "selected_minus_classical": -0.0005830380932203005,
+  "difference_from_registered_effect": 0.0,
+  "external_calls": 0
+}

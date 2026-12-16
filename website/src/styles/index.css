@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mx-blue: #2b5aed;
+    --mx-blue-hover: #1f4ce0;
+    --mx-blue-border: #5a8af4;
+    --mx-tint: #f4f6fd;
+    --mx-card: #f7f9fe;
+    --mx-stage: #ebf0fc;
+    --mx-ink: #171717;
+    --mx-body: #404040;
+    --mx-muted: #86909c;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: "PingFang SC", "Microsoft YaHei UI", "Hiragino Sans GB", "Inter", system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #ffffff;
+    color: #171717;
+  }
+}
+
+.mx-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mx-hero-bg {
+  background:
+    radial-gradient(52% 62% at 78% 42%, rgba(90, 138, 244, 0.16) 0%, rgba(235, 240, 252, 0) 70%),
+    linear-gradient(118deg, #e7eeff 0%, #f4f7ff 46%, #dde7ff 100%);
+}
+
+.mx-cta-bg {
+  background:
+    linear-gradient(128deg, #edf2ff 0%, #ffffff 48%, #e9f0ff 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

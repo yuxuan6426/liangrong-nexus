@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "qf.hardware-cloud-software-recompute.v2",
+  "run_id": "software_hardware_cloud_20260909T045500Z",
+  "data_epoch": "software_hardware_cloud_20260909T045500Z-data-v1",
+  "created_at": "2026-09-09T04:56:10.808591+00:00",
+  "execution_mode": "LOCAL_OFFLINE_ARCHIVED_COUNTS_RECOMPUTATION",
+  "scientific_status": "LOCAL_VERIFIED",
+  "archive_status": "NEW_SOFTWARE_VALIDATION_ARTIFACTS",
+  "release_status": "NOT_RELEASED",
+  "external_calls": 0,
+  "parent_hardware_run_id": "hardware_matched_reference_20260908_v1",
+  "parent_cloud_run_id": "cloud_matched_completion_20260909_v1",
+  "implementation_sha256": {
+    "05_code/experiments/remote_20260908/hardware_matched_analysis.py": "5b190f5646ea365f88f3e71244630a7efa20e0e6166f1a6ac916e70298233268",
+    "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/analyze_cloud.py": "eb435f9b84b7e72e34818b7abfc5c23951b9a658694153b28ff65244cea3af3b",
+    "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/verify_independently_v2.py": "2490e95926f7a0e3b9a8232f94233915064ba917f14b390bb0d7b4cc52347a08",
+    "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/reproduce.py": "92c80c9f0bf43675f916914d7b9f022a7b35fe10762c50661b7e92c6c1c5613b"
+  },
+  "validation_driver_sha256": "49130482af7ba1e0b24178fbefd637e1e9861a0208ef1f165005f7f45e438550",
+  "original_result_sha256": {
+    "04_experiments/runs/hardware_matched_reference_20260908_v1/hardware_local_comparison/analysis.json": "a8d32de5102586fe8147a6636ee6030fc57834da960cffd3b14401935cfd953b",
+    "04_experiments/runs/hardware_matched_reference_20260908_v1/hardware_local_comparison/per_circuit.csv": "e4502beb78347a5d9496fa8853bc1af7e680d165f676c5cda9202bb3d1e3a72a",
+    "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/summary.json": "4fa722c233722e82649ed91f875eb213e868d7de345c0d42290ff705e1a0b443",
+    "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/per_circuit.csv": "031d3ef9c9d87b522b2339a8f7427729c2b3416acc5369c91848b00352a894dc",
+    "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/independent_validation.json": "230b3285ca3725eb604b8e9f7baf3ffa2a0a00ccc11f0a91517e5fc041807b8e"
+  }
+}

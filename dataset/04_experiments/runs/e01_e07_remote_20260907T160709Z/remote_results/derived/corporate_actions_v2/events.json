@@ -1,0 +1,48 @@
+{
+  "schema_version": "qf.corporate-action-events.v1",
+  "data_epoch": "stock-monthly-300-corporate-actions-20260908-v2",
+  "parent_data_manifest_sha256": "8b6ef9eb0579d6c6cf832e30d9bf165e9844907d9eb3784960d3253da3dc07fb",
+  "created_at": "2026-09-07T18:36:32.926309+00:00",
+  "source": {
+    "source_id": "GTJA_2025_028_HKEX_OFFICIAL_COPY",
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0313/2025031301549_c.pdf",
+    "publication_date": "20250314",
+    "retrieved_at": "2026-09-07T18:36:32.925889+00:00",
+    "bytes": 4868787,
+    "sha256": "7c850d9bb95fbd381d172b6aab0732ce9219c349316660674397b3221828697e",
+    "parts": [
+      {
+        "path": "data/raw/corporate_actions/haitong_exchange_20250317/part_000.pdf.bin",
+        "bytes": 4868787,
+        "sha256": "7c850d9bb95fbd381d172b6aab0732ce9219c349316660674397b3221828697e"
+      }
+    ],
+    "retention": "REMOTE_RAW_ONLY"
+  },
+  "events": [
+    {
+      "event_id": "600837_to_601211_20250317",
+      "event_type": "SHARE_EXCHANGE",
+      "source_asset": "600837.SH",
+      "target_asset": "601211.SH",
+      "ratio_numerator": 62,
+      "ratio_denominator": 100,
+      "record_date": "20250303",
+      "delisting_date": "20250304",
+      "registration_completed_date": "20250313",
+      "announcement_date": "20250314",
+      "known_by": "20250314_CLOSE",
+      "effective_open_date": "20250317",
+      "conversion_availability": "NEW_A_SHARES_LISTING_OPEN",
+      "holdings_basis": "ORDINARY_UNRESTRICTED_A_SHARES",
+      "cash_election": "SHARE_EXCHANGE",
+      "fractional_share_policy": "CONTINUOUS_FRACTIONAL_RESEARCH_POSITION",
+      "source_locations": {
+        "listing": "PDF physical page3, section important contents; physical page4 section2",
+        "record_date_and_ratio": "PDF physical page5 section3(2)",
+        "announcement_date": "PDF physical page2 signature"
+      }
+    }
+  ],
+  "execution_scope": "Corporate-action quantities become tradable at listed availability; prior valuation retains the frozen stale-mark convention; actual conversion marks and costs are logged separately."
+}

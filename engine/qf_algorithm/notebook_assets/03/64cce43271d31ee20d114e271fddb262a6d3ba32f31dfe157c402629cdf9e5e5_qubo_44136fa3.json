@@ -1,0 +1,28 @@
+{
+  "title": "QUBO系数",
+  "run_id": "notebook_03_20260909T155610_d79b54aada2a4981a46957ef96438dab",
+  "result_sha256": "4fb47d0c633fd546b09724273eb014fa3570348cfb8a621d6df92e5af4cb3c29",
+  "selection": {},
+  "png": "qubo_44136fa3.png",
+  "svg": "qubo_44136fa3.svg",
+  "png_sha256": "b14eb03982bae637826edcbf2567cc1909809220bf8f6731579e0f87d32d45a6",
+  "svg_sha256": "115d8c2cf657e3dd880c44d7080ed9d735973f8bd9505a911e078510ab15e9f9",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

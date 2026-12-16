@@ -1,0 +1,28 @@
+{
+  "title": "计算概率与采样频率",
+  "run_id": "notebook_04_20260909T152045_c020add89c614f8c83329174548174ca",
+  "result_sha256": "c79c4efdcf1aa6034431ba948134fae4f9bb9975855ae41e58b9f828a18c78d8",
+  "selection": {},
+  "png": "probabilities_44136fa3.png",
+  "svg": "probabilities_44136fa3.svg",
+  "png_sha256": "9c26c79d3064fd288c92461c66a5b387e21a483a1a8ae4fb7b20a0d5f9ff6568",
+  "svg_sha256": "27033f8ab9480aa4f45615b17669e85ea525286e001ef01b5a0df9678f2b8bae",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "abd4c25a53db453935862a0f61b39963179b01d63ef32ff636ca9e12cda58de2",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

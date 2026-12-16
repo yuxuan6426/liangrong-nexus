@@ -1,0 +1,22 @@
+{
+  "schema_version": "qf.independent-hardware-local-review.v1",
+  "state": "PASS",
+  "created_at": "2026-09-08T05:55:37.458907+00:00",
+  "analysis_sha256": "a8d32de5102586fe8147a6636ee6030fc57834da960cffd3b14401935cfd953b",
+  "manifest_sha256": "f96e3eda2c91ae4e57cb58c3adf8fb3fcf33f7556edf6fa7a5ab3a3ef5f2ec6a",
+  "local_summary_sha256": "c4380f2717c369c9945653a73fa28f057c287f3032f1d107559fc6111211d88a",
+  "review_implementation_sha256": "6afe4dcdb9e64bc946ead19198d8316335a463d706e14730d50905f1d7e89a4a",
+  "circuit_count": 1000,
+  "unique_hardware_query_ids": 1000,
+  "hardware_shots": 1024000,
+  "finite_shots": 1024000,
+  "actual_freeze_count": 200,
+  "maximum_per_circuit_metric_error": 4.440892098500626e-16,
+  "maximum_summary_or_interval_error": 1.1102230246251565e-16,
+  "maximum_ideal_equivalence_total_variation": 1.5669702948389886e-15,
+  "parent_artifact_sha_checks": 3000,
+  "scope": "HARDWARE_AND_LOCAL_ONLY",
+  "external_calls": 0,
+  "model_reexecution": false,
+  "calibration_limit": "ONE_OBSERVED_SNAPSHOT; submission-block intervals are conditional descriptions, not independent-calibration inference."
+}

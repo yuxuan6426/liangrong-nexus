@@ -1,0 +1,152 @@
+{
+  "records": [
+    {
+      "bytes": 7235,
+      "role": "PROJECT_SOURCE",
+      "snapshot": "01/986e1add889092e18c3524f6004f5a83c3fb91c515641a117a57dc3662103852_data.py",
+      "snapshot_sha256": "986e1add889092e18c3524f6004f5a83c3fb91c515641a117a57dc3662103852",
+      "source_path": "<WORKSPACE_ROOT>/05_code/software_delivery/v4/software/qf_algorithm/data.py",
+      "source_sha256": "986e1add889092e18c3524f6004f5a83c3fb91c515641a117a57dc3662103852",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 32340,
+      "role": "PROJECT_SOURCE",
+      "snapshot": "01/0e596689343a62fd8067b327d16be370d2949475b8db1bd23763b0f788a5836c_api.py",
+      "snapshot_sha256": "0e596689343a62fd8067b327d16be370d2949475b8db1bd23763b0f788a5836c",
+      "source_path": "<WORKSPACE_ROOT>/05_code/software_delivery/v4/software/qf_algorithm/api.py",
+      "source_sha256": "0e596689343a62fd8067b327d16be370d2949475b8db1bd23763b0f788a5836c",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 3019,
+      "role": "PROJECT_SOURCE",
+      "snapshot": "01/0d03e997764d0f1d076e68ecbabdfcad029465d0256401e89b158cc2bbe705cd_paths.py",
+      "snapshot_sha256": "0d03e997764d0f1d076e68ecbabdfcad029465d0256401e89b158cc2bbe705cd",
+      "source_path": "<WORKSPACE_ROOT>/05_code/software_delivery/v4/software/qf_algorithm/paths.py",
+      "source_sha256": "0d03e997764d0f1d076e68ecbabdfcad029465d0256401e89b158cc2bbe705cd",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 1113552,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/db2ab1475744aed50294aa633dcf4b4b7cf2437d7797ba82305b610bfa858e79_returns_44136fa3.png",
+      "snapshot_sha256": "db2ab1475744aed50294aa633dcf4b4b7cf2437d7797ba82305b610bfa858e79",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/returns_44136fa3.png",
+      "source_sha256": "db2ab1475744aed50294aa633dcf4b4b7cf2437d7797ba82305b610bfa858e79",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 64824,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/daec3131db073451d29383096b4a898fab9f8fcbe24baeb545a78fa1dbc79f3c_returns_44136fa3.svg",
+      "snapshot_sha256": "daec3131db073451d29383096b4a898fab9f8fcbe24baeb545a78fa1dbc79f3c",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/returns_44136fa3.svg",
+      "source_sha256": "daec3131db073451d29383096b4a898fab9f8fcbe24baeb545a78fa1dbc79f3c",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 1150,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/d17e505ad2bf038b809a7fc907c23812ddeae75f361d2136377554186608c49d_returns_44136fa3.json",
+      "snapshot_sha256": "d17e505ad2bf038b809a7fc907c23812ddeae75f361d2136377554186608c49d",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/returns_44136fa3.json",
+      "source_sha256": "d17e505ad2bf038b809a7fc907c23812ddeae75f361d2136377554186608c49d",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 233939,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/4020bc75fcc2021db511bdcf66e9dbc4ce193901d75ae219a52c6fde3543b54f_label_mask_44136fa3.png",
+      "snapshot_sha256": "4020bc75fcc2021db511bdcf66e9dbc4ce193901d75ae219a52c6fde3543b54f",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/label_mask_44136fa3.png",
+      "source_sha256": "4020bc75fcc2021db511bdcf66e9dbc4ce193901d75ae219a52c6fde3543b54f",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 70419,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/f59713efc885919a9da01113718bb27f236bf8c53ab8def162867ca3c723985a_label_mask_44136fa3.svg",
+      "snapshot_sha256": "f59713efc885919a9da01113718bb27f236bf8c53ab8def162867ca3c723985a",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/label_mask_44136fa3.svg",
+      "source_sha256": "f59713efc885919a9da01113718bb27f236bf8c53ab8def162867ca3c723985a",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 1085,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/afb60b8e7816c7f37a30e7f4f749bd4afbe9428fa1cf1d08d10895c01fd0880b_label_mask_44136fa3.json",
+      "snapshot_sha256": "afb60b8e7816c7f37a30e7f4f749bd4afbe9428fa1cf1d08d10895c01fd0880b",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/label_mask_44136fa3.json",
+      "source_sha256": "afb60b8e7816c7f37a30e7f4f749bd4afbe9428fa1cf1d08d10895c01fd0880b",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 319953,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/a482ea0bd89c67247cf824f96d1ede40040818e61e26bfb25c5a49cbf3a162ae_return_distribution_44136fa3.png",
+      "snapshot_sha256": "a482ea0bd89c67247cf824f96d1ede40040818e61e26bfb25c5a49cbf3a162ae",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/return_distribution_44136fa3.png",
+      "source_sha256": "a482ea0bd89c67247cf824f96d1ede40040818e61e26bfb25c5a49cbf3a162ae",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 46492,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/b2df50d01e156e9a84ce5bc02ad104adfd7e28e6cff62dc85fa4cc7318b171cd_return_distribution_44136fa3.svg",
+      "snapshot_sha256": "b2df50d01e156e9a84ce5bc02ad104adfd7e28e6cff62dc85fa4cc7318b171cd",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/return_distribution_44136fa3.svg",
+      "source_sha256": "b2df50d01e156e9a84ce5bc02ad104adfd7e28e6cff62dc85fa4cc7318b171cd",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 1103,
+      "role": "DISPLAYED_FIGURE",
+      "snapshot": "01/968a0e6f37bf63bf9f95558372e4681f85f82127330b39bfc872478a42622525_return_distribution_44136fa3.json",
+      "snapshot_sha256": "968a0e6f37bf63bf9f95558372e4681f85f82127330b39bfc872478a42622525",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/presentation/return_distribution_44136fa3.json",
+      "source_sha256": "968a0e6f37bf63bf9f95558372e4681f85f82127330b39bfc872478a42622525",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 139850,
+      "role": "DISPLAYED_ARTIFACT",
+      "snapshot": "01/34117b5ff98c3f3bd6d5aea4376afac54422d9fd0d9b9f667cec9e977b245139_input.json",
+      "snapshot_sha256": "34117b5ff98c3f3bd6d5aea4376afac54422d9fd0d9b9f667cec9e977b245139",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/input.json",
+      "source_sha256": "34117b5ff98c3f3bd6d5aea4376afac54422d9fd0d9b9f667cec9e977b245139",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 6160,
+      "role": "DISPLAYED_ARTIFACT",
+      "snapshot": "01/671f6198bc47e1c36d3e1b36353fceeff33343a14179916bd6eac2ddb65d5837_notebook_request.json",
+      "snapshot_sha256": "671f6198bc47e1c36d3e1b36353fceeff33343a14179916bd6eac2ddb65d5837",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/notebook_request.json",
+      "source_sha256": "671f6198bc47e1c36d3e1b36353fceeff33343a14179916bd6eac2ddb65d5837",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 39323,
+      "role": "DISPLAYED_ARTIFACT",
+      "snapshot": "01/6bc457940ab050ff7cb81343bf47e4adab18c088781146f92070988c0a4b5428_result.json",
+      "snapshot_sha256": "6bc457940ab050ff7cb81343bf47e4adab18c088781146f92070988c0a4b5428",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/result.json",
+      "source_sha256": "6bc457940ab050ff7cb81343bf47e4adab18c088781146f92070988c0a4b5428",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    },
+    {
+      "bytes": 78,
+      "role": "DISPLAYED_ARTIFACT",
+      "snapshot": "01/d6494c39382c8b784dc935953a310bc936f1e803890df36d3fee119e894cf98c_result.sha256",
+      "snapshot_sha256": "d6494c39382c8b784dc935953a310bc936f1e803890df36d3fee119e894cf98c",
+      "source_path": "<WORKSPACE_ROOT>/90_checks/competition_v4/notebooks/acceptance_20260909T150559Z/outputs/notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803/result.sha256",
+      "source_sha256": "d6494c39382c8b784dc935953a310bc936f1e803890df36d3fee119e894cf98c",
+      "transformation": "BYTE_IDENTICAL_DISPLAY_SNAPSHOT"
+    }
+  ],
+  "result_sha256": "6bc457940ab050ff7cb81343bf47e4adab18c088781146f92070988c0a4b5428",
+  "run_id": "notebook_01_20260909T150611_071df42c6bd64e06857f6ea3e5b76803",
+  "schemaVersion": "qf.notebook-portable-assets.v1",
+  "topic": "01"
+}

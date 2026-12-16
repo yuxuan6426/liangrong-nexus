@@ -1,0 +1,95 @@
+{
+  "schema_version": "qf.cloud-completion-analysis.artifacts.v1",
+  "state": "PASS",
+  "run_id": "cloud_matched_completion_20260909_v1",
+  "data_epoch": "hardware-matched-cloud-completion-20260909-v1",
+  "source_commit": "cd6e11f8d587567da6a99741d22bba3b42d7d330",
+  "workspace_commit": "6541bdc1615348ae5415f66b843facfcf07331b5",
+  "execution_mode": "OFFLINE_LOCAL_DERIVED_ANALYSIS",
+  "scientific_status": "LOCAL_VERIFIED",
+  "archive_status": "SHA_SEALED_LOCAL_REVIEW",
+  "release_status": "NOT_RELEASED",
+  "external_calls": 0,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0a4db8528752b852a9fcbc3b67ec11802f5acab28d8d3ef43bb47c553935651e",
+      "bytes": 4727
+    },
+    {
+      "path": "analysis_plan.json",
+      "sha256": "f48919bde62cb2e86ed83a5be5caf4a71dfee546055a08f322daded57bfb57fb",
+      "bytes": 3764
+    },
+    {
+      "path": "analyze_cloud.py",
+      "sha256": "eb435f9b84b7e72e34818b7abfc5c23951b9a658694153b28ff65244cea3af3b",
+      "bytes": 24314
+    },
+    {
+      "path": "cloud_paired_tv.png",
+      "sha256": "1b5a254a8ca9deb5a1a13dde617f9fb5caa868284f1eed5e71039c04eab04519",
+      "bytes": 92387
+    },
+    {
+      "path": "independent_validation.json",
+      "sha256": "230b3285ca3725eb604b8e9f7baf3ffa2a0a00ccc11f0a91517e5fc041807b8e",
+      "bytes": 2029
+    },
+    {
+      "path": "per_circuit.csv",
+      "sha256": "031d3ef9c9d87b522b2339a8f7427729c2b3416acc5369c91848b00352a894dc",
+      "bytes": 1107965
+    },
+    {
+      "path": "reproduce.py",
+      "sha256": "92c80c9f0bf43675f916914d7b9f022a7b35fe10762c50661b7e92c6c1c5613b",
+      "bytes": 1813
+    },
+    {
+      "path": "reproduction_resources.txt",
+      "sha256": "4c6db525fcf295312993305a4d019c66df2a57f21c75d15d0fb1fb690b503182",
+      "bytes": 872
+    },
+    {
+      "path": "resource_observation.json",
+      "sha256": "5cda7f8e0fc0efa81d35350fad6c5d99dd0cb32d949bfc8b2d659884a8578a95",
+      "bytes": 1073
+    },
+    {
+      "path": "seal.py",
+      "sha256": "3b6c999b5fa264c7fdbd044bbf84b829faf62e09b1c43a999c216f93f054ca9b",
+      "bytes": 3171
+    },
+    {
+      "path": "source_manifest.json",
+      "sha256": "7c58a770a1570b9268b721aacf3a7c66495bf4d1fb43cba0a7a4f2b5d81cede6",
+      "bytes": 1400560
+    },
+    {
+      "path": "summary.json",
+      "sha256": "4fa722c233722e82649ed91f875eb213e868d7de345c0d42290ff705e1a0b443",
+      "bytes": 24147
+    },
+    {
+      "path": "terminal_failures.csv",
+      "sha256": "6834cc4c206241e3a91ea52486dae2e4845d1b19fdb36d4ee86f0bcf2fd942b6",
+      "bytes": 423
+    },
+    {
+      "path": "validation_plan_v2.json",
+      "sha256": "b02aeb05d975233b179d3dc889b101c97d3bc3a167499b2b53cc8321fc035e43",
+      "bytes": 667
+    },
+    {
+      "path": "verify_independently.py",
+      "sha256": "ac88554484826b0bc7e299aa1af8e573e149a11cc2d024b45c5802750ab11ab9",
+      "bytes": 10972
+    },
+    {
+      "path": "verify_independently_v2.py",
+      "sha256": "2490e95926f7a0e3b9a8232f94233915064ba917f14b390bb0d7b4cc52347a08",
+      "bytes": 11223
+    }
+  ]
+}

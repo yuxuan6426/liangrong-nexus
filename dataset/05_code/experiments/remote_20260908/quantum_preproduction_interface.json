@@ -1,0 +1,19 @@
+{
+  "schema_version": "qf.quantum-preproduction-interface.v1",
+  "package_id": "E07_preproduction_package",
+  "entrypoint": "05_code/experiments/remote_20260908/quantum_preproduction.py",
+  "commands": ["logical", "bind", "compile-unit", "summarize"],
+  "targets": ["tianyan176", "tianyan-287"],
+  "logical_circuits": 1000,
+  "target_artifacts": 2000,
+  "family_counts": {"QUANTUM_LOCAL_MESSAGE": 500, "PORTFOLIO_QAOA": 500},
+  "hardware_shots": 0,
+  "hardware_write_requests": 0,
+  "cpu_seconds": {"logical": 4000, "bind": 6000, "summary": 2000, "per_target": 30, "total": 72000},
+  "sdk_evolutions": {"logical_cached_reference": 1000, "target_equivalence": 2000, "total": 3000},
+  "atomic_batches": {"size": 5, "per_target": 200, "total": 400},
+  "equivalence": {"engine": "cqlib1.3.11 StatevectorSimulator", "maximum_total_variation": 1e-8},
+  "target_artifact": "<runs>/<job_id>/target_circuit.json",
+  "target_stage": "PREPRODUCTION_COMPLETE",
+  "hardware_execution_status": "NOT_SUBMITTED"
+}

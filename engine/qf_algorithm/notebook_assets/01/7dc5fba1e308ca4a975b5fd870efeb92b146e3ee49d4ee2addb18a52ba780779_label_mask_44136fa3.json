@@ -1,0 +1,28 @@
+{
+  "title": "目标标签可用性",
+  "run_id": "notebook_01_20260909T155552_060ebc9957af467eb55ad7b63627b6d6",
+  "result_sha256": "8b19e3c7362bbafa722efc6eb93a937b2dd6516d06ab4d314f6da1baac4058cb",
+  "selection": {},
+  "png": "label_mask_44136fa3.png",
+  "svg": "label_mask_44136fa3.svg",
+  "png_sha256": "4020bc75fcc2021db511bdcf66e9dbc4ce193901d75ae219a52c6fde3543b54f",
+  "svg_sha256": "20e01b90cb2cdfd018011a1da5bf336d69bab9f3d1625b9c88c6f3d692fbc495",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

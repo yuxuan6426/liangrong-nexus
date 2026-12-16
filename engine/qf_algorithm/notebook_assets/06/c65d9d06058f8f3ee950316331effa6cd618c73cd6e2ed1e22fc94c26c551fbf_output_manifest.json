@@ -1,0 +1,104 @@
+{
+  "files": [
+    {
+      "path": "acceptance.json",
+      "bytes": 6091,
+      "sha256": "350c26e8038f31765db07e1c3386fd9c3b10a48dd54141f77dc70be861043b6e"
+    },
+    {
+      "path": "cloud_paired/per_circuit.csv",
+      "bytes": 1107965,
+      "sha256": "031d3ef9c9d87b522b2339a8f7427729c2b3416acc5369c91848b00352a894dc"
+    },
+    {
+      "path": "cloud_paired/summary.json",
+      "bytes": 24937,
+      "sha256": "6f4243558d812268ab2fd16508ec99a95239f3eaaa3346d019a462b2fdd5d865"
+    },
+    {
+      "path": "cloud_paired/terminal_failures.csv",
+      "bytes": 423,
+      "sha256": "6834cc4c206241e3a91ea52486dae2e4845d1b19fdb36d4ee86f0bcf2fd942b6"
+    },
+    {
+      "path": "copied_validation_inputs.json",
+      "bytes": 2853,
+      "sha256": "06d873ad36a914a69cd78a365dcc1be69afd8e155c4e237db004b5fce908e509"
+    },
+    {
+      "path": "hardware_full/analysis.json",
+      "bytes": 1962629,
+      "sha256": "a454e27d116e01356615814329de7c2ae726c915ba5da7c8b8d660a7ade1ad7f"
+    },
+    {
+      "path": "hardware_full/artifact_manifest.json",
+      "bytes": 325,
+      "sha256": "a8e4ad4e2e549a6194c8b43996c7213e882a4562561e97b598b861f244d89ff0"
+    },
+    {
+      "path": "hardware_full/per_circuit.csv",
+      "bytes": 503604,
+      "sha256": "e4502beb78347a5d9496fa8853bc1af7e680d165f676c5cda9202bb3d1e3a72a"
+    },
+    {
+      "path": "hardware_recompute.log",
+      "bytes": 3559,
+      "sha256": "b9937c05bbc967414dae1b90d63d2201158cc466f25d6972e12959daf1b76de6"
+    },
+    {
+      "path": "identity.json",
+      "bytes": 2317,
+      "sha256": "e265b0111b491aa5e3d241a3b64c467e609e3aabe81b06476792749aad85d867"
+    },
+    {
+      "path": "independent/analysis_plan.json",
+      "bytes": 3764,
+      "sha256": "f48919bde62cb2e86ed83a5be5caf4a71dfee546055a08f322daded57bfb57fb"
+    },
+    {
+      "path": "independent/analyze_cloud.py",
+      "bytes": 24314,
+      "sha256": "eb435f9b84b7e72e34818b7abfc5c23951b9a658694153b28ff65244cea3af3b"
+    },
+    {
+      "path": "independent/independent_validation.json",
+      "bytes": 2029,
+      "sha256": "230b3285ca3725eb604b8e9f7baf3ffa2a0a00ccc11f0a91517e5fc041807b8e"
+    },
+    {
+      "path": "independent/per_circuit.csv",
+      "bytes": 1107965,
+      "sha256": "031d3ef9c9d87b522b2339a8f7427729c2b3416acc5369c91848b00352a894dc"
+    },
+    {
+      "path": "independent/source_manifest.json",
+      "bytes": 1400560,
+      "sha256": "7c58a770a1570b9268b721aacf3a7c66495bf4d1fb43cba0a7a4f2b5d81cede6"
+    },
+    {
+      "path": "independent/summary.json",
+      "bytes": 24147,
+      "sha256": "4fa722c233722e82649ed91f875eb213e868d7de345c0d42290ff705e1a0b443"
+    },
+    {
+      "path": "independent/terminal_failures.csv",
+      "bytes": 423,
+      "sha256": "6834cc4c206241e3a91ea52486dae2e4845d1b19fdb36d4ee86f0bcf2fd942b6"
+    },
+    {
+      "path": "independent/validation_plan_v2.json",
+      "bytes": 667,
+      "sha256": "b02aeb05d975233b179d3dc889b101c97d3bc3a167499b2b53cc8321fc035e43"
+    },
+    {
+      "path": "independent/verify_independently.py",
+      "bytes": 10972,
+      "sha256": "ac88554484826b0bc7e299aa1af8e573e149a11cc2d024b45c5802750ab11ab9"
+    },
+    {
+      "path": "independent_recompute.log",
+      "bytes": 1843,
+      "sha256": "5dd3a8f20b4e6c29d9f62671189e82d8af0b6b73add6f5b7d7b5abcb74ac227a"
+    }
+  ]
+}

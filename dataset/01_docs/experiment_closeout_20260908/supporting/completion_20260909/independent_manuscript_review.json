@@ -1,0 +1,36 @@
+{
+  "schema_version": "qf.independent-manuscript-review.v1",
+  "status": "PASS",
+  "observed_at": "2026-09-09T01:48:51.205217+00:00",
+  "reviewer": "fresh_context_final_manuscript_review",
+  "independent_from_producer": true,
+  "full_document_readback": true,
+  "primary_comparisons_reviewed": 15,
+  "additional_numeric_cells_reviewed": 205,
+  "offline_published_commands_passed": 4,
+  "review_scope": [
+    "implementation_formulas",
+    "statistical_directions_and_intervals",
+    "accepted_and_valid_populations",
+    "variable_valid_batch_denominators",
+    "actual_analysis_timing",
+    "relative_links",
+    "full_surface_positive_expression"
+  ],
+  "documents": [
+    {
+      "path": "01_docs/experiment_closeout_20260908/design.md",
+      "sha256": "b9471be7e02b624cb91165bada719bc720fd6a50d545c1045a34d11c5d18f733"
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/report.md",
+      "sha256": "98d03767c0ba36eb95bce18a75beb0285d793c217cfeac3a40a3f9dad54d37e4"
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/reproduction.md",
+      "sha256": "7d794bf7517e5228412b473168c6f1a70b3a08aea16d4938f755161e536e2988"
+    }
+  ],
+  "reviewer_file_writes": 0,
+  "provider_calls": 0
+}

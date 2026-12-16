@@ -1,0 +1,28 @@
+{
+  "title": "候选质量与代理预测",
+  "run_id": "notebook_05_20260909T152605_b047765455004eb38c081eea6ed317e2",
+  "result_sha256": "248bd5f03ab224954606ab7a5b1becc145502ac67ccec4e38a5e79c9ba33337c",
+  "selection": {},
+  "png": "candidate_scores_44136fa3.png",
+  "svg": "candidate_scores_44136fa3.svg",
+  "png_sha256": "421745ec0829ebcb9896bd306d847e87fbc12b049ac608280cd80959b8531f40",
+  "svg_sha256": "2d0d17ff40fc05fce500c0a247ddaf2902a88d7124477167958a6bf9552abc9c",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "438fa2d2fa5861680b62eeb2af32d3f9ed7c2a0dea0761117b844c3be6bde88a",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

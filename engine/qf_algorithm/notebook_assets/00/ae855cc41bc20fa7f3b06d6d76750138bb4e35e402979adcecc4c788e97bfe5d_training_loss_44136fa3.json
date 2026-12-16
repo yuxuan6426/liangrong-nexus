@@ -1,0 +1,28 @@
+{
+  "title": "收益学习的训练过程",
+  "run_id": "notebook_00_20260909T152527_2fe5a2c88f664c959fc32e9459dc76d5",
+  "result_sha256": "bc19ff4724e627e2731415f1486e869896bbd03cae2f0fe498e8a06dedab1b87",
+  "selection": {},
+  "png": "training_loss_44136fa3.png",
+  "svg": "training_loss_44136fa3.svg",
+  "png_sha256": "9cbf4634d263ab9af38b79c17febf842f39ec3582697bdea1a59ecee48f9c523",
+  "svg_sha256": "e6ad569e9c96c141165d84e0e05253d59ef6d43954a376978c275822f2b5c034",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "438fa2d2fa5861680b62eeb2af32d3f9ed7c2a0dea0761117b844c3be6bde88a",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

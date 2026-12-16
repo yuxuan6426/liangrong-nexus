@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "qf.cloud-sdk-reference-package.v1",
+  "title": "Frozen E07 cloud simulator reference package",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "package_id",
+    "campaign_id",
+    "campaign_sha256",
+    "source_commit",
+    "authorized",
+    "issued_at",
+    "expires_at",
+    "allowed_actions",
+    "ledger_root",
+    "sdk_source_sha256",
+    "implementation_hashes",
+    "max_qubits",
+    "max_submit_requests",
+    "max_read_requests",
+    "max_total_shots",
+    "target_budgets",
+    "incremental_spend_max",
+    "zero_cost_evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "qf.cloud-sdk-reference-package.v1"
+    },
+    "package_id": {
+      "enum": [
+        "E07_sdk_reference_package",
+        "E07_sdk_reference_native_v2",
+        "E07_sdk_noise_diagnostic_v3",
+        "E07_sdk_reference_observation",
+        "E07_sdk_noise_reproduction_20260908_v4",
+        "E07_sdk_noise_observation_20260908_v4",
+        "E07_sdk_noise_isolation_20260908_v5",
+        "E07_sdk_noise_syntax_20260908_v6",
+        "E07_sdk_noise_repaired_20260908_v7",
+        "E07_hwmatched_control_20260908_v1",
+        "E07_hwmatched_noise_20260908_v1_s00",
+        "E07_hwmatched_noise_20260908_v1_s01",
+        "E07_hwmatched_noise_20260908_v1_s02",
+        "E07_hwmatched_noise_20260908_v1_s03",
+        "E07_hwmatched_noise_20260908_v1_s04",
+        "E07_hwmatched_noise_20260908_v1_s05",
+        "E07_hwmatched_noise_20260908_v1_s06",
+        "E07_hwmatched_noise_20260908_v1_s07",
+        "E07_hwmatched_noise_20260908_v1_s08",
+        "E07_hwmatched_noise_20260908_v1_s09",
+        "E07_hwmatched_noise_20260908_v1_s10",
+        "E07_hwmatched_noise_20260908_v1_s11",
+        "E07_hwmatched_noise_20260908_v1_s12",
+        "E07_hwmatched_noise_20260908_v1_s13",
+        "E07_hwmatched_noise_20260908_v1_s14",
+        "E07_hwmatched_noise_20260908_v1_s15",
+        "E07_hwmatched_diagnostic_20260908_v2",
+        "E07_hwmatched_recompiled_20260908_v3",
+        "E07_hwmatched_noise_20260908_v2_s00",
+        "E07_hwmatched_noise_20260908_v2_s01",
+        "E07_hwmatched_noise_20260908_v2_s02",
+        "E07_hwmatched_noise_20260908_v2_s03",
+        "E07_hwmatched_noise_20260908_v2_s04",
+        "E07_hwmatched_noise_20260908_v2_s05",
+        "E07_hwmatched_noise_20260908_v2_s06",
+        "E07_hwmatched_noise_20260908_v2_s07",
+        "E07_hwmatched_noise_20260908_v2_s08",
+        "E07_hwmatched_noise_20260908_v2_s09",
+        "E07_hwmatched_noise_20260908_v2_s10",
+        "E07_hwmatched_noise_20260908_v2_s11",
+        "E07_hwmatched_noise_20260908_v2_s12",
+        "E07_hwmatched_noise_20260908_v2_s13",
+        "E07_hwmatched_noise_20260908_v2_s14",
+        "E07_hwmatched_noise_20260908_v2_s15"
+      ]
+    },
+    "campaign_id": {
+      "const": "e01_e07_remote_20260907T160709Z"
+    },
+    "campaign_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "authorized": {
+      "const": true
+    },
+    "issued_at": {
+      "type": "string",
+      "minLength": 20
+    },
+    "expires_at": {
+      "type": "string",
+      "minLength": 20
+    },
+    "allowed_actions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "contains": {
+        "const": "LOGIN"
+      },
+      "items": {
+        "enum": [
+          "LOGIN",
+          "DISCOVER",
+          "READ_CONFIG",
+          "SUBMIT",
+          "QUERY"
+        ]
+      }
+    },
+    "ledger_root": {
+      "type": "string",
+      "pattern": "^/"
+    },
+    "sdk_source_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "implementation_hashes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cloud_sdk.py",
+        "cloud_sdk_schema.json"
+      ],
+      "properties": {
+        "cloud_sdk.py": {
+          "$ref": "#/$defs/sha"
+        },
+        "cloud_sdk_schema.json": {
+          "$ref": "#/$defs/sha"
+        }
+      }
+    },
+    "max_qubits": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "max_submit_requests": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 512
+    },
+    "max_read_requests": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4096
+    },
+    "max_total_shots": {
+      "type": "integer",
+      "minimum": 1024,
+      "maximum": 524288
+    },
+    "target_budgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tianyan_sw",
+        "tianyan_swn"
+      ],
+      "properties": {
+        "tianyan_sw": {
+          "$ref": "#/$defs/target_budget"
+        },
+        "tianyan_swn": {
+          "$ref": "#/$defs/target_budget"
+        }
+      }
+    },
+    "incremental_spend_max": {
+      "const": 0
+    },
+    "zero_cost_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tianyan_sw": {
+          "$ref": "#/$defs/evidence"
+        },
+        "tianyan_swn": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "target_budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_circuits",
+        "max_shots",
+        "shots_per_circuit"
+      ],
+      "properties": {
+        "max_circuits": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "max_shots": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 262144
+        },
+        "shots_per_circuit": {
+          "const": 1024
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "训练与留出候选的代理预测",
+  "run_id": "notebook_05_20260909T155623_1aba4238e6fa4749bd16ccee064240f5",
+  "result_sha256": "49c8129be1bd6f6c852a1862747f5e95fb742dc0517acd78cc1c26ecf94c0155",
+  "selection": {},
+  "png": "proxy_fit_44136fa3.png",
+  "svg": "proxy_fit_44136fa3.svg",
+  "png_sha256": "0d0443e87ca2cacbc08fd87927ac721b965f1081915c52433a985b5f1b3ab76f",
+  "svg_sha256": "1fa4d44ef2c49708248920ff800ef4a46ed860f1a35c5eb4cf13fb687d5ed511",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

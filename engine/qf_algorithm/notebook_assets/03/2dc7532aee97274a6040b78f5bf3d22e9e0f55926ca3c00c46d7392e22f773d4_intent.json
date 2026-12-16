@@ -1,0 +1,16 @@
+{
+  "request": {
+    "topic": "bridge",
+    "mode": "compute",
+    "seed": 2026090801,
+    "shots": 1024,
+    "data_root": "<WORKSPACE_ROOT>",
+    "run_id": "notebook_03_20260909T152039_dee52e0212d94fa0b1fda9bc3920f1b2",
+    "api_sha256": "0e596689343a62fd8067b327d16be370d2949475b8db1bd23763b0f788a5836c",
+    "implementation_sha256": "ae981ef80cb8b8f24bc098eb0712db8b42f7c7077b1dc5bddef08fd2e48e868e",
+    "risk_lambda": 0.1,
+    "cost": 0.001
+  },
+  "request_sha256": "d2128d426b9831b1047fc31f8636502b7529eeae978bc464f38b1b9860d6d8b1",
+  "state": "RUNNING"
+}

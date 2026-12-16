@@ -1,0 +1,28 @@
+{
+  "title": "收益学习的训练过程",
+  "run_id": "notebook_00_20260909T150601_72f463455c49415c9b2810fc75fd99f5",
+  "result_sha256": "70be9eada45439a33fa5a8a0ce9088977a59fee5c22d174c3c98566159a6a0a0",
+  "selection": {},
+  "png": "training_loss_44136fa3.png",
+  "svg": "training_loss_44136fa3.svg",
+  "png_sha256": "9cbf4634d263ab9af38b79c17febf842f39ec3582697bdea1a59ecee48f9c523",
+  "svg_sha256": "82fd604721f0d3391974012e9912b259c9bf44ff6d15119397c81f9292ec87da",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "abd4c25a53db453935862a0f61b39963179b01d63ef32ff636ca9e12cda58de2",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

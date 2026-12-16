@@ -1,0 +1,65 @@
+{
+  "archive_status": "ACTIVE",
+  "cloud_noise_shots_each": 1024,
+  "comparison_pairs": [
+    "hardware_vs_ideal",
+    "finite_vs_ideal",
+    "local_noise_vs_ideal",
+    "hardware_vs_local_noise",
+    "cloud_noise_vs_local_noise"
+  ],
+  "created_at": "2026-09-08T05:35:03.924946+00:00",
+  "data_epoch": "hardware-matched-reference-20260908-v1",
+  "experiment_id": "E07",
+  "families": {
+    "message": 500,
+    "qaoa": 500
+  },
+  "finite_reference_shots_each": 1024,
+  "hardware_shots_each": 1024,
+  "implementation_checks": [
+    "1000 unique hardware circuit IDs and Query IDs",
+    "input/request/result/calibration SHA lineage",
+    "q0..q5 versus q5..q0 axis conversion",
+    "1024 raw shots per hardware and cloud result",
+    "probability conservation and PSD",
+    "same compiled instruction order and noise locations",
+    "complete coverage before summary"
+  ],
+  "metrics": [
+    "total_variation",
+    "squared_hellinger_distance",
+    "qaoa_feasible_probability_k3",
+    "compiled_gate_count",
+    "compiled_two_qubit_count",
+    "compiled_depth"
+  ],
+  "new_hardware_submissions": 0,
+  "planned_circuits": 1000,
+  "reference_scenario": {
+    "cz_joint_two_qubit_reset_depolarizing": 0.02,
+    "fitted_to_hardware": false,
+    "readout_noise": false,
+    "single_qubit_reset_depolarizing": 0.002
+  },
+  "release_status": "NOT_RELEASED",
+  "run_id": "hardware_matched_reference_20260908_v1",
+  "schema_version": "qf.hardware-matched-analysis-plan.v1",
+  "scientific_status": "DESIGN_READY",
+  "source_commit": "cd6e11f8d587567da6a99741d22bba3b42d7d330",
+  "statistics": {
+    "bootstrap_blocks": "Original five-circuit submission batches, stratified by circuit family",
+    "inferential_p_values": null,
+    "interval": "95 percent percentile conditional descriptive intervals",
+    "observed_calibration_snapshots": 1,
+    "paired_bootstrap_resamples": 2000,
+    "role": "DESCRIPTIVE_SECONDARY_HARDWARE_TRANSFER_ANALYSIS",
+    "scope": "Conditional on these frozen circuits and the one observed calibration snapshot. Submission blocks do not constitute independent calibration replicates.",
+    "seed": 2026090807,
+    "statistical_unit": "CIRCUIT_X_OBSERVED_CALIBRATION_SNAPSHOT",
+    "timing": "AFTER_HARDWARE_RESULTS_BEFORE_NEW_MATCHED_REFERENCE_RESULTS"
+  },
+  "stock_cache_new_analytic_calls": 0,
+  "stop_rule": "No final completion state before matched 1000 coverage and independent audit. Preserve failed/unknown original cloud identities; no replay.",
+  "workspace_commit": "cda27613c23911ddbd832fabb92d752430f7049f"
+}

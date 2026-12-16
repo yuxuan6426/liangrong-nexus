@@ -1,0 +1,11 @@
+{
+  "schema_version": "qf.manuscript-command-review.v1",
+  "status": "PASS",
+  "observed_at": "2026-09-09T01:41:01.930366+00:00",
+  "reproduction_sha256": "7d794bf7517e5228412b473168c6f1a70b3a08aea16d4938f755161e536e2988",
+  "command_role": "READ_ONLY_CLOUD_ARTIFACT_MANIFEST_VERIFY",
+  "command_sha256": "0db8b66186dc9dceb31c72e95023f56ddb3ba67b1c2b9c8effa8d0fd73d92ae4",
+  "stdout": "PASS: 16 cloud analysis artifact identities\n",
+  "exit_code": 0,
+  "provider_calls": 0
+}

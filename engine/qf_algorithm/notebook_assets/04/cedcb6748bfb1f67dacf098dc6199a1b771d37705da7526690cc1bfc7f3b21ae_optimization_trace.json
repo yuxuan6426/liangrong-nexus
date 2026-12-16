@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "qf.optimization-trace.v1",
+  "mode": "fixed",
+  "initial_parameters": [
+    0.6,
+    0.25
+  ],
+  "maxiter": 0,
+  "rhobeg": null,
+  "candidates": [
+    {
+      "candidate": "qas_00",
+      "mode": "fixed",
+      "initial_parameters": [
+        0.6,
+        0.25
+      ],
+      "maxiter": 0,
+      "rhobeg": null,
+      "evaluations": [],
+      "parameters": [
+        0.6,
+        0.25
+      ],
+      "nfev": 0,
+      "success": true,
+      "status": null,
+      "message": "Fixed input parameters evaluated",
+      "termination": "FIXED_PARAMETERS",
+      "objective": -0.0010425707163052942
+    }
+  ]
+}

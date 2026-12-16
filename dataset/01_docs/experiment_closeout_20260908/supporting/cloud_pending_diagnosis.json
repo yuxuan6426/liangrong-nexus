@@ -1,0 +1,713 @@
+{
+  "schema_version": "qf.cloud-pending-client-diagnosis.v1",
+  "created_at": "2026-09-08T06:17:48.633568+00:00",
+  "experiment_id": "E07",
+  "run_id": "hardware_matched_reference_20260908_v1/client_pending_diagnosis",
+  "data_epoch": "hardware-matched-noise-20260908-v1",
+  "source_commit": "cd6e11f8d587567da6a99741d22bba3b42d7d330",
+  "execution_mode": "OFFLINE_FROZEN_REQUEST_AND_SOURCE_COMPARISON",
+  "scientific_status": "LOCAL_VERIFIED",
+  "archive_status": "LOCAL_REVIEW_RECORDED",
+  "release_status": "NOT_RELEASED",
+  "external_calls": 0,
+  "credential_contents_read": false,
+  "historical_success": {
+    "prepared_request_source": {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/E07_sdk_noise_repaired_20260908_v7/ledger/batches/historical_depolarizing.json",
+      "sha256": "eaaca9333013a1e615abe45d51ab1ffcef67b96a3cf860028f97ffdeee9972a1",
+      "bytes": 1204
+    },
+    "request_json_pointer": "/request",
+    "request_sha256": "44a0a51701d519d792035725f5c9f67dcc2be01ebc6051c7bc8f78b13f3f4686",
+    "receipt": {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/E07_sdk_noise_repaired_20260908_v7/ledger/submit/historical_depolarizing.receipt.json",
+      "sha256": "8161db158fdc344973667e5e9f3e9cf455111471df0b826a927e2af80ddf8675",
+      "bytes": 320
+    },
+    "result": {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/E07_sdk_noise_repaired_20260908_v7/ledger/results/2097159292521222146.json",
+      "sha256": "d5a7b8865b92277eed291ac34af6b58beedd65b71824beea5d809b35d4ff2c22",
+      "bytes": 430
+    },
+    "query_id": "2097159292521222146",
+    "counts": {
+      "0": 116,
+      "1": 908
+    },
+    "shots": 1024
+  },
+  "current_diagnostic": {
+    "batch": {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/diagnostic_v2/batches/explicit_x.json",
+      "sha256": "0be5256e078125f0598de0941a96beea759e5ac1c1a1ed2c68111bcaed78ed74",
+      "bytes": 294
+    },
+    "package": {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/diagnostic_v2/package.json",
+      "sha256": "0568dd5cc0e9f4ebf3c2161141476fc494d330f7048a6334047b0c9c35955ace",
+      "bytes": 1332
+    },
+    "request_origin": "LOCAL_RESERIALIZATION_OF_FROZEN_BATCH_WITH_SAME_INSTALLED_SDK; not a fresh remote wire capture",
+    "request_sha256": "3cc211cec1e049fcffc1656a337ec363ddd48bdb3109fc103999bda1d53a4522",
+    "request": {
+      "circuit": [
+        "X Q0\nM Q0"
+      ],
+      "computerCode": "tianyan_swn",
+      "is_verify": true,
+      "lab_id": null,
+      "lab_name": null,
+      "language": "qcis",
+      "name": "E07_hwmatched_diagnostic_20260908_v2_explicit_x",
+      "nm": [
+        {
+          "add_type": 0,
+          "gates": [
+            "x"
+          ],
+          "noise_id": 0,
+          "qubits": [
+            0
+          ]
+        }
+      ],
+      "noise": [
+        {
+          "data": {
+            "num_qubits": 1,
+            "prob": 0.2
+          },
+          "id": 0,
+          "noise_type": "depolarizing"
+        }
+      ],
+      "shots": 1024
+    }
+  },
+  "field_comparison": [
+    {
+      "field": "circuit",
+      "equal": true,
+      "historical_value": [
+        "X Q0\nM Q0"
+      ],
+      "diagnostic_value": [
+        "X Q0\nM Q0"
+      ]
+    },
+    {
+      "field": "computerCode",
+      "equal": true,
+      "historical_value": "tianyan_swn",
+      "diagnostic_value": "tianyan_swn"
+    },
+    {
+      "field": "is_verify",
+      "equal": true,
+      "historical_value": true,
+      "diagnostic_value": true
+    },
+    {
+      "field": "lab_id",
+      "equal": true,
+      "historical_value": null,
+      "diagnostic_value": null
+    },
+    {
+      "field": "lab_name",
+      "equal": true,
+      "historical_value": null,
+      "diagnostic_value": null
+    },
+    {
+      "field": "language",
+      "equal": true,
+      "historical_value": "qcis",
+      "diagnostic_value": "qcis"
+    },
+    {
+      "field": "name",
+      "equal": false,
+      "historical_value": "E07_sdk_noise_repaired_20260908_v7_historical_depolarizing",
+      "diagnostic_value": "E07_hwmatched_diagnostic_20260908_v2_explicit_x"
+    },
+    {
+      "field": "nm",
+      "equal": true,
+      "historical_value": [
+        {
+          "add_type": 0,
+          "gates": [
+            "x"
+          ],
+          "noise_id": 0,
+          "qubits": [
+            0
+          ]
+        }
+      ],
+      "diagnostic_value": [
+        {
+          "add_type": 0,
+          "gates": [
+            "x"
+          ],
+          "noise_id": 0,
+          "qubits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "field": "noise",
+      "equal": true,
+      "historical_value": [
+        {
+          "data": {
+            "num_qubits": 1,
+            "prob": 0.2
+          },
+          "id": 0,
+          "noise_type": "depolarizing"
+        }
+      ],
+      "diagnostic_value": [
+        {
+          "data": {
+            "num_qubits": 1,
+            "prob": 0.2
+          },
+          "id": 0,
+          "noise_type": "depolarizing"
+        }
+      ]
+    },
+    {
+      "field": "shots",
+      "equal": true,
+      "historical_value": 1024,
+      "diagnostic_value": 1024
+    }
+  ],
+  "only_changed_field": "name",
+  "sdk": {
+    "installed_version": "1.3.11",
+    "source_sha256": "d88bd4ac2dcfa450073843286403e106279484b61c120082229b8fe11d278341",
+    "historical_version": "1.3.11",
+    "historical_source_sha256": "d88bd4ac2dcfa450073843286403e106279484b61c120082229b8fe11d278341",
+    "source_sha_matches": true
+  },
+  "implementation_comparison": {
+    "historical": {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/implementation/noise_repaired_v7/174751842bfb3ba79ca2742b5eaeaf9f627015e14c1b93c6cd3634f91bca9653/cloud_sdk.py",
+      "sha256": "9dc67485a4567d6769f9550650bfd6f5efd123051aaecc8ca01a5d4ddb908dc0",
+      "bytes": 43475
+    },
+    "current": {
+      "path": "05_code/experiments/remote_20260908/cloud_sdk.py",
+      "sha256": "611d822d120d15693a41a8bfc915f8965626aa4589a61dc0d6d074c3619b94c2",
+      "bytes": 43915
+    },
+    "ast_normalization": "Python ast.dump(include_attributes=False); function syntax and literals preserved; source locations excluded",
+    "functions": [
+      {
+        "function": "serialize_batch",
+        "identical": true,
+        "historical_ast_sha256": "b29957d838fa1c4a5d174f06841e175fef6b3801c5fb19903f3b264ebe769257",
+        "current_ast_sha256": "b29957d838fa1c4a5d174f06841e175fef6b3801c5fb19903f3b264ebe769257"
+      },
+      {
+        "function": "_send_request",
+        "identical": true,
+        "historical_ast_sha256": "1c3be9516df3f2c64af0204a847edbec2a425af02d65838d1891a95fd6f8392c",
+        "current_ast_sha256": "1c3be9516df3f2c64af0204a847edbec2a425af02d65838d1891a95fd6f8392c"
+      },
+      {
+        "function": "submit",
+        "identical": true,
+        "historical_ast_sha256": "4a7a55786b2268bfd76b15084a918191947fa34f3dbe315753ee605f10c9239d",
+        "current_ast_sha256": "4a7a55786b2268bfd76b15084a918191947fa34f3dbe315753ee605f10c9239d"
+      },
+      {
+        "function": "query",
+        "identical": true,
+        "historical_ast_sha256": "8824b6151312457cfa5741ca348e97802a811821ef910a1432a12f793c5de9f0",
+        "current_ast_sha256": "8824b6151312457cfa5741ca348e97802a811821ef910a1432a12f793c5de9f0"
+      },
+      {
+        "function": "read_request",
+        "identical": true,
+        "historical_ast_sha256": "f59f15544053b94d8609d56785e265724f1b32c570859c1299042594b98f7e2d",
+        "current_ast_sha256": "f59f15544053b94d8609d56785e265724f1b32c570859c1299042594b98f7e2d"
+      },
+      {
+        "function": "validate_results",
+        "identical": true,
+        "historical_ast_sha256": "f9612ee51176a449f0d6a9f19ca28db1aa32f834e777611bb3fc368ada5a4dd4",
+        "current_ast_sha256": "f9612ee51176a449f0d6a9f19ca28db1aa32f834e777611bb3fc368ada5a4dd4"
+      },
+      {
+        "function": "query_ids",
+        "identical": true,
+        "historical_ast_sha256": "02c5047b7fa4b15c5ddf718c47691b4bfbccc58756905248317c4a2354210ae1",
+        "current_ast_sha256": "02c5047b7fa4b15c5ddf718c47691b4bfbccc58756905248317c4a2354210ae1"
+      }
+    ],
+    "observed_current_changes": "Additional allowed package ID constants and authorization scope membership; examined serialization, submission, query and result parsing functions unchanged."
+  },
+  "controls": [
+    {
+      "shard": "controls",
+      "batch": {
+        "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_cz.json",
+        "sha256": "cd30750e22fc6d2e2a149673f93a9a1598e28fb1b70b2ac3c3e203ccc5355849",
+        "bytes": 286
+      },
+      "batch_id": "control_cz",
+      "request_sha256": "d9b7c2f5337b654e24946d548b825fa2c649fe6f78fa32efdaee9b9c7b2c8311",
+      "request": {
+        "circuit": [
+          "CZ Q0 Q1\nM Q0\nM Q1"
+        ],
+        "computerCode": "tianyan_swn",
+        "is_verify": true,
+        "lab_id": null,
+        "lab_name": null,
+        "language": "qcis",
+        "name": "E07_hwmatched_control_20260908_v1_control_cz",
+        "nm": [
+          {
+            "add_type": 1,
+            "gates": [
+              "cz"
+            ],
+            "noise_id": 0
+          }
+        ],
+        "noise": [
+          {
+            "data": {
+              "num_qubits": 2,
+              "prob": 0.2
+            },
+            "id": 0,
+            "noise_type": "depolarizing"
+          }
+        ],
+        "shots": 1024
+      },
+      "local_frozen_sdk_sha256": "fafdc0e1a4a703cdefcba63807cf9d63fa5fdcb729cf6206205fee4c50365eba",
+      "no_terminal_crlf": true,
+      "rules_network_field": "nm",
+      "rules_preserved": true,
+      "shots": 1024
+    },
+    {
+      "shard": "controls",
+      "batch": {
+        "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_cz_spectator.json",
+        "sha256": "e1e3437fd0fcf701a961805fd997db97eaa9049120f6f2844cf73746a01e5592",
+        "bytes": 320
+      },
+      "batch_id": "control_cz_spectator",
+      "request_sha256": "ce6b50a57e5cc7f670e92e644176d1515e78c52fa56d9ce39786b6b2b9a01f84",
+      "request": {
+        "circuit": [
+          "X Q2\nCZ Q0 Q1\nM Q0\nM Q1\nM Q2"
+        ],
+        "computerCode": "tianyan_swn",
+        "is_verify": true,
+        "lab_id": null,
+        "lab_name": null,
+        "language": "qcis",
+        "name": "E07_hwmatched_control_20260908_v1_control_cz_spectator",
+        "nm": [
+          {
+            "add_type": 1,
+            "gates": [
+              "cz"
+            ],
+            "noise_id": 0
+          }
+        ],
+        "noise": [
+          {
+            "data": {
+              "num_qubits": 2,
+              "prob": 0.2
+            },
+            "id": 0,
+            "noise_type": "depolarizing"
+          }
+        ],
+        "shots": 1024
+      },
+      "local_frozen_sdk_sha256": "fafdc0e1a4a703cdefcba63807cf9d63fa5fdcb729cf6206205fee4c50365eba",
+      "no_terminal_crlf": true,
+      "rules_network_field": "nm",
+      "rules_preserved": true,
+      "shots": 1024
+    },
+    {
+      "shard": "controls",
+      "batch": {
+        "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_rx.json",
+        "sha256": "20c3ec5c902120b10a019d741f450ef941efc734e3d7473361f3d48975576597",
+        "bytes": 293
+      },
+      "batch_id": "control_rx",
+      "request_sha256": "0d63664a4dd872ad26adf532a129e511ceb2a325c412e73c7dee83aedf1b2ad8",
+      "request": {
+        "circuit": [
+          "RX Q0 3.141592653589793\nM Q0"
+        ],
+        "computerCode": "tianyan_swn",
+        "is_verify": true,
+        "lab_id": null,
+        "lab_name": null,
+        "language": "qcis",
+        "name": "E07_hwmatched_control_20260908_v1_control_rx",
+        "nm": [
+          {
+            "add_type": 1,
+            "gates": [
+              "rx"
+            ],
+            "noise_id": 0
+          }
+        ],
+        "noise": [
+          {
+            "data": {
+              "num_qubits": 1,
+              "prob": 0.2
+            },
+            "id": 0,
+            "noise_type": "depolarizing"
+          }
+        ],
+        "shots": 1024
+      },
+      "local_frozen_sdk_sha256": "fafdc0e1a4a703cdefcba63807cf9d63fa5fdcb729cf6206205fee4c50365eba",
+      "no_terminal_crlf": true,
+      "rules_network_field": "nm",
+      "rules_preserved": true,
+      "shots": 1024
+    },
+    {
+      "shard": "controls",
+      "batch": {
+        "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_ry.json",
+        "sha256": "86ccb80ac937fdd8187a80779304673efb007e6ae858df4a65e556cd8e5b43dd",
+        "bytes": 293
+      },
+      "batch_id": "control_ry",
+      "request_sha256": "86925759640f4ee16dbbdd9d548a996c7c3d1c335fecc82386742ff077758deb",
+      "request": {
+        "circuit": [
+          "RY Q0 3.141592653589793\nM Q0"
+        ],
+        "computerCode": "tianyan_swn",
+        "is_verify": true,
+        "lab_id": null,
+        "lab_name": null,
+        "language": "qcis",
+        "name": "E07_hwmatched_control_20260908_v1_control_ry",
+        "nm": [
+          {
+            "add_type": 1,
+            "gates": [
+              "ry"
+            ],
+            "noise_id": 0
+          }
+        ],
+        "noise": [
+          {
+            "data": {
+              "num_qubits": 1,
+              "prob": 0.2
+            },
+            "id": 0,
+            "noise_type": "depolarizing"
+          }
+        ],
+        "shots": 1024
+      },
+      "local_frozen_sdk_sha256": "fafdc0e1a4a703cdefcba63807cf9d63fa5fdcb729cf6206205fee4c50365eba",
+      "no_terminal_crlf": true,
+      "rules_network_field": "nm",
+      "rules_preserved": true,
+      "shots": 1024
+    },
+    {
+      "shard": "controls",
+      "batch": {
+        "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_rz.json",
+        "sha256": "202a4e8c4428c797304a95cb0e16ec8ae62521c787dc428663fa4c83e6780bdf",
+        "bytes": 277
+      },
+      "batch_id": "control_rz",
+      "request_sha256": "07293cb5a0e4f7687ed582ce14c8f2e8afe1eb22743af346f824292f3953081d",
+      "request": {
+        "circuit": [
+          "RZ Q0 0\nM Q0"
+        ],
+        "computerCode": "tianyan_swn",
+        "is_verify": true,
+        "lab_id": null,
+        "lab_name": null,
+        "language": "qcis",
+        "name": "E07_hwmatched_control_20260908_v1_control_rz",
+        "nm": [
+          {
+            "add_type": 1,
+            "gates": [
+              "rz"
+            ],
+            "noise_id": 0
+          }
+        ],
+        "noise": [
+          {
+            "data": {
+              "num_qubits": 1,
+              "prob": 0.2
+            },
+            "id": 0,
+            "noise_type": "depolarizing"
+          }
+        ],
+        "shots": 1024
+      },
+      "local_frozen_sdk_sha256": "fafdc0e1a4a703cdefcba63807cf9d63fa5fdcb729cf6206205fee4c50365eba",
+      "no_terminal_crlf": true,
+      "rules_network_field": "nm",
+      "rules_preserved": true,
+      "shots": 1024
+    },
+    {
+      "shard": "controls",
+      "batch": {
+        "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_x.json",
+        "sha256": "ed6e37ea2549878529af7fdf136c2d2b941bd5771b77ae7e90b775c1fdc269e5",
+        "bytes": 271
+      },
+      "batch_id": "control_x",
+      "request_sha256": "1c784751b0c75e5c6a3e9750001d7b5177c3e8f5776d704a4b00a69554f92414",
+      "request": {
+        "circuit": [
+          "X Q0\nM Q0"
+        ],
+        "computerCode": "tianyan_swn",
+        "is_verify": true,
+        "lab_id": null,
+        "lab_name": null,
+        "language": "qcis",
+        "name": "E07_hwmatched_control_20260908_v1_control_x",
+        "nm": [
+          {
+            "add_type": 1,
+            "gates": [
+              "x"
+            ],
+            "noise_id": 0
+          }
+        ],
+        "noise": [
+          {
+            "data": {
+              "num_qubits": 1,
+              "prob": 0.2
+            },
+            "id": 0,
+            "noise_type": "depolarizing"
+          }
+        ],
+        "shots": 1024
+      },
+      "local_frozen_sdk_sha256": "fafdc0e1a4a703cdefcba63807cf9d63fa5fdcb729cf6206205fee4c50365eba",
+      "no_terminal_crlf": true,
+      "rules_network_field": "nm",
+      "rules_preserved": true,
+      "shots": 1024
+    },
+    {
+      "shard": "diagnostic_v2",
+      "batch": {
+        "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/diagnostic_v2/batches/explicit_x.json",
+        "sha256": "0be5256e078125f0598de0941a96beea759e5ac1c1a1ed2c68111bcaed78ed74",
+        "bytes": 294
+      },
+      "batch_id": "explicit_x",
+      "request_sha256": "3cc211cec1e049fcffc1656a337ec363ddd48bdb3109fc103999bda1d53a4522",
+      "request": {
+        "circuit": [
+          "X Q0\nM Q0"
+        ],
+        "computerCode": "tianyan_swn",
+        "is_verify": true,
+        "lab_id": null,
+        "lab_name": null,
+        "language": "qcis",
+        "name": "E07_hwmatched_diagnostic_20260908_v2_explicit_x",
+        "nm": [
+          {
+            "add_type": 0,
+            "gates": [
+              "x"
+            ],
+            "noise_id": 0,
+            "qubits": [
+              0
+            ]
+          }
+        ],
+        "noise": [
+          {
+            "data": {
+              "num_qubits": 1,
+              "prob": 0.2
+            },
+            "id": 0,
+            "noise_type": "depolarizing"
+          }
+        ],
+        "shots": 1024
+      },
+      "local_frozen_sdk_sha256": "611d822d120d15693a41a8bfc915f8965626aa4589a61dc0d6d074c3619b94c2",
+      "no_terminal_crlf": true,
+      "rules_network_field": "nm",
+      "rules_preserved": true,
+      "shots": 1024
+    }
+  ],
+  "identity_comparison": {
+    "target": "tianyan_swn",
+    "credential_name": "TIANYAN176_CONNECTION_KEY",
+    "shots": 1024,
+    "same_sdk_source": true,
+    "run_id_data_epoch_authorization_and_package_names_differ": "Required new run identity; these are governance metadata. The provider request differs only by name for the historical-rule diagnostic."
+  },
+  "status_context": {
+    "source": "PARENT_AGENT_REPORTED_STATUS_IN_THIS_SESSION; not independently refreshed by this offline review",
+    "description": "Six add_type=1 controls and one add_type=0 historical-rule diagnostic accepted; API code 0 with empty resultlist and UI running. First control approximately 40 minutes pending and newest diagnostic approximately 8 minutes at parent report.",
+    "parent_reported_clock_issue": "Approximately 3-second local/remote skew caused an authorization-future failure before login; corrected without replaying any external submission.",
+    "status_observation_timestamp_independent": null
+  },
+  "conclusion": {
+    "zh": "未发现新增客户端序列化或身份差异可解释持续未决；当前证据更支持服务端待处理或运行停滞，根因未确定。add_type=1 的噪声语义尚未验证。",
+    "causal_strength": "Inference from historical request equivalence and parent-reported service state, not a confirmed provider root cause.",
+    "action_boundary": "Continue governed queries of existing Query IDs. No new submission or replay performed by this diagnosis."
+  },
+  "limitations": [
+    "Current diagnostic request is reconstructed from local frozen inputs; this review did not fetch or compare a fresh remote prepared/request snapshot.",
+    "No provider backend logs, scheduler diagnostics, queue position or terminal result were available.",
+    "Same symbolic credential routing and SDK source were verified; credential values were neither read nor compared.",
+    "The historical add_type=0 match reduces support for add_type=1 incompatibility as the sole cause of all seven pending tasks; it does not validate add_type=1 semantics.",
+    "A provider acceptance ID and running UI state do not establish simulator completion or scientific success."
+  ],
+  "sources": [
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/package.json",
+      "sha256": "bcc3f54f9f49e97e73bcf41a5dbe2e093a8aff8484314ad64cd9cdd7666fc667",
+      "bytes": 1343
+    },
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/E07_sdk_noise_repaired_20260908_v7/ledger/batches/historical_depolarizing.json",
+      "sha256": "eaaca9333013a1e615abe45d51ab1ffcef67b96a3cf860028f97ffdeee9972a1",
+      "bytes": 1204
+    },
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/E07_sdk_noise_repaired_20260908_v7/ledger/results/2097159292521222146.json",
+      "sha256": "d5a7b8865b92277eed291ac34af6b58beedd65b71824beea5d809b35d4ff2c22",
+      "bytes": 430
+    },
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/E07_sdk_noise_repaired_20260908_v7/ledger/submit/historical_depolarizing.receipt.json",
+      "sha256": "8161db158fdc344973667e5e9f3e9cf455111471df0b826a927e2af80ddf8675",
+      "bytes": 320
+    },
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/remote_snapshot/implementation/noise_repaired_v7/174751842bfb3ba79ca2742b5eaeaf9f627015e14c1b93c6cd3634f91bca9653/cloud_sdk.py",
+      "sha256": "9dc67485a4567d6769f9550650bfd6f5efd123051aaecc8ca01a5d4ddb908dc0",
+      "bytes": 43475
+    },
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/run_identity.json",
+      "sha256": "2810712c2ce1f248681a1523a4453bac9b09a7f62aa2e7f71dca732c474672dd",
+      "bytes": 1866
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_cz.json",
+      "sha256": "cd30750e22fc6d2e2a149673f93a9a1598e28fb1b70b2ac3c3e203ccc5355849",
+      "bytes": 286
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_cz_spectator.json",
+      "sha256": "e1e3437fd0fcf701a961805fd997db97eaa9049120f6f2844cf73746a01e5592",
+      "bytes": 320
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_rx.json",
+      "sha256": "20c3ec5c902120b10a019d741f450ef941efc734e3d7473361f3d48975576597",
+      "bytes": 293
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_ry.json",
+      "sha256": "86ccb80ac937fdd8187a80779304673efb007e6ae858df4a65e556cd8e5b43dd",
+      "bytes": 293
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_rz.json",
+      "sha256": "202a4e8c4428c797304a95cb0e16ec8ae62521c787dc428663fa4c83e6780bdf",
+      "bytes": 277
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/batches/control_x.json",
+      "sha256": "ed6e37ea2549878529af7fdf136c2d2b941bd5771b77ae7e90b775c1fdc269e5",
+      "bytes": 271
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/manifest.json",
+      "sha256": "19d93903adfca03221c57dbecff5b479f2503a663b51fa98428a7e1eb09faab7",
+      "bytes": 1346
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/package.json",
+      "sha256": "04beaaf120fae140723756c36fa7730756cba8e906ed02108b3ebd83eba7bbd4",
+      "bytes": 1326
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/controls/run_identity.json",
+      "sha256": "18e11125e4d9e8d1c21d123223682aa2ef824dd6355afaeb320cdddee405885f",
+      "bytes": 1593
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/diagnostic_v2/batches/explicit_x.json",
+      "sha256": "0be5256e078125f0598de0941a96beea759e5ac1c1a1ed2c68111bcaed78ed74",
+      "bytes": 294
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/diagnostic_v2/manifest.json",
+      "sha256": "6d7ac21e8ed303229f4e5b2865d28c86749b2cab52e470123152c44ef5acd600",
+      "bytes": 605
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/diagnostic_v2/package.json",
+      "sha256": "0568dd5cc0e9f4ebf3c2161141476fc494d330f7048a6334047b0c9c35955ace",
+      "bytes": 1332
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/diagnostic_v2/run_identity.json",
+      "sha256": "3e3df36449fc4a877872cc80e803f42b0fdd4f9f779fa50115165ea2f7d07862",
+      "bytes": 1598
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_sdk.py",
+      "sha256": "611d822d120d15693a41a8bfc915f8965626aa4589a61dc0d6d074c3619b94c2",
+      "bytes": 43915
+    }
+  ]
+}

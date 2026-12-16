@@ -1,0 +1,17 @@
+{
+  "run_id": "notebook_07_20260909T150657_bab9dc09a55c4fe8bb9aa898dd70c54b",
+  "data_epoch": "stock-monthly-300-20260908-v1-software-six-asset-integration",
+  "seed": 2026090902,
+  "shots": 1024,
+  "epochs": 40,
+  "risk_mode": "factor",
+  "risk_lambda": 1.0,
+  "cost": 0.001,
+  "qaoa_gamma": 0.6,
+  "qaoa_beta": 0.25,
+  "qaoa_mode": "optimize",
+  "input_sha256": "34117b5ff98c3f3bd6d5aea4376afac54422d9fd0d9b9f667cec9e977b245139",
+  "external_calls": 0,
+  "implementation_sha256": "d09f1d05ab43492717c6539cb43b5a0f96c1c784a0bc33f56f4cc1ef73c1323a",
+  "request_sha256": "6bac489a54adb41115e60bd331babd46aa2a67b4c148f2478f3a9bd55eff3ce0"
+}

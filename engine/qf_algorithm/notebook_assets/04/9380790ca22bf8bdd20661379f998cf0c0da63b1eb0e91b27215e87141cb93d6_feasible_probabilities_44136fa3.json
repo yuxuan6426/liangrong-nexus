@@ -1,0 +1,28 @@
+{
+  "title": "三资产可行组合的概率",
+  "run_id": "notebook_04_20260909T155616_6a2f44dba7854bc5baab93136fdeace8",
+  "result_sha256": "2b2db580b7d3ca526f57d1d3c043affd45ecf7819524184a411b1b8f661d1797",
+  "selection": {},
+  "png": "feasible_probabilities_44136fa3.png",
+  "svg": "feasible_probabilities_44136fa3.svg",
+  "png_sha256": "d973fe535431aa8a5a942e1528885a875517b224bb0b428ad2d78c24b8b7a227",
+  "svg_sha256": "69f426f54c4251d0fdae1c583e491246982c8264c46deb3a83664bd9bd46df6a",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

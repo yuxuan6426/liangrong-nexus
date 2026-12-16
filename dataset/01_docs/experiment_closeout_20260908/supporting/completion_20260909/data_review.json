@@ -1,0 +1,11 @@
+{
+  "schema_version": "qf.manuscript-data-review.v1",
+  "status": "PASS",
+  "checked_at": "2026-09-09T01:18:30.265280+00:00",
+  "command": "npm run data:check",
+  "checks_passed": 1020,
+  "frozen_bindings_verified": 685,
+  "input_manifest_sha256": "304242ee5d9ba8d26e3a30bf375ff10801c8a10e1ea6d4631241792b2edfa500",
+  "predictor_fits": 0,
+  "network_calls": 0
+}

@@ -1,0 +1,28 @@
+{
+  "title": "学习代理的标准化系数",
+  "run_id": "notebook_05_20260909T150640_b4a5a2d91ca54a7ea0b305008504c1d1",
+  "result_sha256": "6393e01973bfc3d51eaa71234a37e426934afd61409470b4fb67abac404ca9b6",
+  "selection": {},
+  "png": "proxy_coefficients_44136fa3.png",
+  "svg": "proxy_coefficients_44136fa3.svg",
+  "png_sha256": "2b046187963fd06e93975d9af2bb760be109a66c97cfc06cdbc8ffb31d1afc45",
+  "svg_sha256": "9213e307b2867055f37db895154dbc97032f28b0718b08329cfaaf0baccaa84f",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "特征序号与上方学习代理参数表的行顺序一致。",
+  "drawing_implementation_sha256": "abd4c25a53db453935862a0f61b39963179b01d63ef32ff636ca9e12cda58de2",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

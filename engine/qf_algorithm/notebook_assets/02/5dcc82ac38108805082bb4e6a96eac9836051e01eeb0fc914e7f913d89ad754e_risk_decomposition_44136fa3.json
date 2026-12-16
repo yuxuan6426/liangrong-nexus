@@ -1,0 +1,28 @@
+{
+  "title": "资产方差的因子与特定项",
+  "run_id": "notebook_02_20260909T152543_1f820a2b0cee49649254419369e7004d",
+  "result_sha256": "425f025d67bd4543ee3c68779afcd2c7759f8a428ce8bd70be6913d798781f7b",
+  "selection": {},
+  "png": "risk_decomposition_44136fa3.png",
+  "svg": "risk_decomposition_44136fa3.svg",
+  "png_sha256": "b545528fefd8d98c4daaa74321f04a1f685df12325a65aa550f991255a79a01c",
+  "svg_sha256": "64559f69d0f33f263a2fdefebbc685275c21a7e36f785000a2eb92faa57eb628",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "438fa2d2fa5861680b62eeb2af32d3f9ed7c2a0dea0761117b844c3be6bde88a",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

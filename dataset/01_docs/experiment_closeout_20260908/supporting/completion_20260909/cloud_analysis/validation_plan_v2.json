@@ -1,0 +1,11 @@
+{
+  "schema_version": "qf.cloud-completion-analysis.validation-plan.v2",
+  "run_id": "cloud_matched_completion_20260909_v1",
+  "data_epoch": "hardware-matched-cloud-completion-20260909-v1",
+  "execution_mode": "OFFLINE_INDEPENDENT_NUMERICAL_RECOMPUTATION",
+  "method": "Scalar bitstring-keyed fsum with stable Hellinger norm, batch multiplicity bootstrap and independent percentile interpolation",
+  "analysis_plan_sha256": "f48919bde62cb2e86ed83a5be5caf4a71dfee546055a08f322daded57bfb57fb",
+  "implementation_sha256": "2490e95926f7a0e3b9a8232f94233915064ba917f14b390bb0d7b4cc52347a08",
+  "frozen_at": "2026-09-09T01:09:10.6528978Z",
+  "tolerance": 1E-11
+}

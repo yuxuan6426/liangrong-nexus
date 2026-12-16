@@ -1,0 +1,603 @@
+{
+  "schema_version": "qf.experiment-closeout-document-sources.v1",
+  "role": "CURRENT_DOCUMENT_AND_DIRECT_EVIDENCE_SHA_BINDINGS",
+  "updated_at": "2026-09-08T12:26:01.693017+00:00",
+  "previous_manifest_path": "04_experiments/runs/tianyan176_window_20260908/parent_document_source_manifest.json",
+  "previous_manifest_sha256": "497d78bf1233407c5ec3138164fe6f1770e93267ea41d8ae54796211c192f72a",
+  "files": [
+    {
+      "path": "01_docs/experiment_closeout_20260908/design.md",
+      "sha256": "605b02dfe00a187f46dd1cd2c6fbac7fe03cb7ac8ddca284b41cc845b3a90c19",
+      "bytes": 20078
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/report.md",
+      "sha256": "8d1d7b8005f62b50642a348566cf473f9c26602197182ff0a415fdd160aa04a0",
+      "bytes": 26096
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/reproduction.md",
+      "sha256": "9f2bf488c69b3d4de54652b4e1ce0491864b322a768d71cd31b94a47979b5705",
+      "bytes": 8528
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/audit_hardware_local.py",
+      "sha256": "d70e6340a89fc54537f24df9d602f900d385b1d253e7f1c0bbb22222a352dc64",
+      "bytes": 7251
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/cloud_pending_diagnosis.json",
+      "sha256": "caca0cf6e96f1fa81d9f8392cb3d59729c4b5f81cc07d6ef69f011784ff9796d",
+      "bytes": 24812
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/cloud_pending_diagnosis.md",
+      "sha256": "e9947cab7170962a96de959754844b00423f1bd9731ff6968cc7110214ea7001",
+      "bytes": 2258
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/derivation_attempt_1_failure.json",
+      "sha256": "19aff36f407b8b1047a31bb439765aca7f8b56271af0df2d95471a6d53bb0b55",
+      "bytes": 255
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/derivation_plan.json",
+      "sha256": "f5d52f5c5ffbced2b47a719bd9b9ad6d3dbcefb43c6e81f2e1273b2bbeefe042",
+      "bytes": 710
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/derivation_plan_v2.json",
+      "sha256": "1d5d185a22d5f30e33c79c210aa70107b2ee266201c518d084d71bd9b197cb9a",
+      "bytes": 713
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/derive_existing.py",
+      "sha256": "23a79e0464998fa1a6e93c56f47bc686b6ece7445eb1aeef8ab68f1ff409fff3",
+      "bytes": 13132
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/diagnostics.json",
+      "sha256": "ec5bb4382ab722b68e74225fb85012ad7eda3652ff7e426d9f253a18dc5271ac",
+      "bytes": 1401205
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/hardware_local_review.json",
+      "sha256": "36b587b57d095d1d8af994e67ed6d8204012c2ae446b7bdd5a77a3edeed5b32c",
+      "bytes": 1128
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/hardware_local_review_v2.json",
+      "sha256": "93379ef77c58e9ea740f8ed5bd7ec4e22b2b4587cfb4b7b6c1915110c41b3ec4",
+      "bytes": 1585
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/implementation_snapshots/audit_hardware_local_v1.py",
+      "sha256": "6afe4dcdb9e64bc946ead19198d8316335a463d706e14730d50905f1d7e89a4a",
+      "bytes": 6946
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/source_manifest_before_pending_checkpoint.json",
+      "sha256": "a85a1e2322e8549581dc534a59acc2f3da77bfa96d60c449dd1a18a9cad17f21",
+      "bytes": 10055
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/source_manifest_initial.json",
+      "sha256": "9cd5b1102f6d51d9c13e7d09671bb847e1c4ded41971035f6b9c0828c005ebfc",
+      "bytes": 8672
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/E01/protocol.md",
+      "sha256": "6515ddafee6e40d47f0b23fb41b7c920f4c01f8147b4f6f06374335cf68d135d",
+      "bytes": 2746
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/E02/protocol.md",
+      "sha256": "19e9db6645b88341881675f207e20275bdcca1e3f3a182bdd4f3fde1d2866d39",
+      "bytes": 6748
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/E03/protocol.md",
+      "sha256": "c1ac85747059132bb81a91a3c4339e7cfacfaafd2dd4b377c9a1fd2041e639bf",
+      "bytes": 10457
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/E04/protocol.md",
+      "sha256": "a48814cf587d37857fd8378747d0977a6b4221904ad46a493466a84ea8ad2025",
+      "bytes": 6885
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/E05/protocol.md",
+      "sha256": "917b13837802ea7b46697ff4d469a6e768c497ea5abb3fdff97b3fffea21a04a",
+      "bytes": 3469
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/E06/protocol.md",
+      "sha256": "e23d6cfefdc7200729b3734c72f817ed99142fe9e5f3148dfb9414ea4f155925",
+      "bytes": 4582
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/E07/protocol.md",
+      "sha256": "160a114f5a7efb2355488df31e7c2dd3c52716eb7d5a43e768737a9af3f4ba75",
+      "bytes": 7798
+    },
+    {
+      "path": "04_experiments/protocols/research_revision_20260907/statistical_analysis.md",
+      "sha256": "1b5dd0a8ce30b7a97c6c183d6781642ab91e3fb391267af3d2015cec00918434",
+      "bytes": 4329
+    },
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/audit_result.json",
+      "sha256": "e8a14c1d686802c109b11c3b210fb8848d5b0225ec790430721fe16d508c4ffb",
+      "bytes": 140389
+    },
+    {
+      "path": "04_experiments/runs/cloud_noise_repaired_20260908_v7/report.md",
+      "sha256": "3c9367ded261eb7d28511b43c6fd78ed9370195896647ef9be99008cd11ebbc5",
+      "bytes": 2616
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/source_baseline_20260908T0925Z/baseline_README.md.txt",
+      "sha256": "8ed55031249f1e5f80a243ef4d3ecdb403b243e80326a14cc24313fe10f707ed",
+      "bytes": 10517,
+      "active_source_path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/README.md",
+      "role": "IMMUTABLE_REPORT_SOURCE_BASELINE",
+      "preservation": "Inverse the separately recorded navigation update; exact prior bytes verified against preexisting SHA and length."
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/source_baseline_20260908T0925Z/baseline_experiment_registry.json",
+      "sha256": "d22daf283e86e178d172e2316e874eaad74956e9097596f0abfc875eb53c6d3c",
+      "bytes": 19629,
+      "active_source_path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/experiment_registry.json",
+      "role": "IMMUTABLE_REPORT_SOURCE_BASELINE",
+      "preservation": "Inverse the separately recorded navigation update; exact prior bytes verified against preexisting SHA and length."
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/source_baseline_20260908T0925Z/baseline_hardware_recovery.md.txt",
+      "sha256": "b7cbdb2878db4b43999ecffc3180cc10d786b6f068114aa043c503de5059ca12",
+      "bytes": 5914,
+      "active_source_path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/hardware_recovery.md",
+      "role": "IMMUTABLE_REPORT_SOURCE_BASELINE",
+      "preservation": "Inverse the separately recorded navigation update; exact prior bytes verified against preexisting SHA and length."
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/processed_rebuild/README.md",
+      "sha256": "848cdb0b9ca24ec54f134961c1eb33c4c0a1c6727fc78e93e355c18107618b88",
+      "bytes": 5833
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e05_summary.json",
+      "sha256": "63a75b4a34819caedf003de5df4a2ea2db331f3b7f20d781e8b1e6ae7931d79b",
+      "bytes": 43454
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e06_summary.json",
+      "sha256": "ca7f35b715039350d18e89b393f961b419c5cf7d75c34b61b02c7241117c05b0",
+      "bytes": 69840
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E04.json",
+      "sha256": "9bf9cf45585b2b79bfaebddef133e734dcc36e91c3919d9cb18df86675808353",
+      "bytes": 38832
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E07.json",
+      "sha256": "234f0be4672cbb7c25618910e7842149b4d3f15c68652dc581f93e40be540b0c",
+      "bytes": 8105
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_v1/report_E03_stats.json",
+      "sha256": "83d5d9224ea5bd0e40da0b5b11e9133941705a4c3c3020880858c90efb3e5de3",
+      "bytes": 117871
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/quantum_freeze.json",
+      "sha256": "b6f7a7ef303d3af2e86642d7c6e4eab99c54de1906743080edb1801bea4bc977",
+      "bytes": 329657
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E01_math_v1/result.json",
+      "sha256": "052c9bcc980eea09b73f1ae0d0e776c1bdf24ea44ac5f58173360d7150914897",
+      "bytes": 24359
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E02_mapping_v1/freeze.json",
+      "sha256": "2da044f8a45233e16b38071cc3e3f0fa78d00cd914996bf738a5eeab71ae4623",
+      "bytes": 147224
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E02_mapping_v1/result.json",
+      "sha256": "9ef2c585bd17b17d576ef48e284306041bc114b9a6d01411da47375f970f41d2",
+      "bytes": 3775
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/stock_v1/freeze.json",
+      "sha256": "691014099b17a5ef6c0567bd7dc233685574a7973dfdec193ef0eb5211c647ca",
+      "bytes": 54691
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/README.md",
+      "sha256": "c28d77e34e2862eb040f409bfbe2e0ae4fc4a3d5c888a85d2765ca1709f84dd1",
+      "bytes": 3746
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud_pending_checkpoint.json",
+      "sha256": "62489944c894df225a4d6ac423a1a5974668dbd7ef0c1c1c255900476a7540f0",
+      "bytes": 1786
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/continuation.md",
+      "sha256": "ab3f0c5cfead65e765d7d91eb5be10ba9ddab323d4a9b74734d1c4a6fabfedba",
+      "bytes": 10863
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/hardware_local_comparison/analysis.json",
+      "sha256": "a8d32de5102586fe8147a6636ee6030fc57834da960cffd3b14401935cfd953b",
+      "bytes": 1962587
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/hardware_local_comparison/figures/gate_count_and_distance.png",
+      "sha256": "3397c3628358830fc86406c1d39131f3519c1ef48d425d16bc96a9c8a6ae82a4",
+      "bytes": 67841
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/hardware_local_comparison/figures/matched_distances.png",
+      "sha256": "324be0a5a640cfb30c5951e30b2b2203ed0a3e799d3258018f621b646b692144",
+      "bytes": 93753
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/implementation_snapshots/hardware_matched_analysis.py",
+      "sha256": "d55d7eda141c74fe0b71232c81cbd80d0aebc3b6b3bff8b4f54dcede8d6ce9e7",
+      "bytes": 8857
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/local_reference/manifest.json",
+      "sha256": "f96e3eda2c91ae4e57cb58c3adf8fb3fcf33f7556edf6fa7a5ab3a3ef5f2ec6a",
+      "bytes": 910989
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/local_resource_summary.json",
+      "sha256": "7919478002af101d71bf148f29c5daec5983a6a046dc2a10d155fcab466e2a22",
+      "bytes": 5476
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/hardware_matched_local.py",
+      "sha256": "7db54c5044fb884dd3485ba117a7bc2a1cbd2694d990a5e48e04aaf66ac67e86",
+      "bytes": 26432
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/stock_finance_actions_README.md",
+      "sha256": "7b2080c8ee943e311293189d38a3cb5681f4c802a6f346287d62b9ea986a1cfe",
+      "bytes": 5851
+    },
+    {
+      "path": "90_checks/hardware_matched_20260908/local_stage/result.json",
+      "sha256": "55dd7e239a9af8890df83d169407336d4ff58c49794c4b97b6de835b5ae267ff",
+      "bytes": 872
+    },
+    {
+      "path": "90_checks/remote_20260908/independent_scientific_review.md",
+      "sha256": "1fe463cf1e67be31e14703d2d25e7b20e8eb1fe3639c8e274250a1beb88aba61",
+      "bytes": 6342
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/recompilation_v3/compilation.json",
+      "sha256": "a535773e9b1b784313ad9d087666a0e30a7e3425a162f010fbc7c69829c9083a",
+      "bytes": 5267
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/recompilation_v3/prior_queries.json",
+      "sha256": "eacec6ed80620ac9325b3a667b2bf37dd3eecfefc839fafea452883a6ca95517",
+      "bytes": 660
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/recompilation_v3/result.json",
+      "sha256": "f9506ef25823c8fdfdee4fba26f0a4c1a20a3ec797531c1246a2d0bf970a5237",
+      "bytes": 2789
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/recompilation_v3/report.md",
+      "sha256": "20741be399e7e75294edc2e35fc1315d7cc73538c8720c6e2503e9325ad8b302",
+      "bytes": 2272
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/recompile_once.py",
+      "sha256": "e97dcd7f70bb8ce5fcb47a3c0aba1a412b8a8a7ecef46548b0d40e4fd9eafc21",
+      "bytes": 6729
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/launch_production.py",
+      "sha256": "595f3142d1064691924ad9fe3aae0a14fd34e19bf2b91c85d5a16f6350c3e476",
+      "bytes": 3245
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/recompiled_v3/run_identity.json",
+      "sha256": "150cdf03f20374ca4951dabc6b559d632dd682d8f00bd8526dd5f7092f86ac79",
+      "bytes": 1802
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/recompiled_v3/authorization.json",
+      "sha256": "8b32ba3a1fb3e95591c3cf777700b85cb257b18bf9a167a49bca7ea438c78471",
+      "bytes": 679
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/recompiled_v3/manifest.json",
+      "sha256": "799c9d00eb0bb91a026f387ee5b400883f1a369dfa0d42d0f9b125d26fe2e61a",
+      "bytes": 2257
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_recompile_controls.py",
+      "sha256": "32da44066d2acbc113248310fd22fee72ab8f5765551be214625b48d95a33f29",
+      "bytes": 3769
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_recompiled_worker.py",
+      "sha256": "eedebe5df11a4edbaad521332fb2aacc55e9a822f944a18d64cbde0f8c3e7e5e",
+      "bytes": 3818
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/test_cloud_recompiled_worker.py",
+      "sha256": "1404f8c9b8dd17f07bfe8b3ee0123fda5bd15f7e57da3f433b522fd2429d38b9",
+      "bytes": 8181
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/recompilation_v3/terminal_review.json",
+      "sha256": "3a34928fd8082000a5a1d4ebbf60d49dfdd9048ac4febb1d03607fe157c48ab3",
+      "bytes": 17193
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/recompilation_v3/completion_report.md",
+      "sha256": "a6cf9216ef681fb46e0629ae7b96d5a1cc1599f0437d22b091b77e05de306ffd",
+      "bytes": 2726
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/recompilation_v3/old_pollers_stop_receipt.json",
+      "sha256": "181426c619fe710ae0a7b1724969453278e620afc1f7e01aa580cf05297ca462",
+      "bytes": 3652
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/recompiled_v3_terminal_snapshot/retrieval_manifest.json",
+      "sha256": "2ff27385822f01d344bb54ae7b516028bb677d6f1105c8a58c7043d3bd2f30e2",
+      "bytes": 171822
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2/production_manifest.json",
+      "sha256": "079628bcb3695ff432a6bae693bc13f0bdc8d6a07a700fb521e78dbdcb622e7d",
+      "bytes": 3007
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2/production_budget_freeze.json",
+      "sha256": "4985fc68d9073962955ae8b2c14104733b6b865d11b5dfe7ca4a6e778b0fbe20",
+      "bytes": 1824
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2/unsubmitted_parent_admission.json",
+      "sha256": "b05fc2049c5baeff420a4fd922f49cca74b132994b2f6ab26ab12d0646bf9544",
+      "bytes": 2652
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2/dispatch_gate.json",
+      "sha256": "9da68f5ad677d13ff642253f0adfd14238d2fe16e7fbb89be20c1f08bcc8818e",
+      "bytes": 2652
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2/dispatch.intent.json",
+      "sha256": "cb8aad367c3ac0cac827cec30b80296befe11a19bf7bfd38e2d88d0a16a27247",
+      "bytes": 177
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2/dispatch.receipt.json",
+      "sha256": "6c73a012f27a0c72d3c899ecbdef302547b8d47c64c2c21bf3e9f9dc4eb8777c",
+      "bytes": 85
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2_submission_snapshot/retrieval_manifest.json",
+      "sha256": "aa73e274c151e0a9194b838102e390247bf24be0750cf89b87300dd461af10ca",
+      "bytes": 1028068
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/production_v2_once.py",
+      "sha256": "67d7ad1595f5eafbce7c509e4ef776959533a011b9538c4cfe8fff9bb3105226",
+      "bytes": 9561
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/status_compact.py",
+      "sha256": "062a18b9d2a2c5be74551e71c1f8d3b25fdb5d611338abaa03d8148e72bebe7a",
+      "bytes": 2985
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/fetch.py",
+      "sha256": "7883552e618af142489ab2b3a639538cf85636d18d1b6fc12537418c56866f16",
+      "bytes": 4383
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/control.py",
+      "sha256": "a88858b0ac27c29bc85970cb33091ab1d0efbec48f1019d0d95f0da5f89d8933",
+      "bytes": 12200
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/dispatch_status.json",
+      "sha256": "778959aaa2ebfe40c6b5e2ca46db569f4e4c65b1ef9ef20a15fcfe62cbfe4654",
+      "bytes": 15881
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/initial_submission_inventory.json",
+      "sha256": "229e81bf41451a316a4dc9eadb45cf66f44b1d5ef4f041811370600bd420bee3",
+      "bytes": 1823757
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/initial_submission_inventory.md",
+      "sha256": "fc00e16c1a3c2b81d6874d2b9e810ac7dd357780be990a229d44d0bc26d204f0",
+      "bytes": 1778
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/cloud_tests.json",
+      "sha256": "331fcfc8f71379ca5312d0c4a6c8bec78694abe89660c6bb004f121fe57b8923",
+      "bytes": 465
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/cloud_tests.log",
+      "sha256": "7d3a179c4de12bd9d50325ae0464bc2f5ea6f096c6548f5c2e1ca7dd4883dd69",
+      "bytes": 344
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/analysis_interface_review.json",
+      "sha256": "26d688ad881556907c57504db9820183589f18864f0a60777d90d4ee65d33cf4",
+      "bytes": 13141
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/governance_production_v2.json",
+      "sha256": "5f166ed93af429a78088477c64b1e740c9d4c8f4118bed742f198bbdb87c79c8",
+      "bytes": 3162
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_sdk.py",
+      "sha256": "dd131fdeb6e1b06b1147d0af198535d28927478834322307e0ba0dc8b540cf1f",
+      "bytes": 44197
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_sdk_schema.json",
+      "sha256": "9fe07513a5b732817bf993d510e87e5bb5f7b931755c269b47d3d801d518cf55",
+      "bytes": 6093
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_production_pipeline.py",
+      "sha256": "140cf39865b242c35e202bfa495c8c25afd16982f23f97ccef21248f9c936292",
+      "bytes": 10894
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/test_cloud_production_pipeline.py",
+      "sha256": "7854e94fb2e585f5ffb9d86a6bd0609104b95740bba589f09c57f00af9c8bbbc",
+      "bytes": 13042
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_matched_audit.py",
+      "sha256": "0526274dc4c177d69f8e61540e56139c27edb7092fb9798ac104fab074a5f38d",
+      "bytes": 30303
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/test_cloud_matched_audit.py",
+      "sha256": "32d52b9e85131ad6709d7131be4792d3383c3cfb11b6c7ae972fa2a816991319",
+      "bytes": 10223
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/hardware_matched_analysis.py",
+      "sha256": "5b190f5646ea365f88f3e71244630a7efa20e0e6166f1a6ac916e70298233268",
+      "bytes": 11757
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/test_hardware_matched_analysis.py",
+      "sha256": "b14d932f1d24dcd0ecb09cadcbd1c9a04b815d143fd2045bd2e72b1ddfbf64aa",
+      "bytes": 4997
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/plot_hardware_matched.py",
+      "sha256": "4e571ebd244133590bd9d8c150cac59696f8a24cbeed932844d13ced1a9b0c98",
+      "bytes": 6196
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/test_plot_hardware_matched.py",
+      "sha256": "3a866364b998b02340db3b4089f8411a5cf8ccdb7677229c2c759454acbd98b0",
+      "bytes": 2621
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/query_recovery_once.py",
+      "sha256": "aaf82a6b9459ec806b47eed1885011d8548ded04230b3a08f6b22d7418100de5",
+      "bytes": 12885
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/cloud/test_query_recovery_operations.py",
+      "sha256": "173c51c069e4a55ce5e0862762babb91bd64ddcbcd9d001f4ff8d194a50fb650",
+      "bytes": 5584
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_contract.json",
+      "sha256": "1d9d62582579802c5e027a52b605aad0475309535beecdca6e06c33e833258ac",
+      "bytes": 9667
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/status_20260908T1027Z.json",
+      "sha256": "569f185d46d79e6e7da5d2d04a4680ca9bde6c61446b0bd7aa4b6596651adf41",
+      "bytes": 12118
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/checkpoint_20260908T0943Z/review.json",
+      "sha256": "200dc0756cfe7e0b6073478416330b5751657e2ed85ec77f7d551a6f0903ab1b",
+      "bytes": 326622
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_preparation/test_result.json",
+      "sha256": "65d37f449b36d3d16a2f07f5604d96dde4176b42c0911bc84654f765553ca58e",
+      "bytes": 3449
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_preparation/independent_review.json",
+      "sha256": "a9dfe86b55d8ac212eaf921291ff2972aea414f6ac59947df4b49bae318fdb34",
+      "bytes": 19331
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_preparation/readiness.json",
+      "sha256": "79be1c56c3a729e3d960fc75cb63b43a50869c8390bc2835e14855eba3f552f0",
+      "bytes": 4330
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_query_recovery.py",
+      "sha256": "9f8f79c5c8f0fc135c9769d8d66434fad9bbba07c68ec218c60e323eb0623bf6",
+      "bytes": 28867
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/test_cloud_query_recovery.py",
+      "sha256": "61b7d446e78d93797905cba7cf9dddd678d6efee60bddabcf39a8b83d9444260",
+      "bytes": 19655
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/cloud_query_recovery_audit.py",
+      "sha256": "91ed0ff3a0ba94b03d0b94e7b0fe4c3965cffb306401685a6ae514e9e31b4f30",
+      "bytes": 19773
+    },
+    {
+      "path": "05_code/experiments/remote_20260908/test_cloud_query_recovery_audit.py",
+      "sha256": "c6324af8ea9c58fe8efe8e2634b7f044a3bc78374ba32b6869a2ee7b8b8ec4af",
+      "bytes": 10746
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_activation_20260908T1100Z/activation_summary.json",
+      "sha256": "ec0d571d9757de7c313926dcbe5a037052a9ec54dfbb579565118691db168248",
+      "bytes": 42129
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_activation_20260908T1100Z/independent_freeze_review.json",
+      "sha256": "711651cb9304ba10f86a72c88e71f957bd76ed5d8884a31499e3aaac886dd859",
+      "bytes": 285191
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_activation_20260908T1100Z/initial_query_audit.json",
+      "sha256": "285d26b3b9549c8fe78ed471f7e412d6bd0fcd48b315a6cb17356cbd9ca10759",
+      "bytes": 6736
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_activation_20260908T1100Z/initial_checkpoint/retrieval_manifest.json",
+      "sha256": "bc76f6f188dc17d56ff3611a99f9fb773c16a600e5a3c08cfa9346d37597e604",
+      "bytes": 512823
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_activation_20260908T1100Z/README.md",
+      "sha256": "e914242ec3818494e9ced35a0e03731795ffcebf5cf1e3ac1d3b65eacf636dc7",
+      "bytes": 1830
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_activation_20260908T1100Z/capture_new_queries.py",
+      "sha256": "581624adbffdb36d940f9ba6c4e93788b2389c5fd86e5fdb997481e3fa94df87",
+      "bytes": 3688
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/query_recovery_activation_20260908T1100Z/review_initial_checkpoint.py",
+      "sha256": "c772975980e2d06ba9d2cb9e01a4e7d6cc607e4a1243e68c7d9628e6458d64f9",
+      "bytes": 9044
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/production_v2/status_20260908T1104Z.json",
+      "sha256": "0bb806787651bc80e4d9df4330b317651ce682119a0234d1d5d734444caf41f0",
+      "bytes": 28921
+    }
+  ]
+}

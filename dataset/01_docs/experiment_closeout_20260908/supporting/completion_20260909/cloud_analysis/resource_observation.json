@@ -1,0 +1,25 @@
+{
+  "schema_version": "qf.cloud-completion-analysis.resources.v1",
+  "run_id": "cloud_matched_completion_20260909_v1",
+  "data_epoch": "hardware-matched-cloud-completion-20260909-v1",
+  "source_commit": "cd6e11f8d587567da6a99741d22bba3b42d7d330",
+  "workspace_commit": "6541bdc1615348ae5415f66b843facfcf07331b5",
+  "execution_mode": "OFFLINE_LOCAL_READ_ONLY_REPRODUCTION",
+  "scope": "Measured complete read-only numerical reproduction of all 999 pairs and 2000 bootstrap draws per family",
+  "user_cpu_seconds": 1.13,
+  "system_cpu_seconds": 0.6,
+  "wall_seconds": 2.51,
+  "maximum_rss_kib": 158892,
+  "process_exit_status": 0,
+  "external_calls": 0,
+  "source_or_result_writes": 0,
+  "observation_path": "reproduction_resources.txt",
+  "observation_sha256": "4c6db525fcf295312993305a4d019c66df2a57f21c75d15d0fb1fb690b503182",
+  "metric_names": {
+    "hellinger": "H",
+    "h2": "H squared"
+  },
+  "validation_state": "PASS",
+  "markdown_links_checked": 11,
+  "plot_visual_review": "Readable axes, four controls, both families and conditional interval caption verified"
+}

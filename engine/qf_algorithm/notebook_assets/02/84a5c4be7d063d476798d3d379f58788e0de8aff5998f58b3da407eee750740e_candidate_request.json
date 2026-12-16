@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "qf.software-candidate-request.v2",
+  "runId": "notebook_02_20260909T152543_1f820a2b0cee49649254419369e7004d",
+  "dataEpoch": "software-synthetic-2026090902",
+  "stage": "LLM_QAS_AUGMENT",
+  "targetStage": "R2_LLM",
+  "candidateIds": [
+    "qas_00",
+    "qas_01",
+    "qas_02",
+    "qas_03",
+    "qas_04",
+    "qas_05"
+  ],
+  "predictedScores": [
+    0.005019672918811321,
+    0.0050197312160582186,
+    0.005019225076861337,
+    0.005009458120552435,
+    0.005002721302613864,
+    0.004993362927237937
+  ],
+  "feasibleBundles": [
+    {
+      "bundleId": "learned_top5",
+      "candidateIds": [
+        "qas_05",
+        "qas_04",
+        "qas_03",
+        "qas_02",
+        "qas_00"
+      ]
+    },
+    {
+      "bundleId": "catalogue_first5",
+      "candidateIds": [
+        "qas_00",
+        "qas_01",
+        "qas_02",
+        "qas_03",
+        "qas_04"
+      ]
+    }
+  ],
+  "allowedReasonCodes": [
+    "R1_GENERALIZATION",
+    "K_TOPOLOGY_FIT",
+    "ACTIVE_CALIBRATION_FIT",
+    "COMPILE_RESOURCE_EFFICIENCY",
+    "LOCAL_OBJECTIVE_QUALITY",
+    "FROZEN_TIE_BREAK"
+  ],
+  "selection_scope": "SOFTWARE_LOCAL_CATALOGUE",
+  "request_sha256": "20424d0e95d573ec6a89f9574596a8ed331c1b9c83b424a2f71fb525c6e98048",
+  "configuration": {
+    "risk_lambda": 1.0,
+    "cost": 0.001,
+    "qaoa_gamma": 0.6,
+    "qaoa_beta": 0.25,
+    "qaoa_mode": "optimize"
+  },
+  "implementation_sha256": "2ce0850d5ea0d9997b6292c1b82a0bc22ea0f2d4bea30f8c3bfcb78616121b3a"
+}

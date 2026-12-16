@@ -1,0 +1,28 @@
+{
+  "title": "各资产收益分布",
+  "run_id": "notebook_01_20260909T152536_dec135de00104729b0d883182e577696",
+  "result_sha256": "981c8583e64607856d7bb26998f75ea1f5dfc8426e1e3165458a3621fab304b9",
+  "selection": {},
+  "png": "return_distribution_44136fa3.png",
+  "svg": "return_distribution_44136fa3.svg",
+  "png_sha256": "a482ea0bd89c67247cf824f96d1ede40040818e61e26bfb25c5a49cbf3a162ae",
+  "svg_sha256": "7c78dff8acdfbfbc1e9f176d7aeb80ab7d82f476b01ca9de06405c7b41bf47e9",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "438fa2d2fa5861680b62eeb2af32d3f9ed7c2a0dea0761117b844c3be6bde88a",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

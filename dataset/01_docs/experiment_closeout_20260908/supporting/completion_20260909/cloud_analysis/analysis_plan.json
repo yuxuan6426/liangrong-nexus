@@ -1,0 +1,86 @@
+{
+  "schema_version": "qf.cloud-completion-analysis.plan.v1",
+  "experiment_id": "E07",
+  "run_id": "cloud_matched_completion_20260909_v1",
+  "data_epoch": "hardware-matched-cloud-completion-20260909-v1",
+  "frozen_at": "2026-09-09T01:08:05.282241+00:00",
+  "source_commit": "cd6e11f8d587567da6a99741d22bba3b42d7d330",
+  "workspace_commit": "6541bdc1615348ae5415f66b843facfcf07331b5",
+  "execution_mode": "OFFLINE_LOCAL_PAIRED_DESCRIPTIVE_ANALYSIS",
+  "scientific_status": "DESIGN_READY",
+  "archive_status": "ANALYSIS_INPUTS_FROZEN",
+  "release_status": "NOT_RELEASED",
+  "external_calls": 0,
+  "accepted_population": 1000,
+  "valid_population": 999,
+  "terminal_failed_population": 1,
+  "scope": "The observed 999 successful circuits, conditional on the frozen inputs, the archived cloud run and the single hardware calibration snapshot.",
+  "timing": "AFTER_CLOUD_TERMINAL_ARCHIVE_BEFORE_COMPLETION_ANALYSIS",
+  "comparison_pairs": [
+    "cloud_vs_ideal",
+    "cloud_vs_local_noise",
+    "cloud_vs_finite",
+    "cloud_vs_hardware",
+    "hardware_vs_ideal",
+    "hardware_vs_local_noise",
+    "finite_vs_ideal",
+    "local_noise_vs_ideal"
+  ],
+  "effect_contrasts": {
+    "cloud_noise_minus_ideal_tv": "TV(cloud, local_noise) - TV(cloud, ideal)",
+    "cloud_excess_over_finite_tv": "TV(cloud, ideal) - TV(finite, ideal)",
+    "hardware_cloud_minus_ideal_tv": "TV(hardware, cloud) - TV(hardware, ideal)"
+  },
+  "metrics": {
+    "tv": "0.5 * sum(abs(p - q))",
+    "hellinger": "sqrt(0.5 * sum((sqrt(p) - sqrt(q))**2))",
+    "h2": "0.5 * sum((sqrt(p) - sqrt(q))**2); squared Hellinger",
+    "feasible_k3": "Sum of probabilities of 6-bit outcomes with exactly three set bits, for QAOA only"
+  },
+  "axis": {
+    "counts_left_to_right": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "probability_vector_numeric_index": "q0 is the least significant bit",
+    "hardware_physical_counts_left_to_right": [
+      1,
+      2,
+      8,
+      9,
+      15,
+      16
+    ]
+  },
+  "statistics": {
+    "family_order": [
+      "message",
+      "qaoa"
+    ],
+    "seed": 2026090907,
+    "resamples": 2000,
+    "rng": "numpy.random.Generator(PCG64)",
+    "block": "Original five-circuit cloud submission batch; the 999 observed members remain in their original batches",
+    "point_estimate": "Equal weight per observed circuit within family",
+    "bootstrap": "Within each family draw B original batches with replacement; divide all selected observed circuit sums by their selected observed circuit count",
+    "incomplete_block": "The batch containing the single terminal failure contributes its four valid circuits whenever selected",
+    "interval": "2.5th and 97.5th percentiles with linear interpolation",
+    "confidence_scope": "Conditional descriptive interval for this circuit collection and one observed hardware calibration; batches are submission groups, not independent hardware calibrations",
+    "paired_draws": "Identical block indices across all metrics and contrasts within family"
+  },
+  "source_manifest_sha256": "7c58a770a1570b9268b721aacf3a7c66495bf4d1fb43cba0a7a4f2b5d81cede6",
+  "implementation_sha256": "eb435f9b84b7e72e34818b7abfc5c23951b9a658694153b28ff65244cea3af3b",
+  "validation_implementation_sha256": "ac88554484826b0bc7e299aa1af8e573e149a11cc2d024b45c5802750ab11ab9",
+  "stop_rules": [
+    "PARENT_SHA_CHANGED",
+    "CIRCUIT_OR_QUERY_ID_DUPLICATE",
+    "QCIS_OR_AXIS_MISMATCH",
+    "SHOTS_NOT_CONSERVED",
+    "POPULATION_COVERAGE_MISMATCH"
+  ],
+  "production_specification": "Persist identity and parent lineage; compute actual paired metrics and signed contrasts; present counts, effect directions, controls, and conditional intervals for scientific reviewers. Products: JSON, CSV, Python, Markdown, PNG in this directory."
+}

@@ -1,0 +1,28 @@
+{
+  "title": "候选线路的实际求值轨迹",
+  "run_id": "notebook_07_20260909T155642_768dc71629be4874a7be42d922b4a3c9",
+  "result_sha256": "ce5e199014e9e5eb564bd485c6d96e85eeec3d9807234c476460d7bd09ec8560",
+  "selection": {},
+  "png": "optimization_44136fa3.png",
+  "svg": "optimization_44136fa3.svg",
+  "png_sha256": "134453c14a296b23cd918095a4a1d97f6dce817674c57a849301611cf139eefe",
+  "svg_sha256": "ac7a5ad22738c3306715cee619cffd2f95f72930c7c9c9ffea5c9e17e04a57c9",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "deb93ac7d7967650d44f4a982fd71ebd6e0b91249fa33a6b65a9cdf6a9c44175",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

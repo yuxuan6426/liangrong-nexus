@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "qf.d02.core6-model-inputs.v1",
+  "experimentId": "DATA-RELEASE-D02-CORE6",
+  "runId": "d02-core6-model-inputs-20260906",
+  "dataEpoch": "d02-core6-experiment-ready-20260906",
+  "parents": [
+    {
+      "path": "06_datasets/experiment_ready_20260906/d02/model_inputs/features.parquet",
+      "sha256": "bead480f4833964c3160309e20313f93f67f5fe29fd4d98f3c1f51224f74e1b8"
+    },
+    {
+      "path": "06_datasets/experiment_ready_20260906/d02/model_inputs/labels.parquet",
+      "sha256": "2872e81e69d6fda11cba5b80c5b077d4abac54a281f3fc31b940d91af3265366"
+    },
+    {
+      "path": "06_datasets/experiment_ready_20260906/d02/model_inputs/core6_graph_arrays.npz",
+      "sha256": "0d19542754c64ba07f2c6e727ee7d42e3850c3157269c11ba2e46d48445ad064"
+    },
+    {
+      "path": "06_datasets/experiment_ready_20260906/d02/model_inputs/splits.csv",
+      "sha256": "8a2979a55a29f182865773a481c02df8a9964f66bfef6267af44c119b67c4b85"
+    },
+    {
+      "path": "06_datasets/experiment_ready_20260906/d02/model_inputs/anchors.csv",
+      "sha256": "9911c71a2803cb1a59d020ac52536f3e955d4834c29fb08482a7a3411496df31"
+    },
+    {
+      "path": "06_datasets/d02_unified_20260906/derived/same_contract_returns_wide.csv",
+      "sha256": "28eb16714b9ab84352a838d553e7d7b02651c4d00f8d21d2c634181555c4cbc4"
+    },
+    {
+      "path": "scripts/data_release_20260906/prepare_daily.py",
+      "sha256": "053037078cba85c5bbad7e549946ef5c3d2730536de772991ada998ccb5d9f8c"
+    }
+  ],
+  "implementationSha256": "428dbe7300eea5593e5dbeca9a485a56c3bb63a3fcd6806fffc731bd03b667c5",
+  "assetOrder": [
+    "D02-15",
+    "D02-14",
+    "D02-13",
+    "D02-07",
+    "D02-01",
+    "D02-09"
+  ],
+  "featureOrder": [
+    "return_5",
+    "return_20",
+    "downside_5",
+    "downside_20",
+    "volatility_20",
+    "graph_downside_20"
+  ],
+  "sourceLabels": "same-contract next-five-session downside risk; annual252",
+  "graphScope": "Direct six-asset FEVD re-estimation; independent six-asset correlations and all graph variants",
+  "scalerScope": "Six assets pooled TRAIN_ONLY, separately by phase and graph variant",
+  "executionMode": "DATA_PREPARATION_NO_PREDICTOR_FITTING",
+  "scientificStatus": "DESIGN_READY"
+}

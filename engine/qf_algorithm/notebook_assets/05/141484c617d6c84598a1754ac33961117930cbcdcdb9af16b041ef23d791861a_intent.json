@@ -1,0 +1,17 @@
+{
+  "run_id": "notebook_05_20260909T152605_b047765455004eb38c081eea6ed317e2",
+  "data_epoch": "software-synthetic-2026090902",
+  "seed": 2026090902,
+  "shots": 1024,
+  "epochs": 40,
+  "risk_mode": "factor",
+  "risk_lambda": 1.0,
+  "cost": 0.001,
+  "qaoa_gamma": 0.6,
+  "qaoa_beta": 0.25,
+  "qaoa_mode": "optimize",
+  "input_sha256": "294e1b13e4c8b3ab462d2dc6236d00d264fb7b410665e64f895678061ce77731",
+  "external_calls": 0,
+  "implementation_sha256": "2ce0850d5ea0d9997b6292c1b82a0bc22ea0f2d4bea30f8c3bfcb78616121b3a",
+  "request_sha256": "59eb5b2ae8ee4e429f204150f569793303da82ee4c34f74dee75dae40ce9e557"
+}

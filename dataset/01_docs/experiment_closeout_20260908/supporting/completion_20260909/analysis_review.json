@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-09-09T01:14:43.720835+00:00",
+  "scope": "PARENT_REVIEW_OF_CLOUD_ANALYSIS_AND_FIGURE",
+  "source_files_verified": 4410,
+  "valid_circuits": 999,
+  "family_counts": {
+    "message": 500,
+    "qaoa": 499
+  },
+  "valid_shots": 1022976,
+  "metric_review": "TV_AND_H_H2_DEFINITIONS_COUNTS_AXES_SAME_CIRCUIT_NOISE_BINDINGS_AND_EFFECT_CONTRASTS",
+  "bootstrap_review": "ORIGINAL_FAMILY_BLOCKS_WEIGHTED_BY_DRAWN_VALID_CIRCUIT_COUNT",
+  "artifact_checksums": "PASS",
+  "figure_visual_review": "PASS",
+  "reviewed_figure": "cloud_analysis/cloud_paired_tv.png",
+  "external_calls": 0
+}

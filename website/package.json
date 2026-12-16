@@ -1,0 +1,26 @@
+{
+  "name": "qf-intelligence-website",
+  "private": true,
+  "version": "2.1.0",
+  "type": "module",
+  "description": "量融智枢 (Q-Fintelligence) 独立前端产品介绍页 — 面向大学生创赛与 GitHub Pages 部署",
+  "scripts": {
+    "dev": "vite --port 5178",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4178 --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.539.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

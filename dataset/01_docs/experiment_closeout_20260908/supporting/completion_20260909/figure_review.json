@@ -1,0 +1,23 @@
+{
+  "schema_version": "qf.manuscript-figure-review.v1",
+  "status": "PASS",
+  "observed_at": "2026-09-09T01:19:28.060138+00:00",
+  "review": "VISUAL_READBACK_LABELS_AXES_SAMPLES_AND_CONDITIONAL_INTERVALS",
+  "figures": [
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/hardware_local_comparison/figures/matched_distances.png",
+      "sha256": "324be0a5a640cfb30c5951e30b2b2203ed0a3e799d3258018f621b646b692144",
+      "status": "PASS"
+    },
+    {
+      "path": "04_experiments/runs/hardware_matched_reference_20260908_v1/hardware_local_comparison/figures/gate_count_and_distance.png",
+      "sha256": "3397c3628358830fc86406c1d39131f3519c1ef48d425d16bc96a9c8a6ae82a4",
+      "status": "PASS"
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/cloud_paired_tv.png",
+      "sha256": "1b5a254a8ca9deb5a1a13dde617f9fb5caa868284f1eed5e71039c04eab04519",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "可行组合的收益、风险与费用",
+  "run_id": "notebook_03_20260909T162334_bac7e74472c44ae29e243eb793bc7b29",
+  "result_sha256": "5ff071d6966ef4e61fd241688401612211706d8b82c0c79b4dde3a30d2f26e8f",
+  "selection": {},
+  "png": "objective_components_44136fa3.png",
+  "svg": "objective_components_44136fa3.svg",
+  "png_sha256": "651657137dbd08ad4b99752f68cdb0b6159a9165a167f1ff355b524d341ea9ad",
+  "svg_sha256": "b6be235c7a1b8ffa5ef66e1d5e37b32ddd0310da47fe7e089869b8e4036d8141",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "b8c966689dbb975bb4c69383ec71d38ba2cb46c7d906b61a0ebc3af46847a6a5",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

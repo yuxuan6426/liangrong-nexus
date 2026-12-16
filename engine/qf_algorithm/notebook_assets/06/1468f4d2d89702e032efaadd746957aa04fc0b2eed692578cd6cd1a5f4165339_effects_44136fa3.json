@@ -1,0 +1,28 @@
+{
+  "title": "十五项主比较的效应与区间",
+  "run_id": "notebook_06_20260909T152058_885f5ecd447e4f12a6ae433034119af6",
+  "result_sha256": "325ea15d9d3c00548f1b91d74ad7156de92f2a378e6a1f1c3e38919a13364a95",
+  "selection": {},
+  "png": "effects_44136fa3.png",
+  "svg": "effects_44136fa3.svg",
+  "png_sha256": "ef7bc4f5a3fe7214668e3dfb1f3f37ec9f8ed1814438d48cf37f754a4999312c",
+  "svg_sha256": "cac8bfb7e15dc9224afc008fe57feef47cab160e358e5768c00a848ec781ef20",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "比较序号与十五项主比较复算表的行顺序一致；各项效应沿用原实验指标与统计单位。",
+  "drawing_implementation_sha256": "abd4c25a53db453935862a0f61b39963179b01d63ef32ff636ca9e12cda58de2",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

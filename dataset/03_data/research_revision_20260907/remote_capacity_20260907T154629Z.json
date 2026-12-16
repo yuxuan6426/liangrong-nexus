@@ -1,0 +1,178 @@
+{
+  "schema_version": "qf.remote-capacity-observation.v1",
+  "observation_id": "remote_capacity_20260907T154629Z",
+  "observed_at": "2026-09-07T15:46:29.694334+00:00",
+  "source_commit": "5b5c9ee0cc2377c5958604ecf0bc7e06029488dc",
+  "ssh_alias": "aliyun-wuying",
+  "operation": "READ_ONLY_RESOURCE_INVENTORY",
+  "scientific_role": "INFRASTRUCTURE_CAPACITY_OBSERVATION",
+  "new_formal_experiments": 0,
+  "package_specification": {
+    "source": "USER_PROVIDED_CURRENT_PACKAGE",
+    "cpu_cores": 16,
+    "gpu_name": "NVIDIA RTX5880",
+    "gpu_memory_gib": 8,
+    "memory_gib": 32,
+    "system_disk_gib": 2000,
+    "data_disk_gib": 2000,
+    "network_bandwidth_mbps": 100
+  },
+  "observed": {
+    "cpu_logical": 16,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "memory_total_bytes": 33244860416,
+    "memory_available_bytes": 31261986816,
+    "gpu_name": "NVIDIA RTX5880-Ada-8Q",
+    "gpu_memory_total_mib": 8192,
+    "gpu_memory_free_mib": 7094,
+    "gpu_driver_version": "570.172.18",
+    "system_block_device": "/dev/nvme0n1",
+    "system_block_device_bytes": 2147483648000,
+    "data_block_device": "/dev/nvme1n1",
+    "data_block_device_bytes": 2147483648000,
+    "filesystems": {
+      "/": {
+        "total_bytes": 2113435762688,
+        "available_bytes": 2009388851200,
+        "writable": false
+      },
+      "/home": {
+        "total_bytes": 2113444261888,
+        "available_bytes": 2025084690432,
+        "writable": false
+      },
+      "/home/admin/Downloads": {
+        "total_bytes": 2113444261888,
+        "available_bytes": 2025084690432,
+        "writable": true
+      },
+      "/home/admin/.local/share/qf-remote-experiments": {
+        "total_bytes": 2113444261888,
+        "available_bytes": 2025084690432,
+        "writable": true
+      }
+    },
+    "data_root": "/home/admin/.local/share/qf-remote-experiments",
+    "data_mountpoint": "/home",
+    "data_partition": "/dev/nvme1n1p1",
+    "network_throughput_observation": "PACKAGE_SPECIFICATION_RECORDED"
+  },
+  "execution_policy": {
+    "cpu_slots": 16,
+    "memory_mib": 24576,
+    "budget_source": "E01_E07_APPROVED_DESIGN_AND_REMOTE_EXECUTOR",
+    "minimum_free_disk_fraction": 0.2,
+    "data_chunk_max_bytes": 8388608,
+    "raw_clean_derived": "SEPARATE_WITH_SHA_LINEAGE",
+    "gpu_execution_stage": "DEVICE_INVENTORY_COMPLETE; BACKEND_AND_JOB_BUDGET_FREEZE_AT_IMPLEMENTATION",
+    "incremental_spend_max": 0
+  },
+  "raw_observation": {
+    "observed_at": "2026-09-07T15:46:29.694334+00:00",
+    "uid": 1000,
+    "cpu_logical": 16,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "memory_bytes": {
+      "MemTotal": 33244860416,
+      "MemAvailable": 31261986816,
+      "SwapTotal": 8589930496,
+      "SwapFree": 8589930496
+    },
+    "mounts": {
+      "/": {
+        "exit_code": 0,
+        "stdout": "{\n   \"filesystems\": [\n      {\n         \"target\": \"/\",\n         \"source\": \"/dev/nvme0n1p3\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime\"\n      }\n   ]\n}",
+        "stderr": ""
+      },
+      "/home": {
+        "exit_code": 0,
+        "stdout": "{\n   \"filesystems\": [\n      {\n         \"target\": \"/home\",\n         \"source\": \"/dev/nvme1n1p1\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime\"\n      },{\n         \"target\": \"/home\",\n         \"source\": \"/dev/nvme1n1p1\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime\"\n      }\n   ]\n}",
+        "stderr": ""
+      },
+      "/home/admin/Downloads": {
+        "exit_code": 0,
+        "stdout": "{\n   \"filesystems\": [\n      {\n         \"target\": \"/home\",\n         \"source\": \"/dev/nvme1n1p1\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime\"\n      },{\n         \"target\": \"/home\",\n         \"source\": \"/dev/nvme1n1p1\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime\"\n      }\n   ]\n}",
+        "stderr": ""
+      },
+      "/home/admin/.local/share/qf-remote-experiments": {
+        "exit_code": 0,
+        "stdout": "{\n   \"filesystems\": [\n      {\n         \"target\": \"/home\",\n         \"source\": \"/dev/nvme1n1p1\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime\"\n      },{\n         \"target\": \"/home\",\n         \"source\": \"/dev/nvme1n1p1\",\n         \"fstype\": \"ext4\",\n         \"options\": \"rw,relatime\"\n      }\n   ]\n}",
+        "stderr": ""
+      }
+    },
+    "filesystems": {
+      "/": {
+        "total_bytes": 2113435762688,
+        "available_bytes": 2009388851200,
+        "writable": false
+      },
+      "/home": {
+        "total_bytes": 2113444261888,
+        "available_bytes": 2025084690432,
+        "writable": false
+      },
+      "/home/admin/Downloads": {
+        "total_bytes": 2113444261888,
+        "available_bytes": 2025084690432,
+        "writable": true
+      },
+      "/home/admin/.local/share/qf-remote-experiments": {
+        "total_bytes": 2113444261888,
+        "available_bytes": 2025084690432,
+        "writable": true
+      }
+    },
+    "gpu": {
+      "exit_code": 0,
+      "stdout": "NVIDIA RTX5880-Ada-8Q, 8192, 7094, 570.172.18",
+      "stderr": ""
+    },
+    "block_devices": {
+      "exit_code": 0,
+      "stdout": "{\n   \"blockdevices\": [\n      {\n         \"name\": \"nvme1n1\",\n         \"type\": \"disk\",\n         \"size\": 2147483648000,\n         \"mountpoints\": [\n             null\n         ],\n         \"children\": [\n            {\n               \"name\": \"nvme1n1p1\",\n               \"type\": \"part\",\n               \"size\": 2147482582528,\n               \"mountpoints\": [\n                   \"/home\", \"/home\"\n               ]\n            }\n         ]\n      },{\n         \"name\": \"nvme0n1\",\n         \"type\": \"disk\",\n         \"size\": 2147483648000,\n         \"mountpoints\": [\n             null\n         ],\n         \"children\": [\n            {\n               \"name\": \"nvme0n1p1\",\n               \"type\": \"part\",\n               \"size\": 1048576,\n               \"mountpoints\": [\n                   null\n               ]\n            },{\n               \"name\": \"nvme0n1p2\",\n               \"type\": \"part\",\n               \"size\": 209715200,\n               \"mountpoints\": [\n                   null\n               ]\n            },{\n               \"name\": \"nvme0n1p3\",\n               \"type\": \"part\",\n               \"size\": 2147271818752,\n               \"mountpoints\": [\n                   \"/\"\n               ]\n            }\n         ]\n      },{\n         \"name\": \"nvme2n1\",\n         \"type\": \"disk\",\n         \"size\": 22548578304,\n         \"mountpoints\": [\n             null\n         ],\n         \"children\": [\n            {\n               \"name\": \"nvme2n1p1\",\n               \"type\": \"part\",\n               \"size\": 8588886016,\n               \"mountpoints\": [\n                   \"/root/.wuying\", \"/tmp/cups-cpd\", \"/tmp/audio\", \"/tmp/.asp\", \"/tmp/.wuying-unix\", \"/tmp/.X11-unix\", \"/usr/lib/cups/backend/cups-cpd\", \"/usr/local/bin/systemd-detect-virt\", \"/usr/local/wuying\", \"/etc/tproxy\", \"/var/log/wuying\", \"/var/lib/cloud/seed/nocloud\", \"/opt/Alibaba/wuying/lincore-clientagent\", \"/tmp/.lyncserver/services\", \"/media\"\n               ]\n            }\n         ]\n      }\n   ]\n}",
+      "stderr": ""
+    }
+  },
+  "validation": {
+    "ssh_readback": "PASS",
+    "two_2000_gib_devices": "PASS",
+    "project_data_root_on_expanded_data_disk": "PASS",
+    "gpu_8_gib_visible": "PASS",
+    "existing_execution_budget_fits_visible_resources": "PASS"
+  },
+  "previous_runtime_profile_sha256": "628756cf6fef2d56d5750cc6a1df42c8a4d445b7dc86e373f68be8c9137647ba"
+}

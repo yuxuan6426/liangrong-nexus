@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "qf.run-config.v2",
+  "seed": 2026090902,
+  "shots": 1024,
+  "epochs": 40,
+  "risk_mode": "factor",
+  "frozen": false,
+  "output_dir": "outputs"
+}

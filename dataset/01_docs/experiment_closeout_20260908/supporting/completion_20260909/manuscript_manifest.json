@@ -1,0 +1,86 @@
+{
+  "schema_version": "qf.completed-manuscripts-manifest.v1",
+  "run_id": "experiment_manuscripts_20260909",
+  "data_epoch": "completed-experiment-manuscripts-20260909-v1",
+  "source_commit": "cd6e11f8d587567da6a99741d22bba3b42d7d330",
+  "workspace_commit": "6541bdc1615348ae5415f66b843facfcf07331b5",
+  "observed_at": "2026-09-09T01:48:51.205217+00:00",
+  "state": "COMPLETED",
+  "execution_mode": "OFFLINE_LOCAL_DOCUMENTATION_AND_RECOMPUTATION",
+  "scientific_status": "LOCAL_VERIFIED",
+  "archive_status": "LOCAL_SHA_SEALED",
+  "release_status": "LOCAL_REVIEW",
+  "provider_calls": 0,
+  "remote_connections": 0,
+  "formal_artifacts": [
+    {
+      "path": "01_docs/experiment_closeout_20260908/design.md",
+      "bytes": 31781,
+      "sha256": "b9471be7e02b624cb91165bada719bc720fd6a50d545c1045a34d11c5d18f733"
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/report.md",
+      "bytes": 43645,
+      "sha256": "98d03767c0ba36eb95bce18a75beb0285d793c217cfeac3a40a3f9dad54d37e4"
+    },
+    {
+      "path": "01_docs/experiment_closeout_20260908/reproduction.md",
+      "bytes": 19281,
+      "sha256": "7d794bf7517e5228412b473168c6f1a70b3a08aea16d4938f755161e536e2988"
+    }
+  ],
+  "numeric_sources": [
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E01_math_v1/result.json",
+      "bytes": 24359,
+      "sha256": "052c9bcc980eea09b73f1ae0d0e776c1bdf24ea44ac5f58173360d7150914897"
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/results/E02_mapping_v1/result.json",
+      "bytes": 3775,
+      "sha256": "9ef2c585bd17b17d576ef48e284306041bc114b9a6d01411da47375f970f41d2"
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_v1/report_E03_stats.json",
+      "bytes": 117871,
+      "sha256": "83d5d9224ea5bd0e40da0b5b11e9133941705a4c3c3020880858c90efb3e5de3"
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E04.json",
+      "bytes": 38832,
+      "sha256": "9bf9cf45585b2b79bfaebddef133e734dcc36e91c3919d9cb18df86675808353"
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e05_summary.json",
+      "bytes": 43454,
+      "sha256": "63a75b4a34819caedf003de5df4a2ea2db331f3b7f20d781e8b1e6ae7931d79b"
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/e06_summary.json",
+      "bytes": 69840,
+      "sha256": "ca7f35b715039350d18e89b393f961b419c5cf7d75c34b61b02c7241117c05b0"
+    },
+    {
+      "path": "04_experiments/runs/e01_e07_remote_20260907T160709Z/remote_results/finance_actions_v2/report_E07.json",
+      "bytes": 8105,
+      "sha256": "234f0be4672cbb7c25618910e7842149b4d3f15c68652dc581f93e40be540b0c"
+    }
+  ],
+  "cloud_manifest": {
+    "path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/cloud_analysis/artifact_manifest.json",
+    "sha256": "d570fa6d6f136519189910587c501185662a8cdb9f90648bd0ba3be4fa14315f"
+  },
+  "baseline_index": {
+    "path": "04_experiments/runs/experiment_scope_20260909/baseline.json",
+    "sha256": "6ccdefb5b3c9ecd821e5a36cc70ce93357007a0c73f103420a9ca80dc83c526f"
+  },
+  "independent_review": {
+    "path": "01_docs/experiment_closeout_20260908/supporting/completion_20260909/independent_manuscript_review.json",
+    "sha256": "7184146c89aa23712fd44dbe5798de444f794cb71d419bf7dbd91d6074036a93"
+  },
+  "full_workspace_validation": {
+    "path": "90_checks/completed_manuscripts_20260909_validation.json",
+    "sha256": "46292fad4e4b077df76d7dac7195828a368ce071204565955589ac54754c3d8b",
+    "checked_at": "2026-09-09T01:47:32.860877+00:00"
+  }
+}

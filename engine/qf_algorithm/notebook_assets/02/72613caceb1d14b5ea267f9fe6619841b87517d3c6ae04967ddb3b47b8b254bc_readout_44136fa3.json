@@ -1,0 +1,28 @@
+{
+  "title": "量子可测读出：2024-08-14",
+  "run_id": "notebook_02_20260909T162325_c82b935676e84a7fb8eb3fbdd093719c",
+  "result_sha256": "8b99b405ac9c58f889c9cebe9181f090bf3a942424ecfcce3556b96e99a913e5",
+  "selection": {},
+  "png": "readout_44136fa3.png",
+  "svg": "readout_44136fa3.svg",
+  "png_sha256": "27353ce28a15441e10867d5249252aa723c67797410593a8d589ed26529d9742",
+  "svg_sha256": "0c12e0305b95776c1a9a869c3d4a67938b9f349a8c0a0c4b7b8ab2884b3756e9",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "b8c966689dbb975bb4c69383ec71d38ba2cb46c7d906b61a0ebc3af46847a6a5",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

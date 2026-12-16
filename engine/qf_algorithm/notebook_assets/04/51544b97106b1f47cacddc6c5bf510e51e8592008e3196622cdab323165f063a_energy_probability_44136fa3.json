@@ -1,0 +1,28 @@
+{
+  "title": "组合目标与测量概率",
+  "run_id": "notebook_04_20260909T150634_67de561ce2064beb929b25e42f0bf1b4",
+  "result_sha256": "7f1bda6f42751fdd025a5669063fe25fd2f80c03afc02d43f1bb05bd3b962f37",
+  "selection": {},
+  "png": "energy_probability_44136fa3.png",
+  "svg": "energy_probability_44136fa3.svg",
+  "png_sha256": "2a2a2badb8de82e3d659aa389ef3c3d05fe18f2f6a27606188b0594eab39075a",
+  "svg_sha256": "b8999f7b7f795b4dc334cfaf899b935e86054c0509431498329d45147357c2aa",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "abd4c25a53db453935862a0f61b39963179b01d63ef32ff636ca9e12cda58de2",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

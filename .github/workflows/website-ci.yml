@@ -1,0 +1,28 @@
+name: Website Build Check
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "website/**"
+      - ".github/workflows/website-ci.yml"
+  workflow_dispatch:
+
+jobs:
+  build-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: "website/package-lock.json"
+      - name: Install dependencies
+        working-directory: website
+        run: npm ci
+      - name: Typecheck and build
+        working-directory: website
+        run: npm run build

@@ -1,0 +1,28 @@
+{
+  "title": "量子可测读出：2024-08-14",
+  "run_id": "notebook_02_20260909T152030_e072467836d440f9b59496eb519366d3",
+  "result_sha256": "67c2bc17162735232609a6d166c3255f654f747996a933eca7c28c476e39e696",
+  "selection": {},
+  "png": "readout_44136fa3.png",
+  "svg": "readout_44136fa3.svg",
+  "png_sha256": "27353ce28a15441e10867d5249252aa723c67797410593a8d589ed26529d9742",
+  "svg_sha256": "77ea8558f9f72f7afe0510f99f5b5e33888eafb678a5caf7d2578868b86b6600",
+  "dpi": 600,
+  "width_inches": 6.1,
+  "fonts": {
+    "cjk": {
+      "path": "/mnt/c/Windows/Fonts/simsun.ttc",
+      "family": "SimSun",
+      "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab"
+    },
+    "western": {
+      "path": "/mnt/c/Windows/Fonts/times.ttf",
+      "family": "Times New Roman",
+      "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5"
+    }
+  },
+  "caption": "",
+  "drawing_implementation_sha256": "abd4c25a53db453935862a0f61b39963179b01d63ef32ff636ca9e12cda58de2",
+  "insert_width_cm": 15.5,
+  "minimum_effective_font_points": 12.004646960113593
+}

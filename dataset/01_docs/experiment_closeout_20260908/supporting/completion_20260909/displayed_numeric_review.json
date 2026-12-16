@@ -1,0 +1,48 @@
+{
+  "schema_version": "qf.manuscript-display-review.v1",
+  "status": "PASS",
+  "observed_at": "2026-09-09T01:40:12.452712+00:00",
+  "report_sha256": "98d03767c0ba36eb95bce18a75beb0285d793c217cfeac3a40a3f9dad54d37e4",
+  "primary_comparisons": 15,
+  "displayed_numeric_cells": 75,
+  "rounding": "9 significant digits; exact comparison to source rounding",
+  "protected_research_sources": [
+    {
+      "path": "01_docs/release/量融智枢_算法成果答卷_完整稿.md",
+      "sha256": "c045cf33efde422d6564a5b558f748134276b18d50c38e1ec14b5cebc8fda85b",
+      "bytes": 112461,
+      "role": "READ_ONLY_RESEARCH_OR_EXPERIMENT_SOURCE"
+    },
+    {
+      "path": "01_docs/release/量融智枢_内部文献综述.md",
+      "sha256": "6b3ca03242d9ec849ee86e9e0b9cf29374b01daaa04ff6154e5cfcdf88908bda",
+      "bytes": 61296,
+      "role": "READ_ONLY_RESEARCH_OR_EXPERIMENT_SOURCE"
+    },
+    {
+      "path": "02_literature/review/research_revision_20260907/review.md",
+      "sha256": "d0c5e5f9054c37cde741034a560e0a233b60b44258ff96807debeeb283ac9dc4",
+      "bytes": 51209,
+      "role": "READ_ONLY_RESEARCH_OR_EXPERIMENT_SOURCE"
+    },
+    {
+      "path": "02_literature/review/research_revision_20260907/evidence_review.md",
+      "sha256": "b208be9a1bd7de58306ac5047495a252b993075ff20bc4e1a0963f64d3fdfbd0",
+      "bytes": 21911,
+      "role": "READ_ONLY_RESEARCH_OR_EXPERIMENT_SOURCE"
+    },
+    {
+      "path": "02_literature/review/research_revision_20260907/evidence_matrix.json",
+      "sha256": "1f2626ac2df8330a8eb708c6917159e9a02abe716ec313daf9bcdf8e68ccd219",
+      "bytes": 33053,
+      "role": "READ_ONLY_RESEARCH_OR_EXPERIMENT_SOURCE"
+    },
+    {
+      "path": "02_literature/review/research_revision_20260907/bibliography.json",
+      "sha256": "02081d6e8b4ac3773ee18eeb30912593a7cdc2baa5349cd993dcc41adcc0817a",
+      "bytes": 80395,
+      "role": "READ_ONLY_RESEARCH_OR_EXPERIMENT_SOURCE"
+    }
+  ],
+  "external_calls": 0
+}

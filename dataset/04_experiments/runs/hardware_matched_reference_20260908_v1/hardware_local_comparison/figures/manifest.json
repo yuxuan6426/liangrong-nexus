@@ -1,0 +1,12 @@
+{
+  "analysis_sha256": "a8d32de5102586fe8147a6636ee6030fc57834da960cffd3b14401935cfd953b",
+  "plot_code_sha256": "4e0f0b2f494157c1319ea5c9d2421a8dd6d3e56e1460824b5d39840e56909b05",
+  "interval_scope": "95% conditional descriptive intervals across original submission blocks; one calibration snapshot only.",
+  "causal_claim": false,
+  "files": {
+    "gate_count_and_distance.svg": "0c1117f923ea209a41c6424b25b9ec39610d4866758f25c5dd767e5af80ee66a",
+    "matched_distances.png": "324be0a5a640cfb30c5951e30b2b2203ed0a3e799d3258018f621b646b692144",
+    "gate_count_and_distance.png": "3397c3628358830fc86406c1d39131f3519c1ef48d425d16bc96a9c8a6ae82a4",
+    "matched_distances.svg": "23e28af041a4ca028a19a1e3e53f40d24a5326267e031f59596d73ec4716b5bd"
+  }
+}

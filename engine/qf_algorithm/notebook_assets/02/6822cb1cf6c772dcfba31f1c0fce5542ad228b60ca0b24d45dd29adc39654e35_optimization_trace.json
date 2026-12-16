@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": "qf.optimization-trace.v1",
+  "mode": "optimize",
+  "initial_parameters": [
+    0.6,
+    0.25
+  ],
+  "maxiter": 18,
+  "rhobeg": 0.35,
+  "candidates": [
+    {
+      "candidate": "qas_00",
+      "mode": "optimize",
+      "initial_parameters": [
+        0.6,
+        0.25
+      ],
+      "maxiter": 18,
+      "rhobeg": 0.35,
+      "evaluations": [
+        {
+          "evaluation": 1,
+          "parameters": [
+            0.6,
+            0.25
+          ],
+          "objective": 0.0008351222978478541
+        },
+        {
+          "evaluation": 2,
+          "parameters": [
+            0.95,
+            0.25
+          ],
+          "objective": 0.0008351222978478542
+        },
+        {
+          "evaluation": 3,
+          "parameters": [
+            0.6,
+            0.6
+          ],
+          "objective": 0.0012495703719144417
+        },
+        {
+          "evaluation": 4,
+          "parameters": [
+            0.5999999999999999,
+            -0.09999999999999998
+          ],
+          "objective": 0.0007108540840738559
+        },
+        {
+          "evaluation": 5,
+          "parameters": [
+            0.5999999999999995,
+            -0.44999999999999996
+          ],
+          "objective": 0.0010847513509276187
+        },
+        {
+          "evaluation": 6,
+          "parameters": [
+            0.46003684633063424,
+            0.005049110490882067
+          ],
+          "objective": 0.0006851461383231932
+        },
+        {
+          "evaluation": 7,
+          "parameters": [
+            0.37826227615602714,
+            -0.02608237955951952
+          ],
+          "objective": 0.0006868549585221912
+        },
+        {
+          "evaluation": 8,
+          "parameters": [
+            0.4538105483205539,
+            0.02140402452580349
+          ],
+          "objective": 0.0006862755282418301
+        },
+        {
+          "evaluation": 9,
+          "parameters": [
+            0.48142969894000515,
+            -0.02265189774408534
+          ],
+          "objective": 0.0006864189484863485
+        },
+        {
+          "evaluation": 10,
+          "parameters": [
+            0.4738873504481179,
+            0.01574553679556752
+          ],
+          "objective": 0.0006857269436961415
+        },
+        {
+          "evaluation": 11,
+          "parameters": [
+            0.4255619396458484,
+            0.011089045016628829
+          ],
+          "objective": 0.0006854007034619911
+        },
+        {
+          "evaluation": 12,
+          "parameters": [
+            0.46504722951823746,
+            0.021816521153038067
+          ],
+          "objective": 0.0006863220405499083
+        },
+        {
+          "evaluation": 13,
+          "parameters": [
+            0.46422869899617325,
+            0.003796514693981256
+          ],
+          "objective": 0.0006851171972112324
+        },
+        {
+          "evaluation": 14,
+          "parameters": [
+            0.46255694259829855,
+            -0.0047922995749481246
+          ],
+          "objective": 0.0006851395368391133
+        },
+        {
+          "evaluation": 15,
+          "parameters": [
+            0.46472973731493356,
+            0.005473255760196856
+          ],
+          "objective": 0.0006851577955369946
+        },
+        {
+          "evaluation": 16,
+          "parameters": [
+            0.4641846112512652,
+            0.00029679238060424705
+          ],
+          "objective": 0.0006850797776776755
+        },
+        {
+          "evaluation": 17,
+          "parameters": [
+            0.4653234393843658,
+            -0.0030127499568283088
+          ],
+          "objective": 0.0006851032569413894
+        },
+        {
+          "evaluation": 18,
+          "parameters": [
+            0.4624692010610136,
+            -4.942702841381362e-05
+          ],
+          "objective": 0.0006850795539657734
+        }
+      ],
+      "parameters": [
+        0.4624692010610136,
+        -4.942702841381362e-05
+      ],
+      "nfev": 18,
+      "success": false,
+      "status": 3,
+      "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+      "termination": "OPTIMIZER_RETURNED",
+      "objective": 0.0006850795539657734
+    },
+    {
+      "candidate": "qas_01",
+      "mode": "optimize",
+      "initial_parameters": [
+        0.6,
+        0.25
+      ],
+      "maxiter": 18,
+      "rhobeg": 0.35,
+      "evaluations": [
+        {
+          "evaluation": 1,
+          "parameters": [
+            0.6,
+            0.25
+          ],
+          "objective": 0.000832095371387588
+        },
+        {
+          "evaluation": 2,
+          "parameters": [
+            0.95,
+            0.25
+          ],
+          "objective": 0.0008320953713875881
+        },
+        {
+          "evaluation": 3,
+          "parameters": [
+            0.6,
+            0.6
+          ],
+          "objective": 0.0013135726978781726
+        },
+        {
+          "evaluation": 4,
+          "parameters": [
+            0.5999999999999999,
+            -0.09999999999999998
+          ],
+          "objective": 0.0007107356048699806
+        },
+        {
+          "evaluation": 5,
+          "parameters": [
+            0.5999999999999995,
+            -0.44999999999999996
+          ],
+          "objective": 0.0010849574561199312
+        },
+        {
+          "evaluation": 6,
+          "parameters": [
+            0.4603437308007131,
+            0.00545675167259968
+          ],
+          "objective": 0.0006851573232412473
+        },
+        {
+          "evaluation": 7,
+          "parameters": [
+            0.3782177497857411,
+            -0.024735519562410938
+          ],
+          "objective": 0.0006866760048222398
+        },
+        {
+          "evaluation": 8,
+          "parameters": [
+            0.454305276553711,
+            0.02188194787559409
+          ],
+          "objective": 0.0006863292087182326
+        },
+        {
+          "evaluation": 9,
+          "parameters": [
+            0.4802763714332171,
+            -0.023312847515005477
+          ],
+          "objective": 0.0006864978206607064
+        },
+        {
+          "evaluation": 10,
+          "parameters": [
+            0.4747285303945157,
+            0.015423071988851667
+          ],
+          "objective": 0.0006857006346901488
+        },
+        {
+          "evaluation": 11,
+          "parameters": [
+            0.4267429645293328,
+            0.01525412407422194
+          ],
+          "objective": 0.0006856871078850575
+        },
+        {
+          "evaluation": 12,
+          "parameters": [
+            0.4682984756278713,
+            0.02104431192861151
+          ],
+          "objective": 0.0006862354420298478
+        },
+        {
+          "evaluation": 13,
+          "parameters": [
+            0.46424062086471607,
+            0.0034680654658101285
+          ],
+          "objective": 0.0006851109645270695
+        },
+        {
+          "evaluation": 14,
+          "parameters": [
+            0.46164192632187495,
+            -0.004887129724788821
+          ],
+          "objective": 0.0006851419336650144
+        },
+        {
+          "evaluation": 15,
+          "parameters": [
+            0.4650360953474319,
+            0.005026821491411312
+          ],
+          "objective": 0.0006851455509070332
+        },
+        {
+          "evaluation": 16,
+          "parameters": [
+            0.46431157149100083,
+            -3.121531866970544e-05
+          ],
+          "objective": 0.0006850795501294719
+        },
+        {
+          "evaluation": 17,
+          "parameters": [
+            0.4665585172092541,
+            -0.002714726999140509
+          ],
+          "objective": 0.0006850987982323967
+        },
+        {
+          "evaluation": 18,
+          "parameters": [
+            0.46273049576078595,
+            -0.0007813483304252285
+          ],
+          "objective": 0.0006850811423163758
+        }
+      ],
+      "parameters": [
+        0.46431157149100083,
+        -3.121531866970544e-05
+      ],
+      "nfev": 18,
+      "success": false,
+      "status": 3,
+      "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+      "termination": "OPTIMIZER_RETURNED",
+      "objective": 0.0006850795501294719
+    },
+    {
+      "candidate": "qas_02",
+      "mode": "optimize",
+      "initial_parameters": [
+        0.6,
+        0.25
+      ],
+      "maxiter": 18,
+      "rhobeg": 0.35,
+      "evaluations": [
+        {
+          "evaluation": 1,
+          "parameters": [
+            0.6,
+            0.25
+          ],
+          "objective": 0.0008262442762003958
+        },
+        {
+          "evaluation": 2,
+          "parameters": [
+            0.95,
+            0.25
+          ],
+          "objective": 0.0008262442762003964
+        },
+        {
+          "evaluation": 3,
+          "parameters": [
+            0.6,
+            0.6
+          ],
+          "objective": 0.001010327643462582
+        },
+        {
+          "evaluation": 4,
+          "parameters": [
+            0.599999999999999,
+            -0.10000000000000003
+          ],
+          "objective": 0.0007106176675583521
+        },
+        {
+          "evaluation": 5,
+          "parameters": [
+            0.5999999999999973,
+            -0.45
+          ],
+          "objective": 0.0010004811851166934
+        },
+        {
+          "evaluation": 6,
+          "parameters": [
+            0.4576344660616012,
+            0.0017696160277461959
+          ],
+          "objective": 0.0006850877275953147
+        },
+        {
+          "evaluation": 7,
+          "parameters": [
+            0.2931642149861471,
+            -0.05801781167387921
+          ],
+          "objective": 0.0006938058696355845
+        },
+        {
+          "evaluation": 8,
+          "parameters": [
+            0.4426876091361948,
+            0.04288717879660972
+          ],
+          "objective": 0.000689864276880895
+        },
+        {
+          "evaluation": 9,
+          "parameters": [
+            0.5189685439609386,
+            -0.060635358839951754
+          ],
+          "objective": 0.0006946043563283999
+        },
+        {
+          "evaluation": 10,
+          "parameters": [
+            0.42803868000679446,
+            -0.016914319526577102
+          ],
+          "objective": 0.0006858263895763251
+        },
+        {
+          "evaluation": 11,
+          "parameters": [
+            0.4813011744766851,
+            -0.024015785128632897
+          ],
+          "objective": 0.000686584176846966
+        },
+        {
+          "evaluation": 12,
+          "parameters": [
+            0.4551352646878177,
+            0.019090239356404966
+          ],
+          "objective": 0.0006860307346720405
+        },
+        {
+          "evaluation": 13,
+          "parameters": [
+            0.4642785507053572,
+            -0.00392412081606789
+          ],
+          "objective": 0.0006851197700395172
+        },
+        {
+          "evaluation": 14,
+          "parameters": [
+            0.4564957186928384,
+            0.0004407990989950001
+          ],
+          "objective": 0.0006850800551356451
+        },
+        {
+          "evaluation": 15,
+          "parameters": [
+            0.4530440627073077,
+            -0.00013891717432333312
+          ],
+          "objective": 0.0006850795979935054
+        },
+        {
+          "evaluation": 16,
+          "parameters": [
+            0.4535562197640742,
+            -0.0036012422817048237
+          ],
+          "objective": 0.0006851134234879112
+        },
+        {
+          "evaluation": 17,
+          "parameters": [
+            0.452730919666322,
+            0.0015828381613391539
+          ],
+          "objective": 0.0006850860919782798
+        },
+        {
+          "evaluation": 18,
+          "parameters": [
+            0.45312148097265237,
+            -0.0007254377725899387
+          ],
+          "objective": 0.0006850809222549095
+        }
+      ],
+      "parameters": [
+        0.4530440627073077,
+        -0.00013891717432333312
+      ],
+      "nfev": 18,
+      "success": false,
+      "status": 3,
+      "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+      "termination": "OPTIMIZER_RETURNED",
+      "objective": 0.0006850795979935054
+    },
+    {
+      "candidate": "qas_03",
+      "mode": "optimize",
+      "initial_parameters": [
+        0.6,
+        0.25
+      ],
+      "maxiter": 18,
+      "rhobeg": 0.35,
+      "evaluations": [
+        {
+          "evaluation": 1,
+          "parameters": [
+            0.6,
+            0.25
+          ],
+          "objective": 0.0008620836633008374
+        },
+        {
+          "evaluation": 2,
+          "parameters": [
+            0.95,
+            0.25
+          ],
+          "objective": 0.0008620836633008374
+        },
+        {
+          "evaluation": 3,
+          "parameters": [
+            0.6,
+            0.6
+          ],
+          "objective": 0.0013859741378583754
+        },
+        {
+          "evaluation": 4,
+          "parameters": [
+            0.6,
+            -0.09999999999999998
+          ],
+          "objective": 0.0007152422756613482
+        },
+        {
+          "evaluation": 5,
+          "parameters": [
+            0.6,
+            -0.44999999999999996
+          ],
+          "objective": 0.0011676909793219615
+        },
+        {
+          "evaluation": 6,
+          "parameters": [
+            0.4603341908092119,
+            0.005444116683115036
+          ],
+          "objective": 0.0006851700121899635
+        },
+        {
+          "evaluation": 7,
+          "parameters": [
+            0.37864544734121264,
+            -0.025911890566204958
+          ],
+          "objective": 0.0006871273627626545
+        },
+        {
+          "evaluation": 8,
+          "parameters": [
+            0.4540629893593479,
+            0.021781865376714886
+          ],
+          "objective": 0.0006865269336257264
+        },
+        {
+          "evaluation": 9,
+          "parameters": [
+            0.4814425481803954,
+            -0.02247428672915773
+          ],
+          "objective": 0.0006866203617290404
+        },
+        {
+          "evaluation": 10,
+          "parameters": [
+            0.4742933925153483,
+            0.015998295368706776
+          ],
+          "objective": 0.0006858605537349051
+        },
+        {
+          "evaluation": 11,
+          "parameters": [
+            0.4257951710733534,
+            0.011105928732801841
+          ],
+          "objective": 0.0006854559784651064
+        },
+        {
+          "evaluation": 12,
+          "parameters": [
+            0.46518560905726386,
+            0.02225821020558803
+          ],
+          "objective": 0.0006865908935485796
+        },
+        {
+          "evaluation": 13,
+          "parameters": [
+            0.46453771418983014,
+            0.004231262121102043
+          ],
+          "objective": 0.0006851341950167243
+        },
+        {
+          "evaluation": 14,
+          "parameters": [
+            0.46296765594190364,
+            -0.004376723537466284
+          ],
+          "objective": 0.0006851380168290934
+        },
+        {
+          "evaluation": 15,
+          "parameters": [
+            0.46502285601463533,
+            0.005912671473349342
+          ],
+          "objective": 0.0006851862535243292
+        },
+        {
+          "evaluation": 16,
+          "parameters": [
+            0.4644945083417072,
+            0.0007315288091641211
+          ],
+          "objective": 0.0006850811810187409
+        },
+        {
+          "evaluation": 17,
+          "parameters": [
+            0.46541337621537293,
+            -0.002645701095764616
+          ],
+          "objective": 0.0006851009132821603
+        },
+        {
+          "evaluation": 18,
+          "parameters": [
+            0.46277618889788674,
+            0.00040004986716527576
+          ],
+          "objective": 0.0006850800360872958
+        }
+      ],
+      "parameters": [
+        0.46277618889788674,
+        0.00040004986716527576
+      ],
+      "nfev": 18,
+      "success": false,
+      "status": 3,
+      "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+      "termination": "OPTIMIZER_RETURNED",
+      "objective": 0.0006850800360872958
+    },
+    {
+      "candidate": "qas_04",
+      "mode": "optimize",
+      "initial_parameters": [
+        0.6,
+        0.25
+      ],
+      "maxiter": 18,
+      "rhobeg": 0.35,
+      "evaluations": [
+        {
+          "evaluation": 1,
+          "parameters": [
+            0.6,
+            0.25
+          ],
+          "objective": 0.0008633796939178659
+        },
+        {
+          "evaluation": 2,
+          "parameters": [
+            0.95,
+            0.25
+          ],
+          "objective": 0.0008633796939178659
+        },
+        {
+          "evaluation": 3,
+          "parameters": [
+            0.6,
+            0.6
+          ],
+          "objective": 0.0014716056408704764
+        },
+        {
+          "evaluation": 4,
+          "parameters": [
+            0.6,
+            -0.10000000000000003
+          ],
+          "objective": 0.0007152668282598316
+        },
+        {
+          "evaluation": 5,
+          "parameters": [
+            0.6,
+            -0.45
+          ],
+          "objective": 0.001188903141480146
+        },
+        {
+          "evaluation": 6,
+          "parameters": [
+            0.46079110106759047,
+            0.006046605122588297
+          ],
+          "objective": 0.0006851911425679999
+        },
+        {
+          "evaluation": 7,
+          "parameters": [
+            0.3791258498861117,
+            -0.025370535890972774
+          ],
+          "objective": 0.000687042849842624
+        },
+        {
+          "evaluation": 8,
+          "parameters": [
+            0.45450767286487825,
+            0.02237965535888405
+          ],
+          "objective": 0.0006866074785018629
+        },
+        {
+          "evaluation": 9,
+          "parameters": [
+            0.48121285527264934,
+            -0.02237789056666116
+          ],
+          "objective": 0.0006866072376696421
+        },
+        {
+          "evaluation": 10,
+          "parameters": [
+            0.4750033489122152,
+            0.01625748222511772
+          ],
+          "objective": 0.0006858860726806536
+        },
+        {
+          "evaluation": 11,
+          "parameters": [
+            0.4263060018800343,
+            0.01202807099847634
+          ],
+          "objective": 0.0006855210785147333
+        },
+        {
+          "evaluation": 12,
+          "parameters": [
+            0.46614249587058454,
+            0.022708314928682263
+          ],
+          "objective": 0.0006866526593633962
+        },
+        {
+          "evaluation": 13,
+          "parameters": [
+            0.4602479041463078,
+            -0.0026865178643339076
+          ],
+          "objective": 0.0006851015776156743
+        },
+        {
+          "evaluation": 14,
+          "parameters": [
+            0.46535020815530403,
+            -0.009794892770019522
+          ],
+          "objective": 0.0006853723617676917
+        },
+        {
+          "evaluation": 15,
+          "parameters": [
+            0.4588262291651707,
+            -0.003706978666133154
+          ],
+          "objective": 0.0006851214918570129
+        },
+        {
+          "evaluation": 16,
+          "parameters": [
+            0.45931368110089804,
+            0.0006864967074438847
+          ],
+          "objective": 0.0006850809861039604
+        },
+        {
+          "evaluation": 17,
+          "parameters": [
+            0.4617428657507276,
+            0.003206231204773427
+          ],
+          "objective": 0.0006851109254819759
+        },
+        {
+          "evaluation": 18,
+          "parameters": [
+            0.4575816070467851,
+            0.0009363355976685429
+          ],
+          "objective": 0.0006850822236808127
+        }
+      ],
+      "parameters": [
+        0.45931368110089804,
+        0.0006864967074438847
+      ],
+      "nfev": 18,
+      "success": false,
+      "status": 3,
+      "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+      "termination": "OPTIMIZER_RETURNED",
+      "objective": 0.0006850809861039604
+    },
+    {
+      "candidate": "qas_05",
+      "mode": "optimize",
+      "initial_parameters": [
+        0.6,
+        0.25
+      ],
+      "maxiter": 18,
+      "rhobeg": 0.35,
+      "evaluations": [
+        {
+          "evaluation": 1,
+          "parameters": [
+            0.6,
+            0.25
+          ],
+          "objective": 0.0007935590430236811
+        },
+        {
+          "evaluation": 2,
+          "parameters": [
+            0.95,
+            0.25
+          ],
+          "objective": 0.0007935590430236814
+        },
+        {
+          "evaluation": 3,
+          "parameters": [
+            0.6,
+            0.6
+          ],
+          "objective": 0.0013281860647674085
+        },
+        {
+          "evaluation": 4,
+          "parameters": [
+            0.5999999999999998,
+            -0.09999999999999992
+          ],
+          "objective": 0.0007021885783138306
+        },
+        {
+          "evaluation": 5,
+          "parameters": [
+            0.5999999999999985,
+            -0.44999999999999996
+          ],
+          "objective": 0.0010447842843871403
+        },
+        {
+          "evaluation": 6,
+          "parameters": [
+            0.4626441051328034,
+            0.00843596333888369
+          ],
+          "objective": 0.0006852009245695203
+        },
+        {
+          "evaluation": 7,
+          "parameters": [
+            0.38187299056860186,
+            -0.025213361350575197
+          ],
+          "objective": 0.0006861639920397709
+        },
+        {
+          "evaluation": 8,
+          "parameters": [
+            0.4559142401949116,
+            0.024590186251724
+          ],
+          "objective": 0.0006861110378263091
+        },
+        {
+          "evaluation": 9,
+          "parameters": [
+            0.4825016522991018,
+            -0.020385518589328005
+          ],
+          "objective": 0.0006857884045724692
+        },
+        {
+          "evaluation": 10,
+          "parameters": [
+            0.47705484609690924,
+            0.018364736922032898
+          ],
+          "objective": 0.0006856548200473371
+        },
+        {
+          "evaluation": 11,
+          "parameters": [
+            0.4276587435915192,
+            0.007423798418710211
+          ],
+          "objective": 0.0006851735452515385
+        },
+        {
+          "evaluation": 12,
+          "parameters": [
+            0.4252441182772061,
+            0.04234040742633692
+          ],
+          "objective": 0.0006881388108141135
+        },
+        {
+          "evaluation": 13,
+          "parameters": [
+            0.42800348517265446,
+            -0.010072805630139847
+          ],
+          "objective": 0.0006852525977908177
+        },
+        {
+          "evaluation": 14,
+          "parameters": [
+            0.4232845925793067,
+            0.007337613023426389
+          ],
+          "objective": 0.0006851713753809848
+        },
+        {
+          "evaluation": 15,
+          "parameters": [
+            0.42215847921547855,
+            0.01601484580189947
+          ],
+          "objective": 0.0006855170076373778
+        },
+        {
+          "evaluation": 16,
+          "parameters": [
+            0.4233190667374202,
+            0.005587952618541383
+          ],
+          "objective": 0.0006851328033733162
+        },
+        {
+          "evaluation": 17,
+          "parameters": [
+            0.42330927573316823,
+            0.0020879663133916426
+          ],
+          "objective": 0.00068508698298891
+        },
+        {
+          "evaluation": 18,
+          "parameters": [
+            0.4223199784157775,
+            -0.0012693080003640116
+          ],
+          "objective": 0.0006850822954232256
+        }
+      ],
+      "parameters": [
+        0.4223199784157775,
+        -0.0012693080003640116
+      ],
+      "nfev": 18,
+      "success": false,
+      "status": 3,
+      "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+      "termination": "OPTIMIZER_RETURNED",
+      "objective": 0.0006850822954232256
+    }
+  ]
+}
