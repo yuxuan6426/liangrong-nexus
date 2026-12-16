@@ -57,10 +57,19 @@ Applied quantum-finance research frequently hits three practical bottlenecks: **
 
 <table>
   <tr>
-    <td width="50%"><img src="website/public/art/cap-3.png" alt="Directed Risk Graph and Exact QUBO-Ising Bridge" /><br /><sub><b>Directed Risk Graph & Exact QUBO-Ising Bridge (4.16×10⁻¹⁷)</b></sub></td>
-    <td width="50%"><img src="website/public/art/cap-4.png" alt="XY-QAOA Zero-SWAP Compilation and Tianyan-287 Audit" /><br /><sub><b>XY-QAOA Zero-SWAP Compilation & Tianyan-287 Paired Audit</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-cap-3.png" alt="Directed Risk Graph and Exact QUBO-Ising Bridge" /><br /><sub><b>Directed Risk Graph & Exact QUBO-Ising Bridge (4.16×10⁻¹⁷)</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-cap-4.png" alt="XY-QAOA Zero-SWAP Compilation and Tianyan-287 Audit" /><br /><sub><b>XY-QAOA Zero-SWAP Compilation & Tianyan-287 Paired Audit</b></sub></td>
   </tr>
 </table>
+
+<details>
+<summary>Expand Swiss Grid Pure-Vector Blueprint Figures (Paper / Deck Ready)</summary>
+
+- [Fig. 01 · End-to-End Quantum-Finance System Architecture (SVG)](website/public/art/blueprint/liangrong-fig1-architecture-zh.svg) · [2× PNG](website/public/art/blueprint/liangrong-fig1-architecture-zh@2x.png)
+- [Fig. 02 · Unified Web & Desktop Confined MCP Architecture (SVG)](website/public/art/blueprint/liangrong-fig2-mcp-parity-zh.svg) · [2× PNG](website/public/art/blueprint/liangrong-fig2-mcp-parity-zh@2x.png)
+- [Fig. 03 · v2.1.0 Open-Source Release Blueprint Card (SVG)](website/public/art/blueprint/liangrong-fig3-launch-card-zh.svg) · [2× PNG](website/public/art/blueprint/liangrong-fig3-launch-card-zh@2x.png)
+
+</details>
 
 ---
 

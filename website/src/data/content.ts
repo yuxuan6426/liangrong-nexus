@@ -164,7 +164,7 @@ export const CAPABILITY_TABS: CapabilityTab[] = [
     description:
       "贯通防前视决策时钟、Ledoit-Wolf 收缩协方差与有向风险溢出图，精准完成金融优化目标向量子 Ising 哈密顿量的恒等转换。",
     highlights: ["4.16×10⁻¹⁷ 映射精度", "12,516 态严格恒等"],
-    stageImage: "./art/cap-3.png?v=20261216b",
+    stageImage: "./art/cap-3.png?v=20261216c",
     stageAlt: "金融风险溢出图向 QUBO 与 Ising 哈密顿量映射等距 3D 架构图",
     stageBadge: "数学建模架构",
     stageCaption: "有向风险溢出图向 QUBO / Ising 哈密顿量精确转换",
@@ -176,7 +176,7 @@ export const CAPABILITY_TABS: CapabilityTab[] = [
     description:
       "集成固定基数 XY-QAOA 变分编译与零 SWAP 拓扑映射，同步完成天衍-287 真机 1,000 线路回执计数核验、分布散度与 Holm-Bonferroni 显著性检验。",
     highlights: ["零 SWAP · QCIS 编译", "1,024,000 Shots 配对审计"],
-    stageImage: "./art/cap-4.png?v=20261216b",
+    stageImage: "./art/cap-4.png?v=20261216c",
     stageAlt: "XY-QAOA 线路编译与天衍-287 超导真机配对统计审计等距 3D 架构图",
     stageBadge: "编译与审计架构",
     stageCaption: "固定基数 XY-QAOA 编译与天衍-287 真机回执统计对账",

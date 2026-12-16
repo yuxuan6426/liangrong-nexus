@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1120" width="960" height="1120" role="img" aria-label="量融智枢端到端量子金融多智能体系统架构蓝图">
+  <defs>
+    <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F1F5F9" stroke-width="0.9"/>
+    </pattern>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0.5 1.5 L 9.2 5 L 0.5 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0.5 1.5 L 9.2 5 L 0.5 8.5 z" fill="#C2410C"/>
+    </marker>
+    <marker id="arr-guard" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0.5 1.5 L 9.2 5 L 0.5 8.5 z" fill="#1E3A5F"/>
+    </marker>
+  </defs>
+
+  <!-- Drafting Paper Canvas & Outer Border -->
+  <rect x="0" y="0" width="960" height="1120" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="928" height="1088" fill="url(#swiss-grid)" stroke="#0F172A" stroke-width="1.5"/>
+
+  <!-- Header Block -->
+  <text x="68" y="50" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#C2410C" letter-spacing="0.8">FIG. 01 // LIANGRONG NEXUS SYSTEM ARCHITECTURE (SWISS BLUEPRINT)</text>
+  <text x="68" y="84" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="24" font-weight="700" fill="#0F172A">量融智枢 · 端到端量子金融多智能体系统架构</text>
+  <text x="68" y="108" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#475569">行情与有向风险图 → QUBO-Ising 与 XY-QAOA 编译 → 天衍-287 真机审计 → 双端 MCP 工作台</text>
+
+  <!-- Right Monospace Metadata Block -->
+  <rect x="708" y="28" width="184" height="68" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="720" y="44" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">SPEC  : QUBO-ISING-QAOA</text>
+  <text x="720" y="58" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">HW    : TIANYAN-287 (1000)</text>
+  <text x="720" y="72" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">LIC   : GNU AGPL-3.0</text>
+  <text x="720" y="86" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#C2410C">VER   : v2.1.0 PUBLIC</text>
+  <line x1="68" y1="120" x2="892" y2="120" stroke="#0F172A" stroke-width="1.2"/>
+
+  <!-- LAYER 01 // DATA & RISK GRAPH -->
+  <rect x="68" y="138" width="824" height="140" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+  <rect x="68" y="138" width="236" height="24" fill="#0F172A"/>
+  <text x="80" y="154" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">01 // 数据面板与风险图估计层</text>
+  <text x="880" y="154" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">skills/qf-data-panel-curator · qf-risk-graph-estimator</text>
+
+  <!-- L1 Cards (3 cols) -->
+  <rect x="86" y="176" width="246" height="86" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="102" y="198" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">多资产行情与防前视时钟</text>
+  <text x="102" y="218" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">Tushare Pro 直连 / 冻结日线面板</text>
+  <text x="102" y="236" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">严格对齐交易日历，杜绝未来信息泄露</text>
+  <text x="102" y="254" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">576 dates · 3,456 asset-date points</text>
+
+  <rect x="357" y="176" width="246" height="86" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="373" y="198" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Ledoit-Wolf 收缩协方差</text>
+  <text x="373" y="218" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">小样本高维条件数稳定解析收缩估计</text>
+  <text x="373" y="236" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">融合预期收益、波动率与换手摩擦项</text>
+  <text x="373" y="254" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">Sigma_hat = (1-a)S + a*mu*I</text>
+
+  <rect x="628" y="176" width="246" height="86" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="644" y="198" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">有向风险溢出网络图</text>
+  <text x="644" y="218" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">提取稀疏相关性耦合边权与风险头</text>
+  <text x="644" y="236" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">输出确定性风险图张量与组合目标矩阵</text>
+  <text x="644" y="254" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">GraphHead · CVaR95 / MAE endpoints</text>
+
+  <!-- LAYER 02 // HERO QUANTUM ENGINE (Bold 2.2px + Signal Orange Corner Brackets) -->
+  <rect x="68" y="318" width="824" height="176" fill="#FFF7ED" stroke="#0F172A" stroke-width="2.2"/>
+  <!-- Architectural Corner Brackets (Signal Orange #C2410C) -->
+  <path d="M 62 336 L 62 312 L 86 312" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+  <path d="M 874 312 L 898 312 L 898 336" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+  <path d="M 62 476 L 62 500 L 86 500" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+  <path d="M 874 500 L 898 500 L 898 476" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+
+  <rect x="68" y="318" width="290" height="26" fill="#C2410C"/>
+  <text x="80" y="335" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">02 // 核心量子组合求解与拓扑编译引擎</text>
+  <text x="880" y="335" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#C2410C">CORE ENGINE · engine/qf_algorithm/</text>
+
+  <!-- L2 Left Card: QUBO-Ising Bridge -->
+  <rect x="88" y="360" width="368" height="118" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="104" y="384" font-family="'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">QUBO ↔ Ising 双精度代数映射桥</text>
+  <text x="104" y="406" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#334155">离散选股基数约束严格转为 Ising 自旋哈密顿量</text>
+  <rect x="104" y="418" width="336" height="24" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1"/>
+  <text x="114" y="434" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#C2410C">min x^T Q x  &lt;-&gt;  H = sum h_i Z_i + sum J_ij Z_i Z_j</text>
+  <text x="104" y="464" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#0F172A">max_identity_error = 4.16e-17 · 12,516 states verified</text>
+
+  <!-- L2 Right Card: XY-QAOA Compiler -->
+  <rect x="504" y="360" width="368" height="118" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="520" y="384" font-family="'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">固定基数 XY-QAOA 与资源感知编译</text>
+  <text x="520" y="406" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#334155">保持可行子空间守恒，结合代理模型筛选低噪拓扑子图</text>
+  <rect x="520" y="418" width="336" height="24" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1"/>
+  <text x="530" y="434" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#C2410C">0-SWAP Topology Mapping · QCIS / OpenQASM Export</text>
+  <text x="520" y="464" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#0F172A">skills/qf-qubo-ising-bridge · qf-qaoa-qas-compiler</text>
+
+  <!-- LAYER 03 // HARDWARE RECEIPT & ZERO-TOKEN AUDIT -->
+  <rect x="68" y="534" width="824" height="148" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.6"/>
+  <rect x="68" y="534" width="292" height="24" fill="#1E3A5F"/>
+  <text x="80" y="550" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">03 // 天衍-287 真机实证与零 Token 审计层</text>
+  <text x="880" y="550" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">dataset/ (6,098 SHA-256 files · 681 MiB)</text>
+
+  <rect x="88" y="572" width="368" height="94" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="104" y="594" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">天衍-287 超导真机与云端配对档案</text>
+  <text x="104" y="614" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">1,000 条超导真机线路（1,024,000 次采样）</text>
+  <text x="104" y="632" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">999 条云端配对基准（1,022,976 次采样）+ 实时只读机台探测</text>
+  <text x="104" y="652" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">qc.zdxlz.com · 13 live devices · Query ID provenance</text>
+
+  <rect x="504" y="572" width="368" height="94" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="520" y="594" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">8 道零 Token 确定性复现与显著性检验</text>
+  <text x="520" y="614" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">全量复核计数守恒、TV 散度、4,410 项父级 SHA-256 谱系</text>
+  <text x="520" y="632" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">15 项 Holm-Bonferroni 块自助法显著性检验（B = 2000）</text>
+  <text x="520" y="652" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">scripts/reproduce_all.py --mode fast (LOCAL_VERIFIED)</text>
+
+  <!-- LAYER 04 // UNIFIED WEB/DESKTOP MCP & 4-AGENT WORKBENCH -->
+  <rect x="68" y="722" width="824" height="218" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <rect x="68" y="722" width="322" height="24" fill="#0F172A"/>
+  <text x="80" y="738" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">04 // Web / 桌面双端一致 MCP 与多智能体层</text>
+  <text x="880" y="738" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">app/server/qf-workspace-mcp.ts · teams/qf-workspace-team.yaml</text>
+
+  <!-- MCP Bus Strip -->
+  <rect x="88" y="760" width="784" height="40" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.3"/>
+  <text x="104" y="784" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#1E3A5F">受限 stdio MCP 桥接层（9 项工具）</text>
+  <text x="366" y="784" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#334155">workspace · list/read/write/search · run_skill · tianyan_cloud · tushare_data</text>
+
+  <!-- 4 Specialist Role Cards -->
+  <rect x="88" y="814" width="184" height="64" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="180" y="838" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">量融统筹官</text>
+  <text x="180" y="857" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#475569">任务编排 · 跨角色汇总</text>
+  <text x="180" y="871" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#C2410C">ROLE 01 · CHIEF</text>
+
+  <rect x="288" y="814" width="184" height="64" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="380" y="838" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">量化风控师</text>
+  <text x="380" y="857" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#475569">行情清洗 · 风险图估计</text>
+  <text x="380" y="871" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#1E3A5F">ROLE 02 · RISK</text>
+
+  <rect x="488" y="814" width="184" height="64" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="580" y="838" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">量子编译专家</text>
+  <text x="580" y="857" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#475569">QUBO 映射 · XY-QAOA</text>
+  <text x="580" y="871" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#1E3A5F">ROLE 03 · COMPILER</text>
+
+  <rect x="688" y="814" width="184" height="64" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="780" y="838" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">实验审计官</text>
+  <text x="780" y="857" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="10.5" fill="#475569">真机回执 · 统计复核</text>
+  <text x="780" y="871" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#1E3A5F">ROLE 04 · AUDITOR</text>
+
+  <!-- Dual Surface Bar -->
+  <rect x="88" y="892" width="384" height="34" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="280" y="913" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">浏览器 Web 端（127.0.0.1:8799 · 局域网 / 反代）</text>
+  <rect x="488" y="892" width="384" height="34" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="680" y="913" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Windows 桌面客户端（QF-Bot-setup.exe · 13 国产模型）</text>
+
+  <!-- FOOTER SUMMARY STRIP -->
+  <rect x="68" y="968" width="194" height="72" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="165" y="998" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700" fill="#0F172A">1,000</text>
+  <text x="165" y="1018" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#475569">天衍-287 真机线路</text>
+  <text x="165" y="1032" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#1E3A5F">1,024,000 SHOTS</text>
+
+  <rect x="278" y="968" width="194" height="72" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="375" y="998" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700" fill="#C2410C">4.16e-17</text>
+  <text x="375" y="1018" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#475569">QUBO-Ising 映射误差</text>
+  <text x="375" y="1032" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#C2410C">12,516 STATES EXACT</text>
+
+  <rect x="488" y="968" width="194" height="72" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="585" y="998" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700" fill="#0F172A">9 Tools</text>
+  <text x="585" y="1018" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#475569">双端受限 MCP 工具链</text>
+  <text x="585" y="1032" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#1E3A5F">WEB + DESKTOP PARITY</text>
+
+  <rect x="698" y="968" width="194" height="72" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="795" y="998" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700" fill="#0F172A">8 / 8</text>
+  <text x="795" y="1018" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#475569">零 Token 复现门禁</text>
+  <text x="795" y="1032" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#1E3A5F">6,098 SHA-256 FILES</text>
+
+  <line x1="68" y1="1062" x2="892" y2="1062" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="68" y="1084" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">GITHUB: github.com/yuxuan6426/liangrong-nexus  |  PAGES: yuxuan6426.github.io/liangrong-nexus/</text>
+  <text x="892" y="1084" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">PURE VECTOR · SWISS GRID</text>
+
+  <!-- HIGHEST Z-ORDER ROUTING & GUARD CORRIDORS (ZERO CARD CROSSINGS) -->
+  <g id="routing" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- Inter-layer main vertical spine arrows -->
+    <path d="M 480 278 L 480 315" fill="none" stroke="#0F172A" stroke-width="2" marker-end="url(#arr-ink)"/>
+    <path d="M 456 419 L 501 419" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+    <path d="M 480 494 L 480 531" fill="none" stroke="#0F172A" stroke-width="2" marker-end="url(#arr-ink)"/>
+    <path d="M 480 682 L 480 719" fill="none" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr-guard)"/>
+
+    <!-- Left Security & Secret Isolation Guard Rail (x=42 corridor, 52px wide left margin) -->
+    <path d="M 42 150 L 42 930" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M 42 208 L 65 208" fill="none" stroke="#1E3A5F" stroke-width="1.4" marker-end="url(#arr-guard)"/>
+    <path d="M 42 608 L 65 608" fill="none" stroke="#1E3A5F" stroke-width="1.4" marker-end="url(#arr-guard)"/>
+    <path d="M 42 780 L 65 780" fill="none" stroke="#1E3A5F" stroke-width="1.4" marker-end="url(#arr-guard)"/>
+    <text x="34" y="540" transform="rotate(-90 34 540)" text-anchor="middle" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" fill="#1E3A5F">安全围栏 · realpathSync 路径隔离 · 动态密钥脱敏 (.env 零提交)</text>
+
+    <!-- Right Closed-Loop Orchestration Feedback Bus (x=918 corridor -> horizontal corridor y=298 -> drops cleanly into Layer 02 top) -->
+    <path d="M 892 846 L 918 846 L 918 298 L 700 298 L 700 315" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+    <text x="932" y="572" transform="rotate(90 932 572)" text-anchor="middle" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" fill="#C2410C">自然语言调度与实证复核闭环（展开式工具链实时回传）</text>
+  </g>
+</svg>

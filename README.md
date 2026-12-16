@@ -57,10 +57,19 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="website/public/art/cap-3.png" alt="风险图估计与 QUBO-Ising 数学桥" /><br /><sub><b>风险图估计与 QUBO-Ising 精确数学桥（4.16×10⁻¹⁷）</b></sub></td>
-    <td width="50%"><img src="website/public/art/cap-4.png" alt="XY-QAOA 线路编译与天衍-287 真机审计" /><br /><sub><b>XY-QAOA 零 SWAP 编译与天衍-287 真机统计审计</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-cap-3.png" alt="风险图估计与 QUBO-Ising 数学桥" /><br /><sub><b>风险图估计与 QUBO-Ising 精确数学桥（4.16×10⁻¹⁷）</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-cap-4.png" alt="XY-QAOA 线路编译与天衍-287 真机审计" /><br /><sub><b>XY-QAOA 零 SWAP 编译与天衍-287 真机统计审计</b></sub></td>
   </tr>
 </table>
+
+<details>
+<summary>展开查看出版级瑞士网格纯矢量架构蓝图（Swiss Blueprint SVG · 论文 / 答辩可用）</summary>
+
+- [Fig. 01 · 端到端量子金融多智能体系统架构 (SVG)](website/public/art/blueprint/liangrong-fig1-architecture-zh.svg) · [2× PNG](website/public/art/blueprint/liangrong-fig1-architecture-zh@2x.png)
+- [Fig. 02 · Web / 桌面双端一致受限 MCP 工具链架构 (SVG)](website/public/art/blueprint/liangrong-fig2-mcp-parity-zh.svg) · [2× PNG](website/public/art/blueprint/liangrong-fig2-mcp-parity-zh@2x.png)
+- [Fig. 03 · v2.1.0 开源发布蓝图卡片 (SVG)](website/public/art/blueprint/liangrong-fig3-launch-card-zh.svg) · [2× PNG](website/public/art/blueprint/liangrong-fig3-launch-card-zh@2x.png)
+
+</details>
 
 ---
 
