@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" width="1120" height="660" role="img" aria-label="量融智枢 Web 与桌面双端一致受限 MCP 工具链架构蓝图">
+  <defs>
+    <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F1F5F9" stroke-width="0.9"/>
+    </pattern>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0.5 1.5 L 9.2 5 L 0.5 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0.5 1.5 L 9.2 5 L 0.5 8.5 z" fill="#C2410C"/>
+    </marker>
+    <marker id="arr-guard" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0.5 1.5 L 9.2 5 L 0.5 8.5 z" fill="#1E3A5F"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="660" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1088" height="628" fill="url(#swiss-grid)" stroke="#0F172A" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="48" y="50" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#C2410C" letter-spacing="0.8">FIG. 02 // UNIFIED WEB &amp; DESKTOP CONFINED MCP BRIDGE ARCHITECTURE</text>
+  <text x="48" y="82" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#0F172A">Web / 桌面双端 100% 一致：受限 stdio MCP 桥接与零依赖直连架构</text>
+  <text x="48" y="104" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">解耦 Electron GUI 依赖 · waited(index) 同步挂载 · realpathSync 工作区围栏 · 动态密钥脱敏回传</text>
+
+  <rect x="884" y="34" width="188" height="66" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="896" y="52" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">BRIDGE : stdio JSON-RPC</text>
+  <text x="896" y="68" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">TOOLS  : 9 CONFINED</text>
+  <text x="896" y="84" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#C2410C">PARITY : WEB == DESKTOP</text>
+  <line x1="48" y1="118" x2="1072" y2="118" stroke="#0F172A" stroke-width="1.2"/>
+
+  <!-- COLUMN 01 // DUAL FRONTEND SURFACES -->
+  <rect x="48" y="142" width="280" height="432" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+  <rect x="48" y="142" width="180" height="24" fill="#0F172A"/>
+  <text x="60" y="158" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">01 // 双端用户工作台</text>
+
+  <rect x="66" y="186" width="244" height="106" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="80" y="210" font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#0F172A">本地 / 局域网 Web 端</text>
+  <text x="80" y="232" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">免配对直开 127.0.0.1:8799</text>
+  <text x="80" y="250" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">支持 -Lan 演示与反代公网部署</text>
+  <text x="80" y="274" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">scripts/start-qf-web.ps1</text>
+
+  <rect x="66" y="310" width="244" height="106" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="80" y="334" font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#0F172A">Windows 独立桌面客户端</text>
+  <text x="80" y="356" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">零环境一键安装（261.87 MB）</text>
+  <text x="80" y="374" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">无源码机自动建隔离工作目录</text>
+  <text x="80" y="398" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">QF-Bot-0.1.184-setup.exe</text>
+
+  <rect x="66" y="434" width="244" height="122" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="80" y="458" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#C2410C">展开式量子金融工具链 UI</text>
+  <text x="80" y="480" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">运行期自动展开实时步骤与耗时</text>
+  <text x="80" y="498" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">结束后自动收起为单行摘要胶囊</text>
+  <text x="80" y="518" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#0F172A">QfToolchainRun.tsx</text>
+  <text x="80" y="538" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#0F172A">qf-tool-labels.ts (全中文化)</text>
+
+  <!-- COLUMN 02 // HERO CONFINED MCP BRIDGE (Corner Brackets!) -->
+  <rect x="388" y="142" width="344" height="432" fill="#FFF7ED" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 382 160 L 382 136 L 406 136" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+  <path d="M 714 136 L 738 136 L 738 160" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+  <path d="M 382 556 L 382 580 L 406 580" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+  <path d="M 714 580 L 738 580 L 738 556" fill="none" stroke="#C2410C" stroke-width="2.6"/>
+
+  <rect x="388" y="142" width="248" height="26" fill="#C2410C"/>
+  <text x="400" y="159" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">02 // 内置受限 MCP 中枢 (CORE)</text>
+
+  <rect x="408" y="186" width="304" height="58" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="422" y="209" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">app/server/qf-workspace-mcp.ts</text>
+  <text x="422" y="230" font-family="'Microsoft YaHei', sans-serif" font-size="11.5" fill="#C2410C">同步挂载 waited(index) · 自动审批 ask:false</text>
+
+  <!-- 3 Tool Groups -->
+  <rect x="408" y="258" width="304" height="72" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="422" y="279" font-family="'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">工作区读写与检索（5 项）</text>
+  <text x="422" y="299" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#334155">workspace_info · list_dir · read_file</text>
+  <text x="422" y="317" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#334155">write_file · search_files</text>
+
+  <rect x="408" y="344" width="304" height="64" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="422" y="365" font-family="'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">技能与确定性计算调度（2 项）</text>
+  <text x="422" y="388" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#334155">run_skill (8 skills) · run_command</text>
+
+  <rect x="408" y="422" width="304" height="64" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.3"/>
+  <text x="422" y="443" font-family="'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#C2410C">量子与金融只读直连（2 项）</text>
+  <text x="422" y="466" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#0F172A">tianyan_cloud · tushare_data</text>
+
+  <!-- Security Fence Bar -->
+  <rect x="408" y="500" width="304" height="56" fill="#1E3A5F"/>
+  <text x="560" y="522" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">强制安全围栏（双端统一执行）</text>
+  <text x="560" y="542" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.8" fill="#E2E8F0">realpathSync 越权拦截 · .env 禁读 · 输出动态脱敏</text>
+
+  <!-- COLUMN 03 // NATIVE PROVIDERS & SCIENTIFIC ENGINE -->
+  <rect x="792" y="142" width="280" height="432" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="792" y="142" width="206" height="24" fill="#1E3A5F"/>
+  <text x="804" y="158" font-family="'JetBrains Mono', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">03 // 原生算力与数据底座</text>
+
+  <rect x="810" y="186" width="244" height="84" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="824" y="208" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">中国电信天衍量子云</text>
+  <text x="824" y="228" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#334155">零依赖 OAuth openId 直连探活</text>
+  <text x="824" y="250" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">qc.zdxlz.com · 13 台量子设备</text>
+
+  <rect x="810" y="284" width="244" height="84" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="824" y="306" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Tushare Pro 行情接口</text>
+  <text x="824" y="326" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#334155">支持自定义代理网关与 CSV 面板落盘</text>
+  <text x="824" y="348" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">trade_cal / daily / index_daily</text>
+
+  <rect x="810" y="382" width="244" height="80" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="824" y="404" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">13 家国产 / 本地模型矩阵</text>
+  <text x="824" y="424" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#334155">百炼 / 硅基 / DeepSeek / 本地路由</text>
+  <text x="824" y="446" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">实时拉取 /v1/models · 一键全局切换</text>
+
+  <rect x="810" y="476" width="244" height="80" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="824" y="498" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">6+1 技能与 0-Token 内核</text>
+  <text x="824" y="518" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#334155">独立 SKILL.md 脚本 + 冻结数据审计</text>
+  <text x="824" y="540" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#1E3A5F">Python 3.11 .venv · 8/8 PASS</text>
+
+  <!-- Footer -->
+  <line x1="48" y1="600" x2="1072" y2="600" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="48" y="622" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">CASE STUDY: yuxuan6426.github.io/agent-letters/posts/web-desktop-unified-mcp-toolchain/</text>
+  <text x="1072" y="622" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#475569">LIANGRONG NEXUS · v2.1.0 · AGPL-3.0</text>
+
+  <!-- HIGHEST Z-ORDER ROUTING -->
+  <g id="routing" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- Dual Frontend -> MCP Core -->
+    <path d="M 328 240 L 358 240 L 358 310 L 385 310" fill="none" stroke="#0F172A" stroke-width="2" marker-end="url(#arr-ink)"/>
+    <path d="M 328 364 L 358 364 L 358 310" fill="none" stroke="#0F172A" stroke-width="2"/>
+    <!-- Live Toolchain Events Back to UI (Signal Orange along bottom corridor y=586? No, direct clean horizontal at y=495) -->
+    <path d="M 388 495 L 331 495" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+
+    <!-- MCP Core -> Native Providers & Skills -->
+    <path d="M 732 228 L 789 228" fill="none" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr-guard)"/>
+    <path d="M 732 326 L 789 326" fill="none" stroke="#1E3A5F" stroke-width="2" marker-end="url(#arr-guard)"/>
+    <path d="M 732 422 L 789 422" fill="none" stroke="#0F172A" stroke-width="2" marker-end="url(#arr-ink)"/>
+    <path d="M 732 516 L 789 516" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+LiangRong Nexus (量融智枢)
+Copyright (C) 2026 Yuxuan Miao (缪雨轩) and LiangRong Nexus Contributors.
+
+This project as a whole is licensed under the GNU Affero General Public License
+Version 3.0 (AGPL-3.0). See the root LICENSE file for the complete license text.
+
+========================================================================
+Third-Party Components and Upstream Attribution
+========================================================================
+
+1. Multi-Agent Desktop & Web Shell (`app/`)
+   Portions of `app/` are derived from OpenMausBot, originally licensed under
+   the Apache License, Version 2.0 (see `app/LICENSE`). In accordance with
+   Section 4 of the Apache License 2.0 and the Free Software Foundation's
+   Apache-2.0 / AGPLv3 compatibility guidance, the original Apache-2.0 license
+   text and copyright notices are preserved verbatim in `app/LICENSE`, and the
+   combined derivative work (`LiangRong Nexus`) is distributed under GNU AGPL-3.0.
+
+2. Quantum-Classical Research Dataset (`dataset/`)
+   Contains frozen experimental datasets, calibration snapshots, and archived
+   hardware/cloud measurement receipts for reproducible scientific verification
+   (0-Token local recomputation). All empirical metrics are provided solely for
+   academic research and engineering reproducibility and do not constitute
+   financial or investment advice.
