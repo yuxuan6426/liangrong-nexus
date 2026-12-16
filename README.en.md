@@ -18,23 +18,38 @@ Applied quantum-finance research frequently hits three practical bottlenecks: **
 
 **LiangRong Nexus** unifies four verifiable layers in one open-source repository:
 
-- **Zero-Token Deterministic Computation (`engine/qf_algorithm/` + `dataset/`)**: Reproduces all 8 experimental gates in under 15 seconds on a standard CPU—spanning market panel curation, Ledoit-Wolf shrinkage risk graphs, exact QUBO-Ising Hamiltonian bridging (energy residual $< 10^{-11}$), QAOA/QAS circuit compilation, and statistical auditing of 1,000 Tianyan-287 superconducting hardware circuits (1,024,000 shots) paired against 999 cloud benchmarks.
+- **Zero-Token Deterministic Computation (`engine/qf_algorithm/` + `dataset/`)**: Reproduces all 8 experimental gates offline on a standard CPU—spanning market panel curation, Ledoit-Wolf shrinkage risk graphs, exact QUBO-Ising Hamiltonian bridging ($4.16 \times 10^{-17}$ mapping residual across 12,516 states), XY-QAOA/QAS circuit compilation, and statistical auditing of 1,000 Tianyan-287 superconducting hardware circuits (1,024,000 shots) paired against 999 cloud benchmarks.
 - **100% Parity Between Local Web & Windows Desktop (`app/` + `teams/`)**: A built-in confined stdio MCP bridge (`app/server/qf-workspace-mcp.ts`) decouples workspace file access and Python skill execution from Electron GUI drivers, giving the browser Web mode and the packaged Windows app identical agent capabilities.
 - **Zero-Dependency Native Model & Data Integrations**: Includes a streamlined 13-platform local + Chinese official OpenAI-compatible model matrix (with live `/v1/models` probing and one-click fleet model sync) plus native HTTPS clients for **China Telecom Tianyan Quantum Cloud (`qc.zdxlz.com`)** and **Tushare Pro** (with optional custom proxy URL and one-click connectivity tests in Settings).
-- **Expandable Quantum-Finance Toolchain UI**: Automatically expands a live terminal-style execution panel during runs (showing domain stage icons, parameter chips, and live elapsed timers) and collapses cleanly into a clickable summary pill once the final answer completes.
+- **Expandable Quantum-Finance Toolchain UI**: Automatically expands a live execution panel during runs (showing domain stage badges, parameter chips, and elapsed timers) and collapses cleanly into a clickable summary pill once the final answer completes.
 
 <div align="center">
-<img src="website/public/art/workflow-pipeline.svg" alt="LiangRong Nexus End-to-End Architecture" width="100%" />
+<img src="website/public/art/workflow-architecture.png" alt="LiangRong Nexus End-to-End Architecture" width="100%" />
 </div>
 
 ---
 
-## Core Capabilities
+## Live Product Screenshots & Deterministic Reproduction
+
+<table>
+  <tr>
+    <td width="50%"><img src="website/public/art/readme-ui-workbench.png" alt="Multi-Agent Workbench with Expandable Quantum-Finance Toolchain UI" /><br /><sub><b>Live Workbench & Expandable Quantum-Finance Toolchain</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-settings.png" alt="Tianyan Quantum Cloud and Tushare Pro Live Connectivity Settings" /><br /><sub><b>Tianyan-287 (13 Devices) & Tushare Pro Live Connectivity</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="website/public/art/readme-ui-team.png" alt="Four-Role Multi-Agent Lab Channel" /><br /><sub><b>#量融智枢实验室 · 4-Role Multi-Agent Collaboration Room</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-repro.png" alt="Zero-Token 8-Gate Reproduction and Tianyan-287 Audit Output" /><br /><sub><b>All 8 Zero-Token Reproduction Gates & Receipt Audit</b></sub></td>
+  </tr>
+</table>
+
+---
+
+## Core Architecture & Skill Matrix
 
 - **Financial Panel Curation & Risk-Graph Estimation** · `skills/qf-data-panel-curator` · `skills/qf-risk-graph-estimator`
-  Pulls live A-share/index daily bars via Tushare Pro into aligned return-panel CSVs and estimates Ledoit-Wolf shrinkage covariance matrices and sparse correlation risk graphs.
-- **Exact QUBO-Ising Bridge & Adaptive QAOA/QAS Compiler** · `skills/qf-qubo-ising-bridge` · `skills/qf-qaoa-qas-compiler`
-  Maps discrete portfolio selection into exact Ising Hamiltonians, validates exact ground-state energies, and compiles hardware-aware CQASM/OpenQASM circuits with gate-depth telemetry.
+  Pulls live A-share/index daily bars via Tushare Pro into aligned return-panel CSVs and estimates Ledoit-Wolf shrinkage covariance matrices and directed risk spillover graphs.
+- **Exact QUBO-Ising Bridge & Adaptive XY-QAOA Compiler** · `skills/qf-qubo-ising-bridge` · `skills/qf-qaoa-qas-compiler`
+  Maps discrete portfolio selection into exact Ising Hamiltonians ($4.16 \times 10^{-17}$ identity error across 12,516 states) and compiles zero-SWAP hardware-aware QCIS/OpenQASM circuits.
 - **Tianyan-287 Hardware Receipt Auditor & Reproducer** · `skills/qf-hardware-receipt-auditor` · `skills/qf-experiment-reproducer`
   Independently audits archived 1,000 hardware circuits (1,024,000 shots) and 999 cloud circuits (1,022,976 shots) for total-variation distance, k-hot feasibility, and Holm-Bonferroni adjusted significance.
 - **4-Role Multi-Agent Research Team** · `teams/qf-workspace-team.yaml`
@@ -42,12 +57,8 @@ Applied quantum-finance research frequently hits three practical bottlenecks: **
 
 <table>
   <tr>
-    <td width="50%"><img src="website/public/art/cap-1.png" alt="Risk Graph and QUBO Mapping" /><br /><sub><b>Financial Panel & Risk-Graph Modeling</b></sub></td>
-    <td width="50%"><img src="website/public/art/cap-2.png" alt="QAOA and QAS Circuit Compilation" /><br /><sub><b>Adaptive QAOA / QAS Circuit Compiler</b></sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="website/public/art/cap-3.png" alt="Tianyan-287 Hardware Receipt Audit" /><br /><sub><b>Tianyan-287 Hardware Receipt Auditing</b></sub></td>
-    <td width="50%"><img src="website/public/art/cap-4.png" alt="Unified Web and Desktop Multi-Agent Workbench" /><br /><sub><b>Unified Web & Desktop Agent Workbench</b></sub></td>
+    <td width="50%"><img src="website/public/art/cap-3.png" alt="Directed Risk Graph and Exact QUBO-Ising Bridge" /><br /><sub><b>Directed Risk Graph & Exact QUBO-Ising Bridge (4.16×10⁻¹⁷)</b></sub></td>
+    <td width="50%"><img src="website/public/art/cap-4.png" alt="XY-QAOA Zero-SWAP Compilation and Tianyan-287 Audit" /><br /><sub><b>XY-QAOA Zero-SWAP Compilation & Tianyan-287 Paired Audit</b></sub></td>
   </tr>
 </table>
 
@@ -86,7 +97,7 @@ Web launcher modes:
 ### Option 2: Standalone Windows Desktop Installer (Zero Environment Setup)
 
 - **GitHub Release (`v2.1.0`)**: [QF-Bot-0.1.184-setup.exe](https://github.com/yuxuan6426/liangrong-nexus/releases/download/v2.1.0/QF-Bot-0.1.184-setup.exe) (261.87 MB)
-- **Fast China Mirrors**: [Tianyi Cloud (code `f4ve`)](https://cloud.189.cn/web/share?code=UR7NjiERVv6j) · [Quark Drive](https://pan.quark.cn/s/39bca5482162)
+- **Fast China Mirrors**: [Tianyi Cloud (code `gr9a`)](https://cloud.189.cn/t/ZbUbi2aAZjqm) · [Quark Drive](https://pan.quark.cn/s/58bbfae742d3)
 - **SHA-256**: `55389f1138300752996c6eb6156d02313a120f0f3ed990dfa34c288b6bff3086`
 
 Open **Settings → Models & Data Sources** to configure your local/cloud LLM key, optional Tianyan Quantum Cloud key, and Tushare Pro token with one-click live connectivity verification. On machines without the repository source, the app automatically initializes `~/Documents/量融智枢工作区`.
@@ -115,20 +126,20 @@ Clone https://github.com/yuxuan6426/liangrong-nexus.git into a permanent workspa
 - **`app/`** · Unified Web & Windows Electron Client
   Built-in confined stdio MCP bridge (`server/qf-workspace-mcp.ts`), native Tianyan & Tushare HTTPS clients, 13-platform LLM provider matrix, and expandable toolchain UI.
 - **`engine/qf_algorithm/`** · Quantum-Classical Portfolio Engine
-  Core modules for panel validation, Ledoit-Wolf risk graphs, QUBO-Ising exact conversion, QAOA/QAS compilation, and paired statistical receipt verification.
+  Core modules for panel validation, Ledoit-Wolf risk graphs, QUBO-Ising exact conversion, XY-QAOA/QAS compilation, and paired statistical receipt verification.
 - **`skills/`** · 6+1 Open-Standard `SKILL.md` Skill Packages
   Self-contained skill folders with deterministic Python entrypoints ready for any `SKILL.md`-compatible agent runtime.
-- **`dataset/`** · Frozen Benchmarks & Tianyan-287 Receipt Lineage
-  Archived 6-asset financial panel, calibration snapshots, and SHA-256 verified receipts covering 1,000 hardware circuits and 999 paired cloud circuits.
-- **`teams/` & `scripts/`** · Declarative Team Manifest & Automation
-  4-role agent configuration (`qf-workspace-team.yaml`), dual-mode Web launcher, `.venv` rebuilder, and Windows installer packager.
-- **`website/`** · Product Showcase Website Source
-  Standalone Vite + React + Tailwind showcase published on [GitHub Pages](https://yuxuan6426.github.io/liangrong-nexus/).
+- **`teams/`** · 4-Role Multi-Agent Team Definitions & Avatars
+  Includes `qf-workspace-team.yaml` and the `qf-quantum-finance/` team package.
+- **`dataset/`** · Frozen Benchmark & Tianyan-287 Hardware Receipt Archive
+  6,098 SHA-256 audited files covering paired hardware and cloud circuits with complete query provenance.
+- **`website/`** · Standalone Static Product Showcase Source
+  Zero-backend React + Tailwind site deployed to [yuxuan6426.github.io/liangrong-nexus](https://yuxuan6426.github.io/liangrong-nexus/).
 
 ---
 
-## Security Boundaries & License
+## License & Attribution
 
-- **Hardcoded Server-Side Security Fence**: The built-in MCP workspace server enforces `realpathSync` confinement inside `workspaceRoot`, blocks `.env`, `*.key`, `*.pem`, and runtime credential stores in both file and shell tools, and dynamically redacts secret values from subprocess outputs. Built-in cloud data tools are read-only by default and never submit paid jobs automatically.
-- **License**: Released as a whole under the **GNU Affero General Public License v3.0 ([AGPL-3.0](LICENSE))**. Portions of `app/` derived from `OpenMausBot` preserve their original Apache License 2.0 terms and notices in [app/LICENSE](app/LICENSE) and [NOTICE](NOTICE) in full compliance with Apache-2.0 Section 4.
-- **Disclaimer**: All datasets, backtest outputs, and quantum hardware audit statistics are provided strictly for research reproducibility and educational purposes and do not constitute financial or investment advice.
+- Distributed under the **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)**.
+- The `app/` client builds upon the open-source Apache-2.0 [OpenMausBot](https://github.com/milind-soni/OpenMausBot) framework; upstream Apache-2.0 licensing and attribution are preserved in [`app/LICENSE`](app/LICENSE) and root [`NOTICE`](NOTICE).
+- Security note: Both the public repository and the Windows installer passed forensic zero-leak credential audits. Never commit personal `.env` files or API tokens to public repositories.

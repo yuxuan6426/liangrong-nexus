@@ -14,9 +14,9 @@ export const DOWNLOAD_CONFIG = {
   fileSize: "262 MB",
   platform: "Windows 10 / 11 (64 位)",
   /** 主推荐下载通道（天翼云盘） */
-  downloadUrl: "https://cloud.189.cn/web/share?code=UR7NjiERVv6j",
-  accessCode: "f4ve",
-  quarkUrl: "https://pan.quark.cn/s/39bca5482162",
+  downloadUrl: "https://cloud.189.cn/t/ZbUbi2aAZjqm",
+  accessCode: "gr9a",
+  quarkUrl: "https://pan.quark.cn/s/58bbfae742d3",
   githubDirectUrl:
     "https://github.com/yuxuan6426/liangrong-nexus/releases/download/v2.1.0/QF-Bot-0.1.184-setup.exe",
   repoUrl: "https://github.com/yuxuan6426/liangrong-nexus",
@@ -26,14 +26,14 @@ export const DOWNLOAD_CONFIG = {
       id: "tianyi",
       label: "天翼云盘下载",
       shortLabel: "天翼云盘",
-      url: "https://cloud.189.cn/web/share?code=UR7NjiERVv6j",
-      accessCode: "f4ve",
+      url: "https://cloud.189.cn/t/ZbUbi2aAZjqm",
+      accessCode: "gr9a",
     },
     {
       id: "quark",
       label: "夸克网盘下载",
       shortLabel: "夸克网盘",
-      url: "https://pan.quark.cn/s/39bca5482162",
+      url: "https://pan.quark.cn/s/58bbfae742d3",
     },
     {
       id: "github",

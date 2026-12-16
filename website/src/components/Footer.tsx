@@ -135,7 +135,7 @@ export function Footer() {
 
         {/* Bottom Copyright */}
         <div className="border-t border-white/10 py-5 text-center text-[13px] text-white/50">
-          © 2026 {DOWNLOAD_CONFIG.productName}（LiangRong Nexus · AGPL-3.0）
+          © 2026 {DOWNLOAD_CONFIG.productName}（LiangRong Nexus · GNU AGPL-3.0）
         </div>
       </div>
     </footer>
