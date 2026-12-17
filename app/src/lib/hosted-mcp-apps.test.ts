@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { HOSTED_MCP_APPS, hostedConnections, hostedMcpApp, hostedServerName, type HostedApp } from "./hosted-mcp-apps";
+import { RESERVED_MCP_NAMES } from "../../shared/mcp-name";
+import { GOOGLE_SERVICES } from "../../shared/google-mcp";
+import { HOSTED_MCP_APPS, hostedConnections, hostedMcpApp, hostedServerName, ownMcpServer, type HostedApp } from "./hosted-mcp-apps";
 
 describe("hosted MCP apps", () => {
   it("has unique ids that are valid server names and unique https endpoints", () => {
@@ -58,6 +60,14 @@ describe("hosted MCP apps", () => {
     for (const app of HOSTED_MCP_APPS) if ("key" in app) expect(app.key.url).toMatch(/^https:\/\//);
   });
 
+  it("offers the person's own Composio account as one MCP server, apart from the built-in bridge", () => {
+    const app = HOSTED_MCP_APPS.find((candidate) => candidate.id === "composio-connect")!;
+    expect(app).toMatchObject({ label: "Composio Connect", url: "https://connect.composio.dev/mcp" });
+    expect("key" in app).toBe(false);
+    expect(RESERVED_MCP_NAMES.has("composio")).toBe(true);
+    expect(RESERVED_MCP_NAMES.has(app.id)).toBe(false);
+  });
+
   it("counts each app on its own server", () => {
     const [first] = HOSTED_MCP_APPS;
     const connections = hostedConnections([
@@ -65,5 +75,13 @@ describe("hosted MCP apps", () => {
       { type: "http", url: "https://unrelated.example/mcp", enabled: true, auth: "signed-in" },
     ]);
     expect(Object.entries(connections).filter(([, on]) => on).map(([id]) => id)).toEqual([first.id]);
+  });
+});
+
+describe("a server under a name kept for Google", () => {
+  it("is the Google card's only at Google's own address, and the person's own anywhere else", () => {
+    const gmail = GOOGLE_SERVICES[0]!;
+    expect(ownMcpServer({ name: gmail.name, url: gmail.url })).toBe(false);
+    expect(ownMcpServer({ name: gmail.name, url: "https://mail.example.com/mcp" })).toBe(true);
   });
 });

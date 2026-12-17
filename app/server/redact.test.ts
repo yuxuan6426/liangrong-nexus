@@ -2,11 +2,30 @@
 import { describe, expect, it } from "vitest";
 
 import { holdsCredential } from "../shared/redact.ts";
-import { redactSecrets } from "./redact.ts";
+import { addHeldSecretScrubber, HELD_SECRET_MASK, redactSecrets, scrubHeldSecrets, setHeldSecretMates } from "./redact.ts";
+import { baseBotId } from "./audience.ts";
+import { HeldSecrets } from "./vault-store.ts";
 
 const flat = (value: unknown) => JSON.stringify(value);
 
 describe("redactSecrets", () => {
+  it("masks unshaped values stored under pwd, passphrase, credentials and cookie keys", () => {
+    const out = redactSecrets({ pwd: "plain-value-one", passphrase: "plain-value-two", credentials: "plain-value-three", cookie: "plain-value-four", note: "visible" }) as Record<string, string>;
+    expect(out.pwd).not.toContain("plain-value-one");
+    expect(out.passphrase).not.toContain("plain-value-two");
+    expect(out.credentials).not.toContain("plain-value-three");
+    expect(out.cookie).not.toContain("plain-value-four");
+    expect(out.note).toBe("visible");
+    const policy = redactSecrets({ cookie_policy: "published-value" }) as Record<string, string>;
+    expect(policy.cookie_policy).toBe("published-value");
+  });
+  it("masks a Google OAuth ya29 access token in free text", () => {
+    const token = "ya29.a0AfH6SMsynthetic-token-value-1234567890";
+    expect(redactSecretsInText(`Authorization: Bearer ${token} done`)).not.toContain(token);
+    expect(holdsCredential(token)).toBe(true);
+    expect(holdsCredential("ya29.example")).toBe(false);
+    expect(redactSecretsInText("pw ya29.abc+SECRETSECRETSECRET123456 end")).not.toContain("SECRETSECRET");
+  });
   it("omits private MCP descriptors even when a credential uses an ordinary header name", () => {
     const descriptor = JSON.stringify({ url: "https://example.test/mcp", headers: { "x-tenant": "private-synthetic-value" } });
     const record = `OMB_REMOTE_MCP_CONFIG_${"0".repeat(64)}`;
@@ -319,6 +338,31 @@ describe("redactSecretsInText", () => {
     const once = redactSecrets(input);
 
     expect(redactSecrets(once)).toEqual(once);
+  });
+});
+
+describe("scrubHeldSecrets", () => {
+  it("masks a value one bot filled for the bots that share its browser", () => {
+    const held = new HeldSecrets({ version: 0, secretValuesFor: () => [] });
+    // Bot A filled a login kept to it alone; bot B signs in through the same browser and reads that page.
+    held.remember("hunter2-orchard", "password", ["bot-a"]);
+    held.remember("424242", "code", ["bot-a"]);
+    const removeScrubber = addHeldSecretScrubber((text, botId) => held.scrub(text, botId));
+    const mates: Record<string, string[]> = { "bot-a": ["bot-b"], "bot-b": ["bot-a"] };
+    const removeMates = setHeldSecretMates((botId) => mates[baseBotId(botId)] ?? []);
+    try {
+      const page = "password hunter2-orchard, code 424242";
+      const masked = `password ${HELD_SECRET_MASK}, code ${HELD_SECRET_MASK}`;
+      expect(scrubHeldSecrets(page, "bot-a")).toBe(masked);
+      expect(scrubHeldSecrets(page, "bot-b")).toBe(masked);
+      expect(scrubHeldSecrets(page, "bot-b--room-r1")).toBe(masked);
+      expect(scrubHeldSecrets(page)).toBe(masked);
+      // A bot with its own browser, which may not use the login, keeps its text as it is.
+      expect(scrubHeldSecrets(page, "bot-c")).toBe(page);
+    } finally {
+      removeMates();
+      removeScrubber();
+    }
   });
 });
 

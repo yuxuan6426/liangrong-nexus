@@ -1,4 +1,4 @@
-import { chmodSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { chmodSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, isAbsolute, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -34,10 +34,11 @@ function scratchHome(files: Record<string, string>, parent = tmpdir()): string {
 }
 
 describe("decodeCodexSelection", () => {
-  it("forces official rows onto the ChatGPT provider", () => {
+  it("decodes a plain official row at Standard speed on the ChatGPT provider", () => {
     expect(decodeCodexSelection("gpt-5.6-sol")).toEqual({
       model: "gpt-5.6-sol",
       modelProvider: OFFICIAL_CODEX_PROVIDER,
+      serviceTier: "default",
     });
   });
 
@@ -45,6 +46,7 @@ describe("decodeCodexSelection", () => {
     expect(decodeCodexSelection("gpt-future-codex")).toEqual({
       model: "gpt-future-codex",
       modelProvider: OFFICIAL_CODEX_PROVIDER,
+      serviceTier: "default",
     });
   });
 
@@ -100,6 +102,40 @@ describe("readCodexModelCatalog", () => {
         { id: "gpt-page-two", label: "GPT Page Two" },
       ],
     });
+  });
+
+  it("reads the app-server catalog again when the first listing fails", async () => {
+    chmodSync(FAKE_CLI, 0o755);
+    const home = scratchHome({});
+    const attempts = join(home, "catalog-attempts");
+    const catalog = await readCodexModelCatalog(
+      { HOME: home, PATH: process.env.PATH, FAKE_CODEX_CATALOG_FAILURES: "1", FAKE_CODEX_STATE: attempts },
+      fetch,
+      FAKE_CLI,
+    );
+
+    expect(catalog).toEqual({
+      default: "gpt-fake-default",
+      options: [
+        { id: "gpt-fake-default", label: "GPT Fake Default" },
+        { id: "gpt-page-two", label: "GPT Page Two" },
+      ],
+    });
+    expect(readFileSync(attempts, "utf8")).toBe("2");
+  });
+
+  it("falls back to the static catalog when the second listing also fails", async () => {
+    chmodSync(FAKE_CLI, 0o755);
+    const home = scratchHome({});
+    const attempts = join(home, "catalog-attempts");
+    const catalog = await readCodexModelCatalog(
+      { HOME: home, PATH: process.env.PATH, FAKE_CODEX_CATALOG_FAILURES: "2", FAKE_CODEX_STATE: attempts },
+      fetch,
+      FAKE_CLI,
+    );
+
+    expect(catalog).toEqual(STATIC_CODEX_MODELS);
+    expect(readFileSync(attempts, "utf8")).toBe("2");
   });
 
   it("sends a model_catalog_json listing to the provider that serves it", async () => {
@@ -161,6 +197,19 @@ describe("readCodexModelCatalog", () => {
         { id: "gpt-page-two", label: "GPT Page Two" },
       ],
     });
+  });
+
+  it("keeps a plain row on its model's own default tier when that tier is fast, and runs any other plain row at Standard", async () => {
+    chmodSync(FAKE_CLI, 0o755);
+    await readCodexModelCatalog({ HOME: join(tmpdir(), "omb-codex-app-server-tiers"), PATH: process.env.PATH, FAKE_CODEX_TIERS: "1" }, fetch, FAKE_CLI);
+    // gpt-page-two's default tier is Fast; gpt-fake-default has none of its own.
+    expect(decodeCodexSelection("gpt-page-two")).toEqual({ model: "gpt-page-two", modelProvider: OFFICIAL_CODEX_PROVIDER });
+    expect(decodeCodexSelection("gpt-fake-default")).toMatchObject({ serviceTier: "default" });
+    expect(decodeCodexSelection("gpt-fake-default+priority")).toMatchObject({ model: "gpt-fake-default", serviceTier: "priority" });
+
+    // Listed again without a fast default, the model is Standard again.
+    await readCodexModelCatalog({ HOME: join(tmpdir(), "omb-codex-app-server-tiers"), PATH: process.env.PATH }, fetch, FAKE_CLI);
+    expect(decodeCodexSelection("gpt-page-two")).toMatchObject({ serviceTier: "default" });
   });
 
   it("reads per-model supportedReasoningEfforts so only supporting models advertise ultra", async () => {

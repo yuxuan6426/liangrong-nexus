@@ -14,7 +14,6 @@ export const SPAWNED_PROXIES = {
   harnessMcp: resolveProxy("harness-mcp-proxy"),
   qfWorkspace: resolveProxy("qf-workspace-mcp"),
   localComputer: resolveProxy("local-computer-proxy"),
-  permission: resolveProxy("permission-proxy"),
   containerMcp: resolveProxy("container-mcp"),
   vpsContainerMcp: resolveProxy("vps-container-mcp"),
   agents: resolveProxy("drivers/agents-proxy"),

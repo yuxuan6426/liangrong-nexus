@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { CheckCircle2, Cpu, Database, FileText, Loader2, Terminal, Users, XCircle } from "lucide-react";
+import { CheckCircle2, Cpu, Database, FileText, Globe, Loader2, Terminal, Users, XCircle } from "lucide-react";
 import type { LocaleKey } from "@/locales";
 import type { Bot, Message } from "@/state/store";
 import { useStoreDispatch } from "@/state/store-select";
@@ -26,6 +26,8 @@ function LiveStageIcon({ stage }: { stage?: QfToolStage }) {
       return <Database size={13} aria-hidden="true" className="shrink-0 text-sky-600 dark:text-sky-400" />;
     case "compute":
       return <Terminal size={13} aria-hidden="true" className="shrink-0 text-indigo-600 dark:text-indigo-400" />;
+    case "browser":
+      return <Globe size={13} aria-hidden="true" className="shrink-0 text-blue-600 dark:text-blue-400" />;
     case "collab":
       return <Users size={13} aria-hidden="true" className="shrink-0 text-teal-600 dark:text-teal-400" />;
     default:
@@ -115,7 +117,6 @@ export function NowCard({ steps, tail, onOpenActivity }: { steps: readonly NowSt
       </div>
     );
   }
-
   return (
     <div className="flex flex-col gap-2" data-now-card="">
       {steps.length > 0 && (
@@ -171,6 +172,7 @@ export function useTurnNow(bot: Pick<Bot, "id" | "name" | "threadId" | "tasks">,
     detail: advanced ? undefined : exact?.phrases[0],
     hover: exact?.hover,
     quiet,
+    stepCount: advanced ? live.toolSteps : undefined,
     cardLabel: t("chat.now.title", { name: bot.name }),
     card: steps.length > 0 || tail?.length ? <NowCard steps={steps} tail={tail} onOpenActivity={openActivity} /> : undefined,
   };

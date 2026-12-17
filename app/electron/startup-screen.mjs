@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import nativeText from "./native-text.cjs";
+import { pageOf } from "./place-page.mjs";
 
 const attribute = (value) => String(value).replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
 
@@ -11,7 +12,6 @@ export function startupScreenHtml(iconPath, { t = nativeText.englishText.t, lang
   main{height:100%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #bfdbfe;border-radius:22px;background:radial-gradient(ellipse at 50% 18%,#ffffff 0,#f0f7ff 60%,#e0eeff 100%);box-shadow:0 20px 50px rgba(21,94,239,.18);-webkit-app-region:drag}
   img{width:82px;height:82px;object-fit:contain;border-radius:18px;margin-bottom:16px;user-select:none;-webkit-user-drag:none;box-shadow:0 10px 26px rgba(21,94,239,.16)}
   h1{font-size:24px;line-height:1.25;font-weight:700;letter-spacing:.04em;color:#0b3b7c;margin:0 0 6px}
-  .sub{font-size:12px;color:#3b6ea5;margin:0 0 22px;letter-spacing:.03em}
   .status{display:flex;align-items:center;gap:9px;color:#33547d;font-size:12.5px;line-height:18px}
   .spinner{width:14px;height:14px;border-radius:50%;border:2px solid #bfdbfe;border-top-color:#155eef;animation:spin .9s linear infinite}
   button{position:absolute;right:13px;top:13px;width:30px;height:30px;display:grid;place-items:center;padding:0;color:#64748b;border:0;border-radius:8px;background:transparent;cursor:pointer;-webkit-app-region:no-drag}
@@ -97,9 +97,10 @@ export function createStartupScreen({
       }
       dispose();
     };
-    win.webContents.on("did-finish-load", () => {
+    const page = pageOf(win);
+    page.on("did-finish-load", () => {
       if (revealed || win.isDestroyed() || isQuitting()) return;
-      void win.webContents.executeJavaScript(`new Promise(resolve => {
+      void page.executeJavaScript(`new Promise(resolve => {
         const root = document.getElementById('root');
         if (!root || root.childElementCount) { resolve(); return; }
         const observer = new MutationObserver(() => {
@@ -108,13 +109,13 @@ export function createStartupScreen({
         observer.observe(root, { childList: true });
       })`).then(() => reveal("painted"), () => reveal("shown"));
     });
-    win.webContents.once("render-process-gone", () => reveal("crashed"));
+    page.once("render-process-gone", () => reveal("crashed"));
     win.once("show", () => { if (!revealed) { revealed = true; onReveal?.("shown"); dispose(); } });
     win.once("closed", dispose);
     fallback = setTimeout(() => reveal("timeout"), 10_000);
     fallback.unref?.();
   };
-  /** The line under the name, in place of "Opening your workspace…". */
+  /** The line under the name, in place of native.splash.openingWorkspace. */
   const status = (text) => { said = String(text); say(); };
   return { ready, attach, dispose, status, window: splash };
 }

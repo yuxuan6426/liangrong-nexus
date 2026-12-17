@@ -1,7 +1,8 @@
 import { routineLineText } from "@/lib/activity-text";
+import { useStoreDispatch } from "@/state/store-select";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ListChecks, RefreshCw, X } from "lucide-react";
-import { useStore, type Bot } from "@/state/store";
+import { type Bot } from "@/state/store";
 import { cn } from "@/lib/cn";
 import { useCaptionChrome } from "@/components/DesktopCapabilities";
 import {
@@ -28,7 +29,7 @@ const TONE_CLASS: Record<ChipTone, string> = {
 };
 
 export function ActivityPanel({ bot }: { bot: Bot }) {
-  const { dispatch } = useStore();
+  const dispatch = useStoreDispatch();
   const { dragProps } = useCaptionChrome();
   const [rows, setRows] = useState<ActivityRow[] | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -75,7 +76,8 @@ export function ActivityPanel({ bot }: { bot: Bot }) {
           runtime.type === "runtime.error" ||
           runtime.type === "request.opened" ||
           runtime.type === "request.resolved" ||
-          runtime.type === "item.completed"
+          runtime.type === "item.completed" ||
+          (runtime.type === "item.updated" && runtime.itemType === "tool")
         ) {
           if (settle) clearTimeout(settle);
           settle = setTimeout(() => void load(), 400);
@@ -142,7 +144,7 @@ export function ActivityPanel({ bot }: { bot: Bot }) {
         {!rows && !error && <div className="px-4 py-6 text-[13px] text-ink-secondary">{t("activity.panel.loading")}</div>}
         {days.map((day) => (
           <section key={day.key}>
-            <h3 className="sticky top-0 bg-panel px-4 pt-3 pb-1 text-[11px] font-semibold tracking-wide text-ink-secondary uppercase">
+            <h3 className="sticky top-0 bg-panel px-4 pt-3 pb-1 text-[12px] font-medium text-ink-secondary">
               {day.label}
             </h3>
             {day.rows.map((row) => (

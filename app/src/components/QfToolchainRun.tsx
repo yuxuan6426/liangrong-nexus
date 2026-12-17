@@ -1,5 +1,5 @@
 import { memo, useEffect, useMemo, useState } from "react";
-import { CheckCircle2, ChevronDown, ChevronRight, Cpu, Database, FileText, Terminal, Users, XCircle } from "lucide-react";
+import { CheckCircle2, ChevronDown, ChevronRight, Cpu, Database, FileText, Globe, Terminal, Users, XCircle } from "lucide-react";
 import type { Message } from "@/state/store";
 import { describeQfTool, extractOutputSnippet, type QfToolStage } from "@/lib/qf-tool-labels";
 import { toolStepLabel } from "@/lib/tool-step-label";
@@ -14,6 +14,8 @@ function StageIcon({ stage, className }: { stage: QfToolStage; className?: strin
       return <Database size={13} aria-hidden="true" className={cn("text-sky-600 dark:text-sky-400", className)} />;
     case "compute":
       return <Terminal size={13} aria-hidden="true" className={cn("text-indigo-600 dark:text-indigo-400", className)} />;
+    case "browser":
+      return <Globe size={13} aria-hidden="true" className={cn("text-blue-600 dark:text-blue-400", className)} />;
     case "collab":
       return <Users size={13} aria-hidden="true" className={cn("text-teal-600 dark:text-teal-400", className)} />;
     default:
@@ -121,9 +123,9 @@ export const QfToolchainRun = memo(function QfToolchainRun({
                       <XCircle size={13} aria-hidden="true" className="shrink-0 text-danger" />
                     )}
                     <StageIcon stage={row.stage} className="shrink-0" />
-                    <span className="min-w-0 truncate font-medium text-ink">{row.title}</span>
+                    <span className="shrink-0 whitespace-nowrap font-medium text-ink">{row.title}</span>
                     {row.paramHint && (
-                      <code className="hidden max-w-[300px] shrink-0 truncate rounded border border-hairline/60 bg-inset px-1.5 py-0.5 font-mono text-[11px] text-ink-secondary sm:inline-block">
+                      <code className="hidden min-w-0 max-w-[260px] truncate rounded border border-hairline/60 bg-inset px-1.5 py-0.5 font-mono text-[11px] text-ink-secondary sm:inline-block">
                         {row.paramHint}
                       </code>
                     )}

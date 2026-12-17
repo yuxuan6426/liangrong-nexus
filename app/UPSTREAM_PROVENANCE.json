@@ -1,7 +1,9 @@
 {
-  "upstreamRepository": "https://github.com/milind-soni/OpenMausBot",
-  "upstreamCommit": "7227e1367a03a0d195e2a06ae027f0f9d688cdca",
-  "edition": "oss-apache-2.0",
-  "enterpriseDirectoryRemoved": true,
-  "customizedProductName": "量融智枢 · QF Bot"
+  "upstreamRepo": "https://github.com/milind-soni/OpenMausBot",
+  "upstreamVersion": "0.1.209",
+  "upstreamLicense": "Apache-2.0",
+  "strippedDirectories": [
+    "enterprise/"
+  ],
+  "notes": "Non-redistributable enterprise/ directory removed per upstream enterprise/LICENSE clause 4; remaining tree is pure Apache License 2.0 with all LICENSE, NOTICE, and third_party declarations preserved."
 }

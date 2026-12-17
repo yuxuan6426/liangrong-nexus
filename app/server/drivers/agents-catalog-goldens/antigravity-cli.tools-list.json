@@ -189,6 +189,9 @@
         "properties": {
           "thread_id": {
             "type": "string"
+          },
+          "archive": {
+            "type": "boolean"
           }
         }
       }
@@ -221,6 +224,38 @@
             "type": "boolean"
           }
         }
+      }
+    },
+    {
+      "name": "chat_folders",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "list",
+              "create",
+              "move"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "emoji": {
+            "type": "string"
+          },
+          "thread_id": {
+            "type": "string"
+          },
+          "folder": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ]
       }
     },
     {
@@ -328,6 +363,9 @@
           },
           "report_back": {
             "type": "boolean"
+          },
+          "helper": {
+            "type": "boolean"
           }
         },
         "required": [
@@ -337,7 +375,7 @@
       }
     },
     {
-      "name": "burst",
+      "name": "swarm",
       "inputSchema": {
         "type": "object",
         "additionalProperties": false,
@@ -433,6 +471,24 @@
       }
     },
     {
+      "name": "show_draft",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      }
+    },
+    {
       "name": "show_html",
       "inputSchema": {
         "type": "object",
@@ -492,6 +548,13 @@
           },
           "live": {
             "type": "boolean"
+          },
+          "visibility": {
+            "type": "string",
+            "enum": [
+              "public",
+              "owner"
+            ]
           }
         },
         "required": [
@@ -514,6 +577,53 @@
             "type": "string"
           }
         }
+      }
+    },
+    {
+      "name": "pin_widget",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "size": {
+            "type": "string",
+            "enum": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "widget": {
+            "type": "object"
+          },
+          "widget_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "size",
+          "widget"
+        ]
+      }
+    },
+    {
+      "name": "unpin_widget",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "widget_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "widget_id"
+        ]
       }
     },
     {
@@ -541,6 +651,29 @@
         "required": [
           "group_id",
           "message"
+        ]
+      }
+    },
+    {
+      "name": "react",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "message_id": {
+            "type": "string"
+          },
+          "emoji": {
+            "type": "string"
+          },
+          "on": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "message_id",
+          "emoji",
+          "on"
         ]
       }
     },
@@ -723,7 +856,6 @@
                     },
                     "mcpServers": {
                       "type": "array",
-                      "maxItems": 20,
                       "items": {
                         "type": "string"
                       }
@@ -824,6 +956,7 @@
               "anthropicApiKey",
               "openrouterApiKey",
               "mistralApiKey",
+              "minimaxApiKey",
               "cerebrasApiKey",
               "groqApiKey",
               "greenferenceApiKey",
@@ -1187,7 +1320,8 @@
             "type": "string",
             "enum": [
               "list",
-              "events"
+              "events",
+              "script"
             ]
           },
           "trigger_id": {
@@ -1381,6 +1515,15 @@
           "run_on_startup": {
             "type": "boolean"
           },
+          "script": {
+            "type": "string"
+          },
+          "script_args": {
+            "type": "object"
+          },
+          "clear_script": {
+            "type": "boolean"
+          },
           "app": {
             "type": "string"
           },
@@ -1447,7 +1590,8 @@
               "file_changed",
               "process_running",
               "process_gone",
-              "bot_idle"
+              "bot_idle",
+              "thread_idle"
             ]
           },
           "url": {
@@ -1463,6 +1607,9 @@
             "type": "string"
           },
           "bot": {
+            "type": "string"
+          },
+          "thread": {
             "type": "string"
           },
           "follow_up": {
@@ -1550,6 +1697,9 @@
           "speakReplies": {
             "type": "boolean"
           },
+          "picture": {
+            "type": "string"
+          },
           "browserProfile": {
             "type": "string",
             "maxLength": 100
@@ -1613,6 +1763,13 @@
         "type": "object",
         "additionalProperties": false,
         "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "save",
+              "forget"
+            ]
+          },
           "kind": {
             "type": "string",
             "enum": [
@@ -1744,6 +1901,8 @@
               "set",
               "show_card",
               "places",
+              "about",
+              "doctor",
               "theme",
               "set_theme",
               "add_theme_asset",
@@ -1872,6 +2031,31 @@
           }
         },
         "additionalProperties": false
+      }
+    },
+    {
+      "name": "agent_browser_script",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "script"
+        ],
+        "properties": {
+          "script": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "timeoutMs": {
+            "type": "integer",
+            "minimum": 1000,
+            "maximum": 50000
+          },
+          "view": {
+            "type": "boolean"
+          }
+        }
       }
     },
     {

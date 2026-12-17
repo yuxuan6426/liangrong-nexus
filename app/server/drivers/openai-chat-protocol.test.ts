@@ -1,12 +1,23 @@
 import { describe, expect, it } from "vitest";
 
-import { ChatReasoningDetails, ChatToolCalls, MAX_REASONING_DETAIL_CHARS, toolArguments } from "./openai-chat-protocol.ts";
+import { ChatReasoningDetails, ChatToolCalls, MAX_REASONING_DETAIL_CHARS, cutReplyWillContinue, toolArguments } from "./openai-chat-protocol.ts";
 
 const completeCall = {
   id: "call_echo",
   type: "function",
   function: { name: "echo", arguments: "{}" },
 };
+
+describe("output-limit continuation", () => {
+  it("accepts visible reasoning, but not empty output or local tool text", () => {
+    const state = { count: 0 };
+    const completion = { finishReason: "length", text: "", reasoning: "thinking" };
+    expect(cutReplyWillContinue(state, completion, false)).toBe(true);
+    expect(cutReplyWillContinue(state, completion, true)).toBe(false);
+    expect(cutReplyWillContinue(state, { ...completion, reasoning: "" }, false)).toBe(false);
+    expect(state.count).toBe(0);
+  });
+});
 
 describe("streamed chat tool calls", () => {
   it("treats explicit null continuation fields as absent", () => {
@@ -213,9 +224,43 @@ describe("streamed reasoning details", () => {
   it("keeps a long streamed reasoning trace whose per-delta blocks pass 256 KB of JSON", () => {
     const details = new ChatReasoningDetails();
     // ~40k characters of reasoning, streamed a few characters at a time as OpenRouter does.
-    for (let i = 0; i < 8_000; i += 1) details.add(delta("think"));
-    expect(details.blocks).toHaveLength(8_000);
-    expect(JSON.stringify(details.blocks).length).toBeGreaterThan(256_000);
+    for (let i = 0; i < 8_000; i += 1) details.add(delta("think"), true);
+    expect(details.blocks).toHaveLength(1);
+    expect(details.blocks).toEqual(delta("think".repeat(8_000)));
+  });
+
+  it("keeps adjacent complete JSON blocks separate", () => {
+    const details = new ChatReasoningDetails();
+    const complete = [...delta("first"), ...delta("second")];
+    details.add(complete);
+    expect(details.blocks).toEqual(complete);
+  });
+
+  it.each(["index", "id", "format"] as const)("does not combine streamed blocks with distinct %s values", (field) => {
+    const details = new ChatReasoningDetails();
+    const first = { type: "reasoning.text", text: "first", [field]: field === "index" ? 0 : "first" };
+    const second = { type: "reasoning.text", text: "second", [field]: field === "index" ? 1 : "second" };
+    details.add([first], true);
+    details.add([second], true);
+    expect(details.blocks).toEqual([first, second]);
+  });
+
+  it("starts a new block after a signature even if the provider repeats the index", () => {
+    const details = new ChatReasoningDetails();
+    const signed = { ...delta("first")[0], signature: "synthetic-signature" };
+    details.add([signed], true);
+    details.add(delta("second"), true);
+    expect(details.blocks).toEqual([signed, ...delta("second")]);
+  });
+
+  it("keeps a block's identity when a continuation omits optional metadata", () => {
+    const details = new ChatReasoningDetails();
+    details.add([{ type: "reasoning.text", id: "trace", format: "fixture", index: 0, text: null }], true);
+    details.add([{ type: "reasoning.text", id: null, format: null, text: "reasoning" }], true);
+    details.add([{ type: "reasoning.text", text: null, signature: "synthetic-signature" }], true);
+    expect(details.blocks).toEqual([
+      { type: "reasoning.text", id: "trace", format: "fixture", index: 0, text: "reasoning", signature: "synthetic-signature" },
+    ]);
   });
 
   it("accepts reasoning details just under 4 MB of JSON", () => {

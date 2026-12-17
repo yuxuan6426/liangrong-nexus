@@ -1,5 +1,5 @@
 // 量融智枢 · QF Bot 桌面端入口 (package.json "main")：
-// 1. 自动定位 D:\Q-Fintelligence 工作区根目录，无论从开发目录还是打包后的 QF-Bot.exe 直接双击启动；
+// 1. 自动定位工作区根目录（兼容开发目录与打包后的 QF-Bot.exe）；
 // 2. 在主进程与内嵌 Server 启动前自动加载 .env 密钥到内存（绝不回显）、注入 .venv Python 路径、
 //    并将数据目录固定到 <workspace>\.runtime\qf-bot-data，预置简体中文界面；
 // 3. 启用 Node 编译缓存后进入 ./main.mjs。
@@ -28,7 +28,6 @@ function resolveQfWorkspaceRoot() {
     if (parent === srcCursor) break;
     srcCursor = parent;
   }
-  candidates.push("D:\\Q-Fintelligence");
   for (const dir of candidates) {
     try {
       if (dir && fs.existsSync(path.join(dir, "teams", "qf-workspace-team.yaml"))) {
@@ -36,7 +35,7 @@ function resolveQfWorkspaceRoot() {
       }
     } catch {}
   }
-  return fs.existsSync("D:\\Q-Fintelligence") ? "D:\\Q-Fintelligence" : null;
+  return null;
 }
 
 const qfRoot = resolveQfWorkspaceRoot();

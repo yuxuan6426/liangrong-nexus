@@ -1,4 +1,4 @@
-export type QfToolStage = "quantum" | "data" | "compute" | "workspace" | "collab";
+export type QfToolStage = "quantum" | "data" | "compute" | "workspace" | "browser" | "collab";
 
 export interface QfToolMeta {
   stage: QfToolStage;
@@ -93,13 +93,121 @@ export function normalizeQfToolKey(rawName: string): string | null {
   if (mcpMatch) return mcpMatch[1]!.toLowerCase();
   const directMatch = /^qf_([a-z0-9_]+)$/i.exec(name);
   if (directMatch) return directMatch[1]!.toLowerCase();
+  if (/^(?:mcp__browser__|browser[_:])?restart_browser$/i.test(name)) return "browser:restart";
+  const browserMcp = /^(?:(?:mcp__browser__|browser[_:])?(?:agent_browser_|browser_)|mcp__browser__|browser:)([a-z0-9_]+)$/i.exec(name);
+  if (browserMcp) return `browser:${browserMcp[1]!.toLowerCase()}`;
   return null;
+}
+
+function describeBrowserTool(action: string, input: Record<string, unknown>): QfToolMeta {
+  const url = typeof input.url === "string" && input.url.trim() ? clip(input.url.trim(), 44) : undefined;
+  const target =
+    (typeof input.selector === "string" && input.selector.trim() ? clip(input.selector.trim(), 32) : undefined) ||
+    (typeof input.ref === "string" && input.ref.trim() ? `#${input.ref.trim()}` : undefined) ||
+    (typeof input.text === "string" && input.text.trim() ? clip(input.text.trim(), 28) : undefined);
+
+  if (["status", "info", "get_url", "url"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: "内置浏览器正在检查运行状态",
+      doneLabel: "内置浏览器 · 查看运行状态",
+      shortTag: "状态检查",
+    };
+  }
+  if (["restart", "reset"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: "内置浏览器正在重启会话进程",
+      doneLabel: "内置浏览器 · 重启浏览器",
+      shortTag: "重启会话",
+    };
+  }
+  if (["open", "goto", "navigate", "visit"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: url ? `内置浏览器正在访问 · ${url}` : "内置浏览器正在打开目标网页",
+      doneLabel: "内置浏览器 · 打开目标页面",
+      shortTag: "内置浏览器",
+      paramHint: url,
+    };
+  }
+  if (["snapshot", "aria_snapshot", "read", "content", "get_text", "extract"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: "内置浏览器正在采集页面结构与快照",
+      doneLabel: "内置浏览器 · 采集页面快照",
+      shortTag: "页面快照",
+      paramHint: url ?? target,
+    };
+  }
+  if (["click", "tap", "dblclick"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: target ? `内置浏览器正在点击 · ${target}` : "内置浏览器正在点击页面元素",
+      doneLabel: "内置浏览器 · 点击页面元素",
+      shortTag: "页面点击",
+      paramHint: target,
+    };
+  }
+  if (["fill", "type", "input", "select", "select_option", "press", "press_key"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: target ? `内置浏览器正在输入 · ${target}` : "内置浏览器正在填写表单",
+      doneLabel: "内置浏览器 · 填写表单与输入",
+      shortTag: "表单输入",
+      paramHint: target,
+    };
+  }
+  if (["screenshot", "capture", "pdf"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: "内置浏览器正在截取页面视图",
+      doneLabel: "内置浏览器 · 截取页面画面",
+      shortTag: "页面截图",
+      paramHint: url,
+    };
+  }
+  if (["eval", "evaluate", "script"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: "内置浏览器正在执行页面脚本提取",
+      doneLabel: "内置浏览器 · 执行页面脚本",
+      shortTag: "页面脚本",
+    };
+  }
+  if (["scroll", "back", "forward", "reload", "wait", "wait_for"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: "内置浏览器正在等待或切换页面视图",
+      doneLabel: "内置浏览器 · 页面导航与滚动",
+      shortTag: "页面导航",
+      paramHint: target,
+    };
+  }
+  if (["close", "close_tab", "tabs", "new_tab", "switch_tab"].includes(action)) {
+    return {
+      stage: "browser",
+      runningLabel: "内置浏览器正在管理标签页",
+      doneLabel: "内置浏览器 · 管理标签页",
+      shortTag: "标签页",
+    };
+  }
+  return {
+    stage: "browser",
+    runningLabel: `内置浏览器正在执行操作 · ${action}`,
+    doneLabel: `内置浏览器 · ${action}`,
+    shortTag: "内置浏览器",
+    paramHint: url ?? target,
+  };
 }
 
 export function describeQfTool(rawName: string, rawInput?: string): QfToolMeta | null {
   const key = normalizeQfToolKey(rawName);
   if (!key) return null;
   const input = parseInput(rawInput);
+  if (key.startsWith("browser:")) {
+    return describeBrowserTool(key.slice("browser:".length), input);
+  }
 
   switch (key) {
     case "workspace_info":

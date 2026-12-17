@@ -3,10 +3,10 @@
  * 量融智枢 · QF Bot Windows 初始化与预置团队装配脚本 (bootstrap_qf_bot.mjs)
  *
  * 作用：
- * 1. 安全读取 ./.env 到当前进程内存环境（绝不打印、记录或回显任何密钥值）；
- * 2. 预置 Electron 桌面端简体中文偏好 (desktop-prefs.json) 与数据目录 ./.runtime\qf-bot-data；
+ * 1. 安全读取 D:\Q-Fintelligence\.env 到当前进程内存环境（绝不打印、记录或回显任何密钥值）；
+ * 2. 预置 Electron 桌面端简体中文偏好 (desktop-prefs.json) 与数据目录 D:\Q-Fintelligence\.runtime\qf-bot-data；
  * 3. 连接已运行的本地 OpenMausBot 服务（或在 --provision-only 模式下临时拉起服务），幂等执行：
- *    - openmausbot team apply ./teams\qf-workspace-team.yaml
+ *    - openmausbot team apply D:\Q-Fintelligence\teams\qf-workspace-team.yaml
  *    - 标记首次引导已完成、隐藏通用默认 MausBot、为四位量子金融专家写入定制头像与配色。
  */
 import { spawn } from "node:child_process";
@@ -143,7 +143,7 @@ async function polishWorkspaceViaApi(baseUrl) {
     }
     const visual = BOT_VISUALS[bot.name];
     if (!visual) continue;
-    const patch = { welcomed: true, color: visual.color };
+    const patch = { welcomed: true, color: visual.color, computer: "browser", browser: true };
     const avatarPath = join(AVATAR_DIR, visual.avatarFile);
     if (existsSync(avatarPath) && !bot.avatarUrl) {
       const b64 = readFileSync(avatarPath).toString("base64");

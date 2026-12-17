@@ -116,6 +116,7 @@ function resolveQfPython(workspaceRoot: string): string | null {
     process.env.QF_PYTHON_EXE?.trim(),
     join(workspaceRoot, ".venv", "Scripts", "python.exe"),
     join(workspaceRoot, ".venv", "bin", "python"),
+    join(home, ".conda", "envs", "myx-archive-py311", "python.exe"),
     "C:\\ProgramData\\miniconda3\\python.exe",
     join(home, "miniconda3", "python.exe"),
     join(home, "anaconda3", "python.exe"),

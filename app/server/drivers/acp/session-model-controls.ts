@@ -28,6 +28,21 @@ interface ModelControlsInput {
 
 type Request = (method: string, params: unknown, timeoutMs: number, receive?: (result: any) => void) => Promise<any>;
 
+export function receiveConfigOptionUpdate(
+  session: Pick<AcpSession, "sessionId" | "current" | "appliedConfig" | "sessionConfigResult">,
+  sessionId: unknown,
+  update: { configOptions?: unknown },
+): void {
+  if (!session.sessionId || sessionId !== session.sessionId) return;
+  const { current } = session;
+  if (current && !current.state.settled) return current.receiveModelVariants(update);
+
+  session.appliedConfig.clear();
+  if (Array.isArray(update.configOptions)) {
+    session.sessionConfigResult = { ...session.sessionConfigResult, configOptions: update.configOptions };
+  }
+}
+
 export class SessionModelControls {
   private revision = 0;
   private readonly input: ModelControlsInput;
@@ -51,6 +66,14 @@ export class SessionModelControls {
     const state = replace ? result : { ...this.input.state(), ...result };
     this.input.store(state);
     this.revision++;
+    this.reportVariants(state);
+  }
+
+  reportRetainedVariants(): void {
+    if (this.revision === 0) this.reportVariants(this.input.state());
+  }
+
+  private reportVariants(state: unknown): void {
     if (!this.input.variants) return;
     const model = this.input.model();
     const nativeModel = this.usesAgentDefault() ? model : this.modelOf(state) ?? model;
@@ -64,7 +87,11 @@ export class SessionModelControls {
 
   confirms(model: string | undefined): boolean {
     if (!model || this.usesAgentDefault()) return true;
-    const selected = this.modelOf(this.input.state());
+    // A driver that sets its own model (no selection) may only have ACP's legacy models state to confirm against: the
+    // model its session/set_model was acknowledged with, even when the CLI lists no availableModels.
+    const state = this.input.state();
+    const legacy = typeof state?.models?.currentModelId === "string" && state.models.currentModelId ? state.models.currentModelId : null;
+    const selected = this.input.selection ? this.modelOf(state) : acpModelOption(state)?.currentValue ?? legacy;
     return selected === model || (selected === null && this.input.selection?.unsetIds?.includes(model) === true);
   }
 
