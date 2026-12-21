@@ -8,14 +8,14 @@ const attribute = (value) => String(value).replaceAll("&", "&amp;").replaceAll('
 export function startupScreenHtml(iconPath, { t = nativeText.englishText.t, lang = "en" } = {}) {
   const icon = fs.readFileSync(iconPath).toString('base64');
   return `<!doctype html><html lang="${attribute(lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'"><title>量融智枢</title><style>
-  *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;font-family:Segoe UI,Microsoft YaHei UI,system-ui,sans-serif;color:#0f294d;background:transparent}
-  main{height:100%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #bfdbfe;border-radius:22px;background:radial-gradient(ellipse at 50% 18%,#ffffff 0,#f0f7ff 60%,#e0eeff 100%);box-shadow:0 20px 50px rgba(21,94,239,.18);-webkit-app-region:drag}
-  img{width:82px;height:82px;object-fit:contain;border-radius:18px;margin-bottom:16px;user-select:none;-webkit-user-drag:none;box-shadow:0 10px 26px rgba(21,94,239,.16)}
-  h1{font-size:24px;line-height:1.25;font-weight:700;letter-spacing:.04em;color:#0b3b7c;margin:0 0 6px}
-  .status{display:flex;align-items:center;gap:9px;color:#33547d;font-size:12.5px;line-height:18px}
-  .spinner{width:14px;height:14px;border-radius:50%;border:2px solid #bfdbfe;border-top-color:#155eef;animation:spin .9s linear infinite}
-  button{position:absolute;right:13px;top:13px;width:30px;height:30px;display:grid;place-items:center;padding:0;color:#64748b;border:0;border-radius:8px;background:transparent;cursor:pointer;-webkit-app-region:no-drag}
-  button:hover{color:#0f294d;background:#dbeafe80}button:focus-visible{outline:2px solid #155eef;outline-offset:2px}button svg{pointer-events:none}
+  *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;font-family:Segoe UI,Microsoft YaHei UI,system-ui,sans-serif;color:#0f172a;background:transparent}
+  main{height:100%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #d6e2f5;border-radius:22px;background:radial-gradient(ellipse at 50% 18%,#ffffff 0,#ffffff 62%,#f5f8fe 100%);box-shadow:0 20px 50px rgba(0,0,0,.14);-webkit-app-region:drag}
+  img{width:82px;height:82px;object-fit:contain;border-radius:18px;margin-bottom:16px;user-select:none;-webkit-user-drag:none;box-shadow:0 10px 26px rgba(0,0,0,.14)}
+  h1{font-size:24px;line-height:1.25;font-weight:700;letter-spacing:.04em;color:#0f172a;margin:0 0 6px}
+  .status{display:flex;align-items:center;gap:9px;color:#334155;font-size:12.5px;line-height:18px}
+  .spinner{width:14px;height:14px;border-radius:50%;border:2px solid #d6e2f5;border-top-color:#155eef;animation:spin .9s linear infinite}
+  button{position:absolute;right:13px;top:13px;width:30px;height:30px;display:grid;place-items:center;padding:0;color:#475569;border:0;border-radius:8px;background:transparent;cursor:pointer;-webkit-app-region:no-drag}
+  button:hover{color:#0f172a;background:#eef3ff}button:focus-visible{outline:2px solid #155eef;outline-offset:2px}button svg{pointer-events:none}
   @keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.spinner{animation:none;border-color:#155eef}}
   </style></head><body><main><button aria-label="${attribute(t("native.common.close"))}" onclick="window.startupScreen.close()"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><img src="data:image/png;base64,${icon}" alt=""><h1>量融智枢</h1><div class="status" role="status"><span class="spinner" aria-hidden="true"></span>正在启动…</div></main></body></html>`;
 }

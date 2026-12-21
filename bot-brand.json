@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "asc-bot-forge.brand.v1",
+  "slug": "liangrong-nexus",
+  "name": "量融智枢",
+  "shortName": "量融智枢",
+  "version": "2.3.0",
+  "tagline": "量子-经典混合投研与天衍-287 真机审计工作台",
+  "sidebarSubtitle": "量子金融决策工作台 · v2.3.0",
+  "appId": "com.liangrong.nexus.desktop",
+  "port": 8799,
+  "archetype": "swiss-grid",
+  "colorMode": "light",
+  "skinId": "linen",
+  "skinName": "量融蓝白",
+  "skinTagline": "精密工业网格与光学蓝白双端视觉",
+  "tone": "blue",
+  "assistant": {
+    "section": "量融实验室",
+    "title": "量融统筹官",
+    "description": "统筹行情面板清洗、Ledoit-Wolf 风险图、QUBO-Ising 编译与天衍-287 真机回执统计审计"
+  },
+  "welcome": {
+    "heading": "量融智枢 · 量子金融投研台",
+    "subtitle": "直接描述你的组合优化、风险图建模或天衍-287 真机审计目标，四角色智能体将自动调度 7 项技能与内置浏览器协作交付。",
+    "placeholder": "输入投研或量子编译指令，例如：清洗沪深300样本面板并编译固定基数 XY-QAOA 线路…",
+    "starters": {
+      "primary": {
+        "title": "行情面板清洗与风险图",
+        "hint": "对齐多资产日线面板，估算 Ledoit-Wolf 收缩协方差与溢出图",
+        "prompt": "请检查工作区行情面板，运行 qf-data-panel-curator 与 qf-risk-graph-estimator 输出对齐面板和风险溢出图摘要。"
+      },
+      "secondary": {
+        "title": "QUBO-Ising 与 XY-QAOA 编译",
+        "hint": "双精度代数映射（4.16e-17 误差）并编译零 SWAP 固定基数线路",
+        "prompt": "请调用 qf-qubo-ising-bridge 与 qf-qaoa-qas-compiler 构建组合优化哈密顿量并输出零 SWAP 量子线路报告。"
+      },
+      "folderHint": "对账天衍-287 真机 1,000 线路配对回执，执行 Holm 统计复现",
+      "browserHint": "直连天衍量子云探测 13 台在线机台，或用内置浏览器调研行情"
+    }
+  },
+  "visual": {
+    "monogram": "量融",
+    "motif": "spark-grid",
+    "headingFont": "\"PingFang SC\", \"Microsoft YaHei UI\", \"Segoe UI\", system-ui, sans-serif",
+    "palette": {
+      "app": "#ffffff",
+      "panel": "#f5f8fe",
+      "panelEnd": "#edf3ff",
+      "raised": "#ffffff",
+      "raisedHover": "#eef3ff",
+      "inset": "#f1f5fd",
+      "control": "#e2ebfc",
+      "card": "#ffffff",
+      "hairline": "#d6e2f5",
+      "ink": "#0f172a",
+      "inkSecondary": "#334155",
+      "inkTertiary": "#475569",
+      "accent": "#155eef",
+      "accentText": "#1146b8",
+      "accentBorder": "#5a8af4",
+      "focus": "#155eef",
+      "bubbleUser": "#ebf2ff",
+      "bubbleUserInk": "#0f172a",
+      "ambientGlow": "#eef4ff",
+      "sendBg": "#155eef",
+      "sendInk": "#ffffff",
+      "sendDisabledBg": "#e2ebfc",
+      "sendDisabledInk": "#475569",
+      "highlight": "#0891b2"
+    },
+    "assets": {
+      "appIconSvg": "preserve",
+      "heroAsset": "app/public/app-icon-512.png",
+      "starterIcons": {
+        "check": "assets/brand/starter-panel.svg",
+        "report": "assets/brand/starter-quantum.svg",
+        "folder": "assets/brand/starter-audit.svg",
+        "browser": "assets/brand/starter-cloud.svg"
+      }
+    },
+    "extraCss": ":root[data-brand-archetype=\"swiss-grid\"] {\n  --brand-grid-line: rgba(21, 94, 239, 0.042);\n  --color-frame: #f5f8fe;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-look=\"sidebar\"] {\n  background: linear-gradient(180deg, #f7faff 0%, #eef4ff 100%) !important;\n  border-right: 1px solid #d6e2f5;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-head] {\n  position: relative;\n  padding: 6px 16px 20px;\n  border-bottom: 1px solid #dce6f8;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-head] .qf-hero-row {\n  display: flex;\n  align-items: center;\n  gap: 16px;\n  width: 100%;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-head] .office-sprig {\n  width: 62px;\n  height: 62px;\n  border-radius: 14px;\n  object-fit: contain;\n  box-shadow: 0 10px 24px -10px rgba(21, 94, 239, 0.28);\n  border: 1px solid #d6e2f5;\n  background: #ffffff;\n  padding: 3px;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-head] .qf-badge-strip {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 6px;\n  margin-top: 8px;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-head] .qf-badge-pill {\n  display: inline-flex;\n  align-items: center;\n  gap: 5px;\n  padding: 2px 9px;\n  border-radius: 999px;\n  font-size: 11.5px;\n  font-weight: 500;\n  color: #1146b8;\n  background: #eef4ff;\n  border: 1px solid #d0e0fb;\n  letter-spacing: 0.01em;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-head] .qf-badge-dot {\n  width: 6px;\n  height: 6px;\n  border-radius: 999px;\n  background: #0891b2;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome] [data-look=\"composer\"] {\n  background: #ffffff !important;\n  border: 1.5px solid #cbd9f5 !important;\n  box-shadow: 0 10px 28px -16px rgba(21, 94, 239, 0.22) !important;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome] [data-look=\"composer\"]:focus-within {\n  border-color: #155eef !important;\n  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.14), 0 12px 30px -16px rgba(21, 94, 239, 0.28) !important;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-starters] [data-starter] {\n  background: #ffffff !important;\n  border: 1px solid #dce6f8 !important;\n  border-left: 3px solid #155eef !important;\n  border-radius: 10px !important;\n  padding: 13px 15px !important;\n  transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-chat-welcome-starters] [data-starter]:hover {\n  background: #f7faff !important;\n  border-color: #93b4f8 !important;\n  border-left-color: #0891b2 !important;\n  transform: translateY(-1px);\n  box-shadow: 0 8px 20px -12px rgba(21, 94, 239, 0.24);\n}\n:root[data-brand-archetype=\"swiss-grid\"] [data-starter-icon] {\n  width: 34px;\n  height: 34px;\n  flex-shrink: 0;\n  border-radius: 8px;\n}\n"
+  }
+}

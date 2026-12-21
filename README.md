@@ -6,7 +6,7 @@
 
 **面向真实金融风控与投研的量子-经典混合组合优化引擎、天衍-287 真机回执审计库与 Web/桌面双端一致多智能体工作台**
 
-简体中文 | [English](README.en.md) · [在线产品页](https://yuxuan6426.github.io/liangrong-nexus/) · [Windows 安装包 (v2.1.0)](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.1.0) · [AGPL-3.0 协议](LICENSE)
+简体中文 | [English](README.en.md) · [在线产品页](https://yuxuan6426.github.io/liangrong-nexus/) · [Windows 安装包 (v2.3.0)](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.3.0) · [AGPL-3.0 协议](LICENSE)
 
 </div>
 
@@ -21,7 +21,7 @@
 - **零 Token 确定性计算内核（`engine/qf_algorithm/` + `dataset/`）**：普通 CPU 即可离线完成 8 道全链路复现门禁，覆盖行情清洗、Ledoit-Wolf 收缩协方差与稀疏风险图、QUBO-Ising 精确代数桥接（映射误差 $4.16 \times 10^{-17}$）、XY-QAOA/QAS 变分线路编译与天衍-287 超导真机 1,000 线路（1,024,000 shots）配对回执统计审计。
 - **Web 端与 Windows 桌面端 100% 一致体验 + 原生内置浏览器（`app/` + `teams/`）**：基于 `OpenMausBot v0.1.209` 纯开源版（已移除 `enterprise/`）与内置受限 stdio MCP 桥接层（`app/server/qf-workspace-mcp.ts`）彻底解耦桌面 GUI 依赖，无论双击 `启动量融智枢Web版.cmd` 还是桌面客户端，四位领域智能体均具备同等的工作区读写、技能调用、安全围栏，以及开箱即用的原生 Chrome CDP 内置浏览器与「正在观看 · 接管控制」人机协同面板。
 - **原生零依赖国产大模型与数据源直连**：内置本地路由 + 12 家国内主流官方大模型接入矩阵（支持实时拉取模型 ID 与一键全局切换），以及零 Python 依赖的**中国电信天衍量子计算云平台（`qc.zdxlz.com`）**与 **Tushare Pro（支持自定义网关）**原生客户端，支持设置页一键连通验真与对话只读直连。
-- **展开式专业量化与内置浏览器工具链 UI**：运行期间自动展开「量子金融工具链执行流」逐条展示领域环节名（含内置浏览器访问/快照/导航中文标签）、等宽参数胶囊与实时耗时，回复完成后自动收起为单行摘要条，随时点击展开查看每步回执。
+- **Swiss-Grid 蓝白品牌工作台与 `Ctrl+B` 沉浸式体验（`v2.3.0` 焕新）**：内置 6 枚定制角色/实验室 SVG 图标与 4 枚任务启动器图标、全量中文本地化深度去噪、`Ctrl+B` 侧栏整栏收纳；运行期间自动展开「量子金融工具链执行流」逐条展示领域环节名（含内置浏览器访问/快照/导航中文标签）、等宽参数胶囊与实时耗时，回复完成后自动收起为单行摘要条，随时点击展开查看每步回执。
 
 <div align="center">
 <img src="website/public/art/workflow-architecture.png" alt="量融智枢全链路系统架构" width="100%" />
@@ -29,15 +29,22 @@
 
 ---
 
-## 真实产品界面与复现实拍
+## 真实产品界面与复现实拍（v2.3.0）
+
+<div align="center">
+  <img src="website/public/art/readme-ui-welcome.png" alt="量融智枢 v2.3.0 Swiss-Grid 蓝白品牌欢迎页与定制角色图标" width="100%" />
+  <br /><sub><b>v2.3.0 Swiss-Grid 蓝白品牌欢迎页 · 6 枚定制角色/实验室 SVG 图标与 Ctrl+B 沉浸侧栏（实拍）</b></sub>
+</div>
+
+<br />
 
 <table>
   <tr>
-    <td width="50%"><img src="website/public/art/readme-ui-workbench.png" alt="多角色量子金融工作台与展开式工具链实景" /><br /><sub><b>多角色工作台与展开式量子金融工具链（实拍）</b></sub></td>
-    <td width="50%"><img src="website/public/art/readme-ui-settings.png" alt="天衍量子云、Tushare Pro 与国产模型接入实景" /><br /><sub><b>天衍 13 台设备 + Tushare Pro 一键连通验真（实拍）</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-workbench.png" alt="多角色量子金融工作台与展开式工具链实景" /><br /><sub><b>多角色工作台与展开式 6 步天衍工具链（v2.3.0 实拍）</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-settings.png" alt="天衍量子云、Tushare Pro 与国产模型接入实景" /><br /><sub><b>天衍 12+ 台算力 + Tushare Pro 一键连通验真（v2.3.0 实拍）</b></sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="website/public/art/readme-ui-team.png" alt="量融智枢实验室四角色多智能体协同频道" /><br /><sub><b>#量融智枢实验室 · 四角色多智能体协同频道（实拍）</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-team.png" alt="量融智枢实验室四角色多智能体协同频道" /><br /><sub><b>#量融智枢实验室 · 四角色多智能体协同频道（v2.3.0 实拍）</b></sub></td>
     <td width="50%"><img src="website/public/art/readme-ui-repro.png" alt="8 道零 Token 科学复现门禁与天衍-287 回执审计实景" /><br /><sub><b>8 道零 Token 科学复现门禁与回执对账（实拍）</b></sub></td>
   </tr>
 </table>
@@ -105,9 +112,9 @@ Copy-Item .env.example .env
 
 ### 方式 2：下载 Windows 独立桌面客户端（零环境安装）
 
-- **GitHub Release（v2.1.0）**：[QF-Bot-0.1.184-setup.exe](https://github.com/yuxuan6426/liangrong-nexus/releases/download/v2.1.0/QF-Bot-0.1.184-setup.exe)（261.87 MB）
-- **国内高速镜像**：[天翼云盘（访问码 `gr9a`）](https://cloud.189.cn/t/ZbUbi2aAZjqm) · [夸克网盘](https://pan.quark.cn/s/58bbfae742d3)
-- **SHA-256 校验值**：`55389f1138300752996c6eb6156d02313a120f0f3ed990dfa34c288b6bff3086`
+- **国内高速镜像（推荐）**：[天翼云盘（访问码 `59kv`）](https://cloud.189.cn/web/share?code=73uYr2QJNVVv) · [夸克网盘](https://pan.quark.cn/s/25931fb99479)（`量融智枢-2.3.0-setup.exe`，`309.62 MB`）
+- **GitHub Release（`v2.3.0`）**：[LiangRong-Nexus-2.3.0-setup.exe](https://github.com/yuxuan6426/liangrong-nexus/releases/download/v2.3.0/LiangRong-Nexus-2.3.0-setup.exe)（[查看 v2.3.0 发布页](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.3.0)）
+- **SHA-256 校验值**：`c44c1250e6a3d7e570b4ae77ee28f5de3f207185526dd441ff83c41f77362a7f`
 
 > 首次打开后，进入左下角 **「设置 → 模型与数据源」** 填入任意本地/国内大模型 API Key、天衍连接密钥与 Tushare Pro Token，即可点击「测试连通」并直接对话工作。无源码电脑会自动在 `文档\量融智枢工作区` 创建隔离工作目录。
 

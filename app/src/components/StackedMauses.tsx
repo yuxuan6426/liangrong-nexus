@@ -1,5 +1,6 @@
 import { Users } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { QF_PRODUCT_MODE } from "@/lib/qf-product";
 import type { SidebarDensity } from "@/lib/sidebar-preferences";
 import type { Bot } from "@/state/store";
 import { BotAvatar } from "./Avatar";
@@ -7,6 +8,14 @@ import { BotAvatar } from "./Avatar";
 const slotFor = (density: SidebarDensity, large: boolean) => density === "icons" ? "size-12" : large ? "size-9" : "size-8";
 
 export function RoomMark({ density, large = false }: { density: SidebarDensity; large?: boolean }) {
+  if (QF_PRODUCT_MODE) {
+    const px = density === "icons" ? 38 : large ? 34 : 30;
+    return (
+      <div data-room-mark="" className={cn("flex shrink-0 items-center justify-center", slotFor(density, large))}>
+        <img src="/qf-role-lab.svg" alt="" width={px} height={px} draggable={false} className="block object-contain" style={{ width: px, height: px }} />
+      </div>
+    );
+  }
   return (
     <div data-room-mark="" className={cn("flex shrink-0 items-center justify-center", slotFor(density, large))}>
       <Users aria-hidden="true" size={16} className="text-ink-secondary" />

@@ -4486,3 +4486,330 @@ select[data-look="select"] {
 select[data-look="select"]::picker-icon {
   display: none !important;
 }
+/* ASC-BRAND-OVERRIDES-START */
+
+:root[data-skin="linen"] {
+  --color-app: #ffffff;
+  --color-panel: #f5f8fe;
+  --color-raised: #ffffff;
+  --color-raised-hover: #eef3ff;
+  --color-inset: #f1f5fd;
+  --color-control: #e2ebfc;
+  --color-card: #ffffff;
+  --color-menu: #ffffff;
+  --color-hairline: #d6e2f5;
+  --color-ink: #0f172a;
+  --color-ink-secondary: #334155;
+  --color-ink-tertiary: #475569;
+  --color-accent: #155eef;
+  --color-accent-text: #1146b8;
+  --color-accent-border: #5a8af4;
+  --color-focus: #155eef;
+  --color-bubble-user: #ebf2ff;
+  --color-bubble-user-ink: #0f172a;
+  --color-success: #155eef;
+  --color-scrollbar: #d6e2f5;
+  --brand-surface-line: #d6e2f5;
+  --brand-surface-hover: #eef3ff;
+  --brand-surface-selected: #ebf2ff;
+  --brand-panel-end: #edf3ff;
+  --brand-ambient-glow: #eef4ff;
+  --brand-shadow: #0f172a14;
+  --brand-send-bg: #155eef;
+  --brand-send-ink: #ffffff;
+  --brand-send-disabled-bg: #e2ebfc;
+  --brand-send-disabled-ink: #475569;
+  --brand-heading-font: "PingFang SC", "Microsoft YaHei UI", "Segoe UI", system-ui, sans-serif;
+  --brand-heading-color: #0f172a;
+}
+[data-skin="linen"] [data-look="user-bubble"] { background: var(--color-bubble-user) !important; color: var(--color-bubble-user-ink) !important; }
+[data-skin="linen"] [data-composer-send] { background: var(--brand-send-bg) !important; color: var(--brand-send-ink) !important; }
+[data-skin="linen"] [data-composer-send]:disabled { background: var(--brand-send-disabled-bg) !important; color: var(--brand-send-disabled-ink) !important; }
+[data-skin="linen"] [data-chat-welcome-head] h2 { color: var(--brand-heading-color); }
+
+/* ============================================================================
+ * asc-bot-forge · Differentiated Brand Archetypes (Structural + Visual Grammar)
+ * Each archetype defines layout geometry, typography rhythm, card silhouette,
+ * sidebar texture, composer framing, and interactive physics — never color-only.
+ * ============================================================================ */
+
+/* 1. minimal-studio: Crisp neutral monochrome, refined 1px hairlines, airy focus */
+:root[data-brand-archetype="minimal-studio"] [data-chat-welcome-head] .office-sprig {
+  width: clamp(78px, 11vh, 96px);
+  height: auto;
+}
+:root[data-brand-archetype="minimal-studio"] [data-chat-welcome-head] h2 {
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+:root[data-brand-archetype="minimal-studio"] [data-chat-welcome-starters] [data-starter] {
+  border-radius: 14px;
+  box-shadow: none;
+}
+:root[data-brand-archetype="minimal-studio"] [data-chat-welcome-starters] [data-starter]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px var(--brand-shadow);
+}
+
+/* 2. editorial-paper: Warm tactile paper, radial studio light, literary serif hierarchy */
+:root[data-brand-archetype="editorial-paper"] [data-look="chat"] {
+  background: radial-gradient(ellipse 74% 66% at 50% 30%, var(--brand-ambient-glow, var(--color-app)), transparent), var(--color-app);
+}
+:root[data-brand-archetype="editorial-paper"] [data-look="sidebar"] {
+  background: linear-gradient(168deg, var(--color-panel), var(--brand-panel-end, var(--color-panel)));
+}
+:root[data-brand-archetype="editorial-paper"] [data-chat-welcome-head] {
+  gap: 10px;
+  padding-bottom: 26px;
+}
+:root[data-brand-archetype="editorial-paper"] [data-chat-welcome-head] .office-sprig {
+  width: clamp(132px, 20vh, 188px);
+  height: auto;
+  max-width: 68vw;
+}
+:root[data-brand-archetype="editorial-paper"] [data-chat-welcome-head] h2 {
+  font-family: var(--brand-heading-font);
+  letter-spacing: 0.065em;
+  font-weight: 700;
+  font-size: clamp(26px, 2.5vw, 35px);
+}
+:root[data-brand-archetype="editorial-paper"] [data-chat-welcome-starters] [data-starter] {
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 3px var(--brand-shadow);
+}
+:root[data-brand-archetype="editorial-paper"] [data-chat-welcome-starters] [data-starter]:hover {
+  box-shadow: 0 5px 16px var(--brand-shadow);
+}
+:root[data-brand-archetype="editorial-paper"] [data-chat-welcome] [data-look="composer"] {
+  border-radius: 20px;
+  min-height: 102px;
+}
+
+/* 3. artisan-boutique: Hero showcase illustration, plush capsule cards, boutique craft */
+:root[data-brand-archetype="artisan-boutique"] [data-look="chat"] {
+  background: radial-gradient(ellipse 72% 68% at 50% 26%, var(--brand-ambient-glow, #ffffff), transparent), var(--color-app);
+}
+:root[data-brand-archetype="artisan-boutique"] [data-look="sidebar"] {
+  background: linear-gradient(176deg, var(--color-panel), var(--brand-panel-end, var(--color-panel)));
+}
+:root[data-brand-archetype="artisan-boutique"] [data-chat-welcome-head] {
+  gap: 8px;
+  padding-bottom: 24px;
+}
+:root[data-brand-archetype="artisan-boutique"] [data-chat-welcome-head] .office-sprig {
+  width: clamp(152px, 23vh, 214px);
+  height: auto;
+  max-width: 72vw;
+}
+:root[data-brand-archetype="artisan-boutique"] [data-chat-welcome-head] h2 {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-size: clamp(24px, 2.35vw, 33px);
+}
+:root[data-brand-archetype="artisan-boutique"] [data-chat-welcome] [data-look="composer"] {
+  border-radius: 26px;
+  min-height: 100px;
+  padding: 16px 18px;
+}
+:root[data-brand-archetype="artisan-boutique"] [data-chat-welcome-starters] [data-starter] {
+  border-radius: 20px;
+  padding: 16px 18px;
+  box-shadow: 0 2px 8px var(--brand-shadow);
+}
+:root[data-brand-archetype="artisan-boutique"] [data-chat-welcome-starters] [data-starter]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px var(--brand-shadow);
+}
+:root[data-brand-archetype="artisan-boutique"] [data-look="app"] .office-avatar {
+  border-radius: 28%;
+}
+
+/* 4. swiss-grid: Left-aligned editorial desk, crisp 8px engineering geometry, structured rules */
+:root[data-brand-archetype="swiss-grid"] [data-look="chat"] {
+  background-color: var(--color-app);
+  background-image:
+    linear-gradient(to right, var(--brand-grid-line, rgba(15, 23, 42, 0.035)) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--brand-grid-line, rgba(15, 23, 42, 0.035)) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] {
+  align-items: flex-start;
+  text-align: left;
+  padding-bottom: 18px;
+  gap: 8px;
+  border-bottom: 1px solid var(--brand-surface-line);
+  margin-bottom: 16px;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] .office-sprig {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] h2 {
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome] [data-look="composer"] {
+  border-radius: 10px;
+  min-height: 92px;
+  border-width: 1.5px;
+  box-shadow: none;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-starters] [data-starter] {
+  border-radius: 8px;
+  padding: 13px 15px;
+  border-left: 3px solid var(--color-accent);
+  box-shadow: none;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-starters] [data-starter]:hover {
+  border-color: var(--color-accent);
+  background: var(--brand-surface-hover);
+}
+:root[data-brand-archetype="swiss-grid"] [data-look="sidebar-bot"] {
+  border-radius: 8px;
+}
+
+/* 5. executive-obsidian: Dark command console, glass borders, luminous accent focus */
+:root[data-brand-archetype="executive-obsidian"] [data-look="chat"] {
+  background:
+    radial-gradient(ellipse 68% 54% at 50% 18%, var(--brand-ambient-glow, #142238), transparent 72%),
+    var(--color-app);
+}
+:root[data-brand-archetype="executive-obsidian"] [data-look="sidebar"] {
+  background: linear-gradient(180deg, var(--color-panel), var(--brand-panel-end, var(--color-panel)));
+  border-right: 1px solid var(--brand-surface-line);
+}
+:root[data-brand-archetype="executive-obsidian"] [data-chat-welcome-head] .office-sprig {
+  width: clamp(82px, 12vh, 108px);
+  height: auto;
+  filter: drop-shadow(0 8px 24px rgba(56, 189, 248, 0.18));
+}
+:root[data-brand-archetype="executive-obsidian"] [data-chat-welcome-head] h2 {
+  color: var(--brand-heading-color);
+  letter-spacing: 0.03em;
+  font-weight: 650;
+}
+:root[data-brand-archetype="executive-obsidian"] [data-look="composer"] {
+  background: var(--color-card);
+  border: 1px solid var(--brand-surface-line);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+:root[data-brand-archetype="executive-obsidian"] [data-look="composer"]:focus-within {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2), 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+:root[data-brand-archetype="executive-obsidian"] [data-starter] {
+  background: var(--color-card);
+  border: 1px solid var(--brand-surface-line);
+  border-radius: 14px;
+}
+:root[data-brand-archetype="executive-obsidian"] [data-starter]:hover {
+  background: var(--color-raised-hover);
+  border-color: var(--color-accent-border);
+}
+:root[data-brand-archetype="executive-obsidian"] [data-composer-send] {
+  background: var(--brand-send-bg) !important;
+  color: var(--brand-send-ink) !important;
+}
+:root[data-brand-archetype="executive-obsidian"] [data-composer-send]:disabled {
+  background: var(--brand-send-disabled-bg) !important;
+  color: var(--brand-send-disabled-ink) !important;
+}
+:root[data-brand-archetype="executive-obsidian"] [data-office-browser] {
+  background: var(--color-accent);
+  color: var(--brand-send-ink);
+  border-radius: 10px;
+  padding: 8px 20px;
+  font-size: 13px;
+}
+
+/* Brand custom CSS */
+:root[data-brand-archetype="swiss-grid"] {
+  --brand-grid-line: rgba(21, 94, 239, 0.042);
+  --color-frame: #f5f8fe;
+}
+:root[data-brand-archetype="swiss-grid"] [data-look="sidebar"] {
+  background: linear-gradient(180deg, #f7faff 0%, #eef4ff 100%) !important;
+  border-right: 1px solid #d6e2f5;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] {
+  position: relative;
+  padding: 6px 16px 20px;
+  border-bottom: 1px solid #dce6f8;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] .qf-hero-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] .office-sprig {
+  width: 62px;
+  height: 62px;
+  border-radius: 14px;
+  object-fit: contain;
+  box-shadow: 0 10px 24px -10px rgba(21, 94, 239, 0.28);
+  border: 1px solid #d6e2f5;
+  background: #ffffff;
+  padding: 3px;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] .qf-badge-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] .qf-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #1146b8;
+  background: #eef4ff;
+  border: 1px solid #d0e0fb;
+  letter-spacing: 0.01em;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-head] .qf-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #0891b2;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome] [data-look="composer"] {
+  background: #ffffff !important;
+  border: 1.5px solid #cbd9f5 !important;
+  box-shadow: 0 10px 28px -16px rgba(21, 94, 239, 0.22) !important;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome] [data-look="composer"]:focus-within {
+  border-color: #155eef !important;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.14), 0 12px 30px -16px rgba(21, 94, 239, 0.28) !important;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-starters] [data-starter] {
+  background: #ffffff !important;
+  border: 1px solid #dce6f8 !important;
+  border-left: 3px solid #155eef !important;
+  border-radius: 10px !important;
+  padding: 13px 15px !important;
+  transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+:root[data-brand-archetype="swiss-grid"] [data-chat-welcome-starters] [data-starter]:hover {
+  background: #f7faff !important;
+  border-color: #93b4f8 !important;
+  border-left-color: #0891b2 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -12px rgba(21, 94, 239, 0.24);
+}
+:root[data-brand-archetype="swiss-grid"] [data-starter-icon] {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+/* ASC-BRAND-OVERRIDES-END */

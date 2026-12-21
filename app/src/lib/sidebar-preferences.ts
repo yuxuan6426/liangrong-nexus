@@ -516,6 +516,61 @@ export function forgetSidebarShowAllForTests(): void {
 
 /** Chat folders the person collapsed, one entry per bot and folder. */
 export const SIDEBAR_COLLAPSED_FOLDERS_KEY = "openmausbot.sidebarCollapsedFolders.v1";
+export const SIDEBAR_HIDDEN_KEY = "openmausbot.sidebarHidden.v1";
+
+let sessionSidebarHidden: boolean | undefined;
+const sidebarHiddenListeners = new Set<() => void>();
+
+function notifySidebarHidden(): void {
+  for (const listener of sidebarHiddenListeners) listener();
+}
+
+function onSidebarHiddenStorage(event: StorageEvent): void {
+  if (event.key !== SIDEBAR_HIDDEN_KEY && event.key !== null) return;
+  sessionSidebarHidden = undefined;
+  notifySidebarHidden();
+}
+
+export function loadSidebarHidden(storage?: Pick<Storage, "getItem"> | null): boolean {
+  if (storage === undefined && sessionSidebarHidden !== undefined) return sessionSidebarHidden;
+  try {
+    const target = storage === undefined ? (globalThis.localStorage ?? null) : storage;
+    return target?.getItem(SIDEBAR_HIDDEN_KEY) === "true";
+  } catch {
+    return false;
+  }
+}
+
+export function setSidebarHidden(hidden: boolean, storage?: Pick<Storage, "setItem"> | null): void {
+  sessionSidebarHidden = hidden;
+  try {
+    const target = storage === undefined ? (globalThis.localStorage ?? null) : storage;
+    target?.setItem(SIDEBAR_HIDDEN_KEY, hidden ? "true" : "false");
+  } catch {
+  }
+  notifySidebarHidden();
+}
+
+export function toggleSidebarHidden(): void {
+  setSidebarHidden(!loadSidebarHidden());
+}
+
+function subscribeSidebarHidden(listener: () => void): () => void {
+  sidebarHiddenListeners.add(listener);
+  if (sidebarHiddenListeners.size === 1 && typeof window !== "undefined" && typeof window.addEventListener === "function") {
+    window.addEventListener("storage", onSidebarHiddenStorage);
+  }
+  return () => {
+    sidebarHiddenListeners.delete(listener);
+    if (sidebarHiddenListeners.size === 0 && typeof window !== "undefined" && typeof window.removeEventListener === "function") {
+      window.removeEventListener("storage", onSidebarHiddenStorage);
+    }
+  };
+}
+
+export function useSidebarHidden(): boolean {
+  return useSyncExternalStore(subscribeSidebarHidden, loadSidebarHidden, () => false);
+}
 
 const collapsedFolders = rememberedIds(SIDEBAR_COLLAPSED_FOLDERS_KEY);
 const folderEntry = (botId: string, folderId: string) => `${botId}\n${folderId}`;

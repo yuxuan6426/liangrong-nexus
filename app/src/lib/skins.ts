@@ -16,7 +16,7 @@ export type Skin = {
 };
 
 export const SKINS: readonly Skin[] = QF_PRODUCT_MODE ? [
-  { id: "linen", name: "蓝白雅致", tagline: "纯净白底，深海蓝点缀" },
+  { id: "linen", name: "量融蓝白", tagline: "精密工业网格与光学蓝白双端视觉" },
   { id: "daylight", name: "浅色白昼", tagline: "极简净白，清晰利落" },
   { id: "lagoon", name: "冰蓝科技", tagline: "瓷白配青蓝" },
   { id: "atelier", name: "暖纸雅白", tagline: "柔和纸感浅底" },

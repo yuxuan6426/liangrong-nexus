@@ -6,7 +6,7 @@
 
 **Quantum-Classical Hybrid Portfolio Optimization Engine, Tianyan-287 Hardware Receipt Audit Archive & Unified Web/Desktop Multi-Agent Workbench**
 
-[简体中文](README.md) | English · [Live Product Site](https://yuxuan6426.github.io/liangrong-nexus/) · [Windows Installer (v2.1.0)](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.1.0) · [AGPL-3.0 License](LICENSE)
+[简体中文](README.md) | English · [Live Product Site](https://yuxuan6426.github.io/liangrong-nexus/) · [Windows Installer (v2.3.0)](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.3.0) · [AGPL-3.0 License](LICENSE)
 
 </div>
 
@@ -21,7 +21,7 @@ Applied quantum-finance research frequently hits three practical bottlenecks: **
 - **Zero-Token Deterministic Computation (`engine/qf_algorithm/` + `dataset/`)**: Reproduces all 8 experimental gates offline on a standard CPU—spanning market panel curation, Ledoit-Wolf shrinkage risk graphs, exact QUBO-Ising Hamiltonian bridging ($4.16 \times 10^{-17}$ mapping residual across 12,516 states), XY-QAOA/QAS circuit compilation, and statistical auditing of 1,000 Tianyan-287 superconducting hardware circuits (1,024,000 shots) paired against 999 cloud benchmarks.
 - **100% Web & Desktop Parity + Native Built-in Browser (`app/` + `teams/`)**: Upgraded to pure open-source `OpenMausBot v0.1.209` (`enterprise/` stripped) with a confined stdio MCP bridge (`app/server/qf-workspace-mcp.ts`), giving both local Web mode and packaged desktop builds identical workspace tooling, security boundaries, and a zero-download native Chrome CDP built-in browser with live human takeover (`Watching · Take control`).
 - **Zero-Dependency Native Model & Data Integrations**: Includes a streamlined 13-platform local + Chinese official OpenAI-compatible model matrix (with live `/v1/models` probing and one-click fleet model sync) plus native HTTPS clients for **China Telecom Tianyan Quantum Cloud (`qc.zdxlz.com`)** and **Tushare Pro** (with optional custom proxy URL and one-click connectivity tests in Settings).
-- **Expandable Quantum-Finance & Browser Toolchain UI**: Automatically expands a live execution panel during runs (showing localized quantum-finance & built-in browser step labels, parameter chips, and elapsed timers) and collapses cleanly into a clickable summary pill once the final answer completes.
+- **Swiss-Grid Brand Workbench & `Ctrl+B` Focus Mode (`v2.3.0`)**: Ships with 6 bespoke role/lab SVG avatars, 4 starter SVG cards, full Chinese localization with zero upstream residue, and `Ctrl+B` sidebar collapse; automatically expands a live execution panel during runs (showing localized quantum-finance & built-in browser step labels, parameter chips, and elapsed timers) and collapses cleanly into a clickable summary pill once complete.
 
 <div align="center">
 <img src="website/public/art/workflow-architecture.png" alt="LiangRong Nexus End-to-End Architecture" width="100%" />
@@ -29,15 +29,22 @@ Applied quantum-finance research frequently hits three practical bottlenecks: **
 
 ---
 
-## Live Product Screenshots & Deterministic Reproduction
+## Live Product Screenshots & Deterministic Reproduction (v2.3.0)
+
+<div align="center">
+  <img src="website/public/art/readme-ui-welcome.png" alt="LiangRong Nexus v2.3.0 Swiss-Grid Welcome Workbench and Custom Role SVGs" width="100%" />
+  <br /><sub><b>v2.3.0 Swiss-Grid Brand Welcome Workbench · 6 Custom Role/Lab SVGs & Ctrl+B Collapsible Sidebar</b></sub>
+</div>
+
+<br />
 
 <table>
   <tr>
-    <td width="50%"><img src="website/public/art/readme-ui-workbench.png" alt="Multi-Agent Workbench with Expandable Quantum-Finance Toolchain UI" /><br /><sub><b>Live Workbench & Expandable Quantum-Finance Toolchain</b></sub></td>
-    <td width="50%"><img src="website/public/art/readme-ui-settings.png" alt="Tianyan Quantum Cloud and Tushare Pro Live Connectivity Settings" /><br /><sub><b>Tianyan-287 (13 Devices) & Tushare Pro Live Connectivity</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-workbench.png" alt="Multi-Agent Workbench with Expandable 6-Step Tianyan Toolchain UI" /><br /><sub><b>Live Workbench & Expandable 6-Step Tianyan Toolchain (v2.3.0)</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-settings.png" alt="Tianyan Quantum Cloud and Tushare Pro Live Connectivity Settings" /><br /><sub><b>Tianyan Quantum Cloud (12+ Devices) & Tushare Pro Live Check (v2.3.0)</b></sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="website/public/art/readme-ui-team.png" alt="Four-Role Multi-Agent Lab Channel" /><br /><sub><b>#量融智枢实验室 · 4-Role Multi-Agent Collaboration Room</b></sub></td>
+    <td width="50%"><img src="website/public/art/readme-ui-team.png" alt="Four-Role Multi-Agent Lab Channel" /><br /><sub><b>#量融智枢实验室 · 4-Role Multi-Agent Collaboration Room (v2.3.0)</b></sub></td>
     <td width="50%"><img src="website/public/art/readme-ui-repro.png" alt="Zero-Token 8-Gate Reproduction and Tianyan-287 Audit Output" /><br /><sub><b>All 8 Zero-Token Reproduction Gates & Receipt Audit</b></sub></td>
   </tr>
 </table>
@@ -105,9 +112,9 @@ Web launcher modes:
 
 ### Option 2: Standalone Windows Desktop Installer (Zero Environment Setup)
 
-- **GitHub Release (`v2.1.0`)**: [QF-Bot-0.1.184-setup.exe](https://github.com/yuxuan6426/liangrong-nexus/releases/download/v2.1.0/QF-Bot-0.1.184-setup.exe) (261.87 MB)
-- **Fast China Mirrors**: [Tianyi Cloud (code `gr9a`)](https://cloud.189.cn/t/ZbUbi2aAZjqm) · [Quark Drive](https://pan.quark.cn/s/58bbfae742d3)
-- **SHA-256**: `55389f1138300752996c6eb6156d02313a120f0f3ed990dfa34c288b6bff3086`
+- **Fast China Mirrors (Recommended)**: [Tianyi Cloud (code `59kv`)](https://cloud.189.cn/web/share?code=73uYr2QJNVVv) · [Quark Drive](https://pan.quark.cn/s/25931fb99479) (`量融智枢-2.3.0-setup.exe`, `309.62 MB`)
+- **GitHub Release (`v2.3.0`)**: [LiangRong-Nexus-2.3.0-setup.exe](https://github.com/yuxuan6426/liangrong-nexus/releases/download/v2.3.0/LiangRong-Nexus-2.3.0-setup.exe) ([Release Notes](https://github.com/yuxuan6426/liangrong-nexus/releases/tag/v2.3.0))
+- **SHA-256**: `c44c1250e6a3d7e570b4ae77ee28f5de3f207185526dd441ff83c41f77362a7f`
 
 Open **Settings → Models & Data Sources** to configure your local/cloud LLM key, optional Tianyan Quantum Cloud key, and Tushare Pro token with one-click live connectivity verification. On machines without the repository source, the app automatically initializes `~/Documents/量融智枢工作区`.
 

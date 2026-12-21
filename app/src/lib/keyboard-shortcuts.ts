@@ -46,8 +46,8 @@ export const SHORTCUT_GROUPS: readonly ShortcutGroup[] = [
       {
         id: "toggle-sidebar",
         description: "Collapse or expand the sidebar",
-        macKeys: ["⌘", "\\"],
-        winKeys: ["Ctrl", "\\"],
+        macKeys: ["⌘", "B"],
+        winKeys: ["Ctrl", "B"],
       },
       {
         id: "switch-bot",
@@ -214,8 +214,11 @@ export function shortcutGroupsFor(sendKey: SendKey): readonly ShortcutGroup[] {
   }));
 }
 
-export function isSidebarToggle(event: Pick<KeyboardEvent, "key" | "metaKey" | "ctrlKey" | "shiftKey" | "altKey" | "defaultPrevented">): boolean {
-  return !event.defaultPrevented && event.key === "\\" && (event.metaKey || event.ctrlKey) && !event.shiftKey && !event.altKey;
+export function isSidebarToggle(event: Pick<KeyboardEvent, "key" | "code" | "metaKey" | "ctrlKey" | "shiftKey" | "altKey" | "defaultPrevented">): boolean {
+  if (event.defaultPrevented || event.shiftKey || event.altKey) return false;
+  if (!event.metaKey && !event.ctrlKey) return false;
+  const k = event.key.toLowerCase();
+  return k === "b" || k === "\\" || event.code === "KeyB";
 }
 
 /**

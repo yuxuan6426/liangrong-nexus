@@ -20,7 +20,7 @@ export interface QfRuntimeBrandSeed {
 
 export const QF_BRAND_SEED: QfRuntimeBrandSeed = {
   name: "量融智枢",
-  tagline: "量子金融智能决策桌面平台",
+  tagline: "量子-经典混合投研与天衍-287 真机审计工作台",
   accent: "#155eef",
 };
 
@@ -49,7 +49,7 @@ export function seedQfRuntimeBrandAndBrowser(dataDir: string): void {
     // so the built-in Chrome CDP browser is mounted without requiring desktop CUA permission.
     const migrationStamp = join(dataDir, ".qf-v209-browser-migrated");
     const botsFile = join(dataDir, "bots.json");
-    if (!existsSync(migrationStamp) && existsSync(botsFile)) {
+    if (existsSync(botsFile)) {
       try {
         const raw = JSON.parse(readFileSync(botsFile, "utf8")) as unknown;
         const list = Array.isArray(raw)
@@ -59,17 +59,25 @@ export function seedQfRuntimeBrandAndBrowser(dataDir: string): void {
             : null;
         if (list) {
           let touched = false;
-          for (const bot of list) {
-            if (bot && typeof bot === "object" && bot.computer === "off" && bot.browser !== false) {
-              bot.computer = "browser";
-              touched = true;
+          // Prune any leftover upstream default MausBot once domain bots exist
+          const domainBots = list.filter((b) => b && !b.defaultBot && !/^(Open)?MausBot$/i.test(String(b.name ?? "").trim()));
+          if (domainBots.length > 0 && domainBots.length !== list.length) {
+            list.splice(0, list.length, ...domainBots);
+            touched = true;
+          }
+          if (!existsSync(migrationStamp)) {
+            for (const bot of list) {
+              if (bot && typeof bot === "object" && bot.computer === "off" && bot.browser !== false) {
+                bot.computer = "browser";
+                touched = true;
+              }
             }
+            writeFileSync(migrationStamp, new Date().toISOString() + "\n", "utf8");
           }
           if (touched) {
             writeFileSync(botsFile, JSON.stringify(raw, null, 2) + "\n", "utf8");
           }
         }
-        writeFileSync(migrationStamp, new Date().toISOString() + "\n", "utf8");
       } catch {
         // Non-fatal
       }

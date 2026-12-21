@@ -60,6 +60,14 @@ export function openComputerPanelOn(dispatch: (action: { type: "toggleComputer";
 }
 
 /** One shot per open, like the tab focus: whether this open asked for the Browser view. */
+export function peekComputerPanelBrowserView(botId: string): boolean {
+  return pendingBrowserView === botId;
+}
+
+export function clearComputerPanelBrowserView(botId: string): void {
+  if (pendingBrowserView === botId) pendingBrowserView = null;
+}
+
 export function takeComputerPanelBrowserView(botId: string): boolean {
   if (pendingBrowserView !== botId) return false;
   pendingBrowserView = null;

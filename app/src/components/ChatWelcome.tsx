@@ -6,6 +6,7 @@ import { startComposerDraft } from "@/lib/drafts";
 import { t } from "@/lib/i18n";
 import { isComputerPlace, type EffectivePlace } from "@/lib/place";
 import { isPlaceId } from "@/lib/place-chat";
+import { QF_PRODUCT_MODE, QF_VERSION_LABEL } from "@/lib/qf-product";
 import type { LocaleKey } from "@/locales";
 import type { Bot, Message } from "@/state/store";
 import { sameFields, useStoreSelector } from "@/state/store-select";
@@ -58,6 +59,30 @@ function useComposerCall(head: RefObject<HTMLDivElement | null>, threadId: strin
 export function ChatWelcomeHead({ bot }: { bot: Bot }) {
   const head = useRef<HTMLDivElement>(null);
   useComposerCall(head, bot.threadId, bot.color);
+  if (QF_PRODUCT_MODE) {
+    return (
+      <div ref={head} data-chat-welcome-head className="flex flex-col items-start gap-2.5 px-4 pb-5 text-left">
+        <div className="qf-hero-row">
+          <img src="/office-mark.png" alt="量融智枢" className="office-sprig shrink-0" />
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="text-balance text-[26px] font-semibold leading-[32px] tracking-[-0.02em] text-ink">{t("chat.welcome.heading")}</h2>
+              <span className="inline-flex items-center rounded-md border border-accent-border/40 bg-inset px-2 py-0.5 text-[11px] font-semibold tracking-wide text-accent-text">
+                v{QF_VERSION_LABEL} · {bot.name}
+              </span>
+            </div>
+            <p className="mt-1 text-pretty text-[13.5px] leading-[20px] text-ink-secondary">{t("chat.welcome.line", { name: bot.name })}</p>
+          </div>
+        </div>
+        <div className="qf-badge-strip" aria-label="核心量子金融能力">
+          <span className="qf-badge-pill"><span className="qf-badge-dot" aria-hidden="true" />天衍-287 真机回执</span>
+          <span className="qf-badge-pill"><span className="qf-badge-dot" aria-hidden="true" />XY-QAOA 零 SWAP 编译</span>
+          <span className="qf-badge-pill"><span className="qf-badge-dot" aria-hidden="true" />Ledoit-Wolf 风险溢出图</span>
+          <span className="qf-badge-pill"><span className="qf-badge-dot" aria-hidden="true" />7 项开放标准技能</span>
+        </div>
+      </div>
+    );
+  }
   return (
     <div ref={head} data-chat-welcome-head className="flex flex-col items-center gap-3 px-4 pb-6 text-center">
       <BotAvatar bot={bot} state="idle" size={64} motion="none" motionKey={0} />
@@ -67,19 +92,19 @@ export function ChatWelcomeHead({ bot }: { bot: Bot }) {
   );
 }
 
-type Starter = { id: string; icon: LucideIcon; title: LocaleKey; hint: LocaleKey; start: LocaleKey };
+type Starter = { id: string; icon: LucideIcon; svgSrc: string; title: LocaleKey; hint: LocaleKey; start: LocaleKey };
 const STARTERS: Starter[] = [
-  { id: "research", icon: Search, title: "chat.welcome.research", hint: "chat.welcome.researchHint", start: "chat.welcome.researchStart" },
-  { id: "computer", icon: Monitor, title: "chat.welcome.computer", hint: "chat.welcome.computerHint", start: "chat.welcome.computerStart" },
-  { id: "catchUp", icon: Mail, title: "chat.welcome.catchUp", hint: "chat.welcome.catchUpHint", start: "chat.welcome.catchUpStart" },
-  { id: "automate", icon: CalendarClock, title: "chat.welcome.automate", hint: "chat.welcome.automateHint", start: "chat.welcome.automateStart" },
+  { id: "research", icon: Search, svgSrc: "/office-check.svg", title: "chat.welcome.research", hint: "chat.welcome.researchHint", start: "chat.welcome.researchStart" },
+  { id: "catchUp", icon: Mail, svgSrc: "/office-report.svg", title: "chat.welcome.catchUp", hint: "chat.welcome.catchUpHint", start: "chat.welcome.catchUpStart" },
+  { id: "automate", icon: CalendarClock, svgSrc: "/office-folder.svg", title: "chat.welcome.automate", hint: "chat.welcome.automateHint", start: "chat.welcome.automateStart" },
+  { id: "computer", icon: Monitor, svgSrc: "/office-browser.svg", title: "chat.welcome.computer", hint: "chat.welcome.computerHint", start: "chat.welcome.computerStart" },
 ];
 const startText = (starter: Starter) => `${t(starter.start)} `;
 
 /** Ways to begin, under the message box. A card only writes the start of a request there, for the person to finish
  * and send. The computer card is offered where the bot has a computer to work on. */
 export function ChatWelcomeStarters({ bot, place }: { bot: Bot; place: EffectivePlace }) {
-  const computer = !isPlaceId(bot.id) && (place === "auto" || isComputerPlace(place));
+  const computer = QF_PRODUCT_MODE || (!isPlaceId(bot.id) && (place === "auto" || isComputerPlace(place)));
   const start = (event: MouseEvent<HTMLButtonElement>, starter: Starter) => {
     const field = event.currentTarget.closest("main")?.querySelector<HTMLTextAreaElement>('[data-tour="composer"] textarea');
     startComposerDraft(`bot:${bot.id}:${bot.threadId}`, startText(starter), STARTERS.map(startText));
@@ -88,15 +113,17 @@ export function ChatWelcomeStarters({ bot, place }: { bot: Bot; place: Effective
   };
   return (
     <div data-chat-welcome-starters className="@container px-4">
-      <ul aria-label={t("chat.welcome.starters")} className="grid grid-cols-1 gap-2 @md:grid-cols-2">
+      <ul aria-label={t("chat.welcome.starters")} className="grid grid-cols-1 gap-2.5 @md:grid-cols-2">
         {STARTERS.filter((starter) => computer || starter.id !== "computer").map((starter) => (
           <li key={starter.id} className="contents">
             <button type="button" data-starter={starter.id} onClick={(event) => start(event, starter)}
               className="group/starter flex min-w-0 items-center gap-3 rounded-xl bg-ink/[0.04] px-3.5 py-2.5 text-start hover:bg-ink/[0.07]">
-              <starter.icon size={16} aria-hidden="true" className="shrink-0 text-ink-tertiary" />
+              {QF_PRODUCT_MODE
+                ? <img src={starter.svgSrc} alt="" data-starter-icon="" className="size-[34px] shrink-0 rounded-lg" />
+                : <starter.icon size={16} aria-hidden="true" className="shrink-0 text-ink-tertiary" />}
               <span className="min-w-0">
-                <span className="block truncate text-[14px] font-medium text-ink-secondary group-hover/starter:text-ink">{t(starter.title)}</span>
-                <span className="block truncate text-[12px] text-ink-tertiary">{t(starter.hint)}</span>
+                <span className="block truncate text-[14px] font-medium text-ink group-hover/starter:text-accent-text">{t(starter.title)}</span>
+                <span className="mt-0.5 line-clamp-2 text-[12px] leading-[17px] text-ink-tertiary">{t(starter.hint)}</span>
               </span>
             </button>
           </li>

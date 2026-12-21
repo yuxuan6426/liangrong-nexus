@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { ChevronLeft, Loader2, Menu } from "lucide-react";
+import { ChevronLeft, Loader2, Menu, PanelLeftOpen } from "lucide-react";
 import { CLOUD_LINK_SETTINGS, openBot, StoreProvider } from "@/state/store";
 import { useStoreRef } from "@/state/store-ref";
 import { sameFields, useStoreSelector } from "@/state/store-select";
@@ -79,7 +79,8 @@ import { cloudFirstRun, cloudWelcomeVisible, useCloudWelcome } from "@/lib/cloud
 import { engineReady } from "@/components/EngineLibrary";
 import { CommandPalette } from "@/components/CommandPalette";
 import { t } from "@/lib/i18n";
-import { botCycleStep, isFocusComposerShortcut, shouldOpenKeyboardShortcuts } from "@/lib/keyboard-shortcuts";
+import { botCycleStep, isFocusComposerShortcut, isSidebarToggle, shouldOpenKeyboardShortcuts } from "@/lib/keyboard-shortcuts";
+import { toggleSidebarHidden, useSidebarHidden } from "@/lib/sidebar-preferences";
 import { isStartFreshShortcut, startFreshRefusal } from "@/lib/start-fresh";
 import { useThreadCycleKeys } from "@/components/thread-cycle";
 import { usePanelKeys } from "@/hooks/use-panel-keys";
@@ -271,6 +272,20 @@ function Shell({ viewer }: { viewer: WelcomeViewer | null }) {
   // Open beside a panel below 1280, the sidebar keeps to 280 so the chat keeps its 440; Simple's bot panel never moves it.
   const sidebarBesidePanel = anySidePanel(panelsMovingSidebar(sidePanels)) && !sidebarAndPanelFit;
   const notificationTray = notificationFeed && !calendarFocus;
+
+  const sidebarHidden = useSidebarHidden();
+  useEffect(() => {
+    if (calendarFocus) return;
+    const onToggleSidebar = (event: KeyboardEvent) => {
+      if (!isSidebarToggle(event)) return;
+      const target = event.target;
+      if (target instanceof HTMLElement && target.isContentEditable) return;
+      event.preventDefault();
+      toggleSidebarHidden();
+    };
+    window.addEventListener("keydown", onToggleSidebar);
+    return () => window.removeEventListener("keydown", onToggleSidebar);
+  }, [calendarFocus]);
 
   // Only engines truly absent, never status checks that could not finish on a busy machine (onboarding.ts).
   const noEngines = noEnginesDue({ connected, instances });
@@ -503,12 +518,24 @@ function Shell({ viewer }: { viewer: WelcomeViewer | null }) {
       {/* A framed window: the sidebar sits on the frame with the top bar and the rail, one field in one colour, and the
           chat or page sits in a rounded card beside it. The sidebar and the frame share a colour, so a card around the
           sidebar too would round corners nobody can see. The card runs to the window's right and bottom edges. */}
-      {!calendarFocus && <Sidebar
+      {!calendarFocus && !sidebarHidden && <Sidebar
         collapseToIcons={collapseSidebar}
         besidePanel={sidebarBesidePanel}
         open={drawerOpen}
         onClose={closeDrawer}
       />}
+      {!calendarFocus && sidebarHidden && (
+        <button
+          type="button"
+          data-sidebar-expand=""
+          onClick={toggleSidebarHidden}
+          aria-label="展开侧栏 (Ctrl+B)"
+          title="展开侧栏 (Ctrl+B)"
+          className="absolute left-3 top-2.5 z-30 hidden md:flex size-8 items-center justify-center rounded-lg border border-hairline/70 bg-card/90 text-ink-secondary shadow-2xs backdrop-blur-xs transition-colors hover:bg-raised hover:text-ink"
+        >
+          <PanelLeftOpen size={16} aria-hidden="true" />
+        </button>
+      )}
       <div data-window-card={framed ? "" : undefined} data-chat-card={framed && !advanced ? "" : undefined}
         data-look={framed ? "window" : undefined} className={framed ? "relative flex min-w-0 flex-1 flex-col overflow-hidden rounded-t-[12px] rounded-bl-[12px] bg-app" : "contents"}>
       {framed && strips}

@@ -130,7 +130,7 @@ export function SidebarFooter({ density, simple = false, owner = null, archived,
             <img src="/app-icon.svg" alt="" width={22} height={22} className="size-[22px] shrink-0 rounded-md" />
             <div className="min-w-0">
               <div className="truncate text-[13px] font-medium leading-4 text-ink">{QF_BRAND_NAME}</div>
-              <div className="truncate text-[11px] leading-4 text-ink-tertiary">v{QF_VERSION_LABEL}</div>
+              <div className="truncate text-[11px] leading-4 text-ink-tertiary">量子金融决策工作台 · v2.3.0</div>
             </div>
           </div>
           <button

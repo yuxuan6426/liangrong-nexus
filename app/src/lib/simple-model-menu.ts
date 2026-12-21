@@ -8,6 +8,7 @@ import { favoriteKey, favoriteModels, favoritesFirst, splitFavorites } from "./f
 import { localModelDetail } from "./local-model";
 import { displayModelLabel, shortModelLabel } from "./model-friendly";
 import { choiceIsSelected, modelChoices, takesTypedModels, type ModelChoice } from "./model-choices";
+import { isQfAllowedInstance, QF_PRODUCT_MODE } from "./qf-product";
 
 export type ModelOption = InstanceInfo["models"]["options"][number];
 
@@ -130,6 +131,7 @@ export function variantSuffix(instance: InstanceInfo | undefined, model: string,
 }
 
 export function modelName(instance: InstanceInfo | undefined, model: string, variant?: string): string {
+  if (QF_PRODUCT_MODE && (!instance || !isQfAllowedInstance(instance))) return "未配置模型";
   const option = instance?.models.options.find((candidate) => candidate.id === model);
   if (!instance || !option) return model;
   return displayModelLabel(modelOptionLabel(option), providerName(instance), option.custom) + variantSuffix(instance, model, variant);

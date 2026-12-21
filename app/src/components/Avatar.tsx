@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from "react";
 import { cn } from "@/lib/cn";
+import { QF_PRODUCT_MODE } from "@/lib/qf-product";
 import { avatarMarks, type AvatarKind } from "@/lib/avatar-marks";
 import { CHROME_EYES, CHROME_GRADIENT, MAUS_COLORS, type MausColor, type MausMotion, type MausState } from "@/lib/mascot";
 import { CursorAvatar, type CursorAvatarHandle } from "./CursorAvatar";
@@ -253,12 +254,42 @@ export function resolveBotAvatarOutcome(params: {
   return "flatImage";
 }
 
+function resolveQfRoleAvatar(name?: string): string {
+  const n = (name ?? "").trim();
+  if (/统筹|chief/i.test(n)) return "/qf-role-chief.svg";
+  if (/风控|risk/i.test(n)) return "/qf-role-risk.svg";
+  if (/编译|量子|quantum/i.test(n)) return "/qf-role-quantum.svg";
+  if (/审计|复现|audit/i.test(n)) return "/qf-role-audit.svg";
+  return "/qf-role-default.svg";
+}
+
 export function BotAvatar({ bot, size = 44, label, readable = false, ...mascotProps }: BotAvatarProps) {
   const profile = botAvatarProfile(bot);
   const festival = useFestivalDress();
   const [imageFailed, setImageFailed] = useState(false);
 
   useEffect(() => setImageFailed(false), [profile.avatarUrl]);
+
+  if (QF_PRODUCT_MODE && (!profile.avatarUrl || imageFailed)) {
+    const src = resolveQfRoleAvatar(bot.name);
+    return (
+      <span
+        {...avatarMarks("bot", "picture")}
+        data-bot-state={mascotProps.state ?? "idle"}
+        className="relative inline-flex shrink-0 items-center justify-center overflow-hidden"
+        style={{ width: size, height: size, borderRadius: Math.max(6, Math.round(size * 0.275)) }}
+      >
+        <img
+          src={src}
+          alt={label ?? (bot.name ? t("avatar.alt", { name: bot.name }) : t("avatar.altFallback"))}
+          width={size}
+          height={size}
+          draggable={false}
+          className="office-avatar block size-full max-w-none object-contain"
+        />
+      </span>
+    );
+  }
 
   const outcome = resolveBotAvatarOutcome({
     avatarCrop: profile.avatarCrop,

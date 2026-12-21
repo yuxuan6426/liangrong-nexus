@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="bg-quantum" x1="3" y1="3" x2="37" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#155EEF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#bg-quantum)"/>
+  <rect x="2.6" y="2.6" width="34.8" height="34.8" rx="10.4" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M8.5 14.5H31.5M8.5 25.5H31.5" stroke="#E0F2FE" stroke-opacity="0.78" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="12.5" y="10.5" width="8" height="8" rx="2.2" fill="#FFFFFF"/>
+  <path d="M16.5 12.6V16.4M14.6 14.5H18.4" stroke="#155EEF" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M25.5 14.5V25.5" stroke="#67E8F9" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="25.5" cy="14.5" r="2.5" fill="#67E8F9"/>
+  <circle cx="25.5" cy="25.5" r="4" fill="#0F3B96" stroke="#FFFFFF" stroke-width="1.8"/>
+  <path d="M25.5 23.4V27.6M23.4 25.5H27.6" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

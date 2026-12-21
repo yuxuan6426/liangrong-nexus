@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "asc-bot-forge.brand-receipt.v1",
+  "slug": "liangrong-nexus",
+  "name": "量融智枢",
+  "archetype": "swiss-grid",
+  "colorMode": "light",
+  "port": 8799,
+  "rasterized": false,
+  "contrast": {
+    "ok": true,
+    "results": [
+      {
+        "name": "ink-on-app",
+        "fg": "#0f172a",
+        "bg": "#ffffff",
+        "min": 4.5,
+        "ratio": 17.85,
+        "pass": true
+      },
+      {
+        "name": "ink-on-card",
+        "fg": "#0f172a",
+        "bg": "#ffffff",
+        "min": 4.5,
+        "ratio": 17.85,
+        "pass": true
+      },
+      {
+        "name": "ink-on-panel",
+        "fg": "#0f172a",
+        "bg": "#f5f8fe",
+        "min": 4.5,
+        "ratio": 16.78,
+        "pass": true
+      },
+      {
+        "name": "secondary-on-app",
+        "fg": "#334155",
+        "bg": "#ffffff",
+        "min": 3.5,
+        "ratio": 10.35,
+        "pass": true
+      },
+      {
+        "name": "send-ink-on-send-bg",
+        "fg": "#ffffff",
+        "bg": "#155eef",
+        "min": 4.5,
+        "ratio": 5.41,
+        "pass": true
+      },
+      {
+        "name": "user-bubble-contrast",
+        "fg": "#0f172a",
+        "bg": "#ebf2ff",
+        "min": 4.5,
+        "ratio": 15.88,
+        "pass": true
+      }
+    ],
+    "failures": []
+  },
+  "updatedFiles": 16,
+  "files": [
+    {
+      "path": "src/styles.css",
+      "bytes": 207278,
+      "sha256": "c5f910c2927293765cc8d69b5e9de796e321125dde4a648a52a2bbbac47504ba"
+    },
+    {
+      "path": "index.html",
+      "bytes": 999,
+      "sha256": "d0da0ce15630768c2615056df23459305ef030fd556e0943c3f5dec6c674faab"
+    },
+    {
+      "path": "src/lib/skins.ts",
+      "bytes": 7107,
+      "sha256": "5eddbdf2778a932de6ed7ca552efc90ff8ffd97ca85b55fa7648d81d32c55ad2"
+    },
+    {
+      "path": "src/lib/qf-product.ts",
+      "bytes": 653,
+      "sha256": "5281f3c55b9f8f315b7caa402e316f1adfb02420d59ebcbe9df338af14ca56a6"
+    },
+    {
+      "path": "src/components/SidebarFooter.tsx",
+      "bytes": 8180,
+      "sha256": "aafc8471d3d34a2c375aa5ef490452a05045817d50d367425f56eec63a73f572"
+    },
+    {
+      "path": "src/locales/zh.json",
+      "bytes": 1004811,
+      "sha256": "dbbab6562b99f8934cda8aca879b7b4bc550317dcc3acd918e023ae3bd3979c7"
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "bytes": 465,
+      "sha256": "0643a87650f46fd058904fbc8ca9be83b9c3e4045c11e8bb94293ba3e3e2aadb"
+    },
+    {
+      "path": "server/qf-browser-policy.ts",
+      "bytes": 4085,
+      "sha256": "2fb90f6419274cbec820ac3b3a9611ab0b043576fdc2f3b73afb5e3a0c2a0375"
+    },
+    {
+      "path": "electron/startup-screen.mjs",
+      "bytes": 7290,
+      "sha256": "c61393676c2ba0ed8171d70c75e1879b8867d2a8773a585818edaebe5e2ff388"
+    },
+    {
+      "path": "public/office-mark.png",
+      "bytes": 368340,
+      "sha256": "8b7a6e8810bce59e651d5b5da17df16c3e1a704b543841852fe02ab0071aa3fb"
+    },
+    {
+      "path": "src/components/ChatWelcome.tsx",
+      "bytes": 8678,
+      "sha256": "d506edbc69b12e6ab0bc19786fe60f2158fc36490b32ca7aa6b06ffe2be668d8"
+    },
+    {
+      "path": "public/office-check.svg",
+      "bytes": 642,
+      "sha256": "761c65ae1a6ca9643c1bf14b726e632fe79a9863fd941a04d11605c514d38ded"
+    },
+    {
+      "path": "public/office-report.svg",
+      "bytes": 774,
+      "sha256": "e7cc8a0a7c40c37049c016182bb82c18d902c98874d8b63cbe2464e69ca23f84"
+    },
+    {
+      "path": "public/office-folder.svg",
+      "bytes": 492,
+      "sha256": "3c2713e763d4a919795af88c09b35a3548bd252a1b4b755f4e88936c1ed5e653"
+    },
+    {
+      "path": "public/office-browser.svg",
+      "bytes": 598,
+      "sha256": "794274870b825ae577c5d0100580bdf36554c862caff4cea37b2d0f0aba7b35b"
+    },
+    {
+      "path": "public/office-window.svg",
+      "bytes": 129289,
+      "sha256": "a8e8a8dc2e05574402056bbfbf3f00ee53911f829030d36c1c0e5e1827d4dc30"
+    }
+  ]
+}
