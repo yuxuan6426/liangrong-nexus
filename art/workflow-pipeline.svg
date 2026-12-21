@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="量融智枢四角色协同与端到端链路图">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F9FF" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EEF3FF" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B6BF5" />
+      <stop offset="100%" stop-color="#224CD8" />
+    </linearGradient>
+    <linearGradient id="hubGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2B5AED" />
+      <stop offset="100%" stop-color="#4F7DF8" />
+    </linearGradient>
+    <filter id="cardShadow" x="-8%" y="-10%" width="116%" height="128%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2B5AED" flood-opacity="0.10" />
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2B5AED" />
+    </marker>
+    <marker id="arrowSoft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7CA0F8" />
+    </marker>
+  </defs>
+
+  <!-- Background Frame -->
+  <rect x="2" y="2" width="1196" height="306" rx="18" fill="url(#bgGrad)" stroke="#DCE6FB" stroke-width="1.5" />
+
+  <!-- Top Orchestrator Pill -->
+  <g filter="url(#cardShadow)">
+    <rect x="330" y="26" width="540" height="52" rx="26" fill="url(#hubGrad)" />
+    <text x="600" y="50" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="16" font-weight="600">
+      量融统筹官 · 多专家协同调度与决策纪要中枢
+    </text>
+    <text x="600" y="68" text-anchor="middle" fill="#DCE8FF" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12">
+      自然语言任务编排 · 标准化数据契约串联 · 全过程自动留痕
+    </text>
+  </g>
+
+  <!-- Orchestrator dashed supervision arrows down to stages 2, 3, 5 -->
+  <path d="M 450 78 L 450 112 L 352 112 L 352 138" fill="none" stroke="#7CA0F8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrowSoft)" />
+  <path d="M 600 78 L 600 138" fill="none" stroke="#7CA0F8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrowSoft)" />
+  <path d="M 750 78 L 750 112 L 1068 112 L 1068 138" fill="none" stroke="#7CA0F8" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrowSoft)" />
+
+  <!-- Stage 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="36" y="144" width="194" height="126" rx="14" fill="#FFFFFF" stroke="#D9E4FA" stroke-width="1.4" />
+    <rect x="52" y="160" width="56" height="22" rx="11" fill="#EEF3FF" />
+    <text x="80" y="175" text-anchor="middle" fill="#2B5AED" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="11.5" font-weight="600">STEP 01</text>
+    <text x="52" y="205" fill="#171717" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="16" font-weight="600">金融面板输入</text>
+    <text x="52" y="229" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">防前视决策时钟校验</text>
+    <text x="52" y="249" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">收缩协方差与收益特征</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <line x1="230" y1="207" x2="256" y2="207" stroke="#2B5AED" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+  <!-- Stage 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="262" y="144" width="204" height="126" rx="14" fill="#FFFFFF" stroke="#D9E4FA" stroke-width="1.4" />
+    <rect x="278" y="160" width="84" height="22" rx="11" fill="#EEF3FF" />
+    <text x="320" y="175" text-anchor="middle" fill="#2B5AED" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="11.5" font-weight="600">量化风控师</text>
+    <text x="278" y="205" fill="#171717" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="16" font-weight="600">风险图与数学桥</text>
+    <text x="278" y="229" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">有向风险溢出网络建模</text>
+    <text x="278" y="249" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">对称 QUBO ↔ Ising 恒等</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <line x1="466" y1="207" x2="492" y2="207" stroke="#2B5AED" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+  <!-- Stage 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="498" y="144" width="204" height="126" rx="14" fill="#FFFFFF" stroke="#D9E4FA" stroke-width="1.4" />
+    <rect x="514" y="160" width="96" height="22" rx="11" fill="#EEF3FF" />
+    <text x="562" y="175" text-anchor="middle" fill="#2B5AED" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="11.5" font-weight="600">量子编译专家</text>
+    <text x="514" y="205" fill="#171717" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="16" font-weight="600">拓扑感知编译</text>
+    <text x="514" y="229" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">固定基数 XY-QAOA 求解</text>
+    <text x="514" y="249" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">零 SWAP 映射与 QCIS</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <line x1="702" y1="207" x2="728" y2="207" stroke="#2B5AED" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+  <!-- Stage 4 (Highlighted Tianyan Cloud) -->
+  <g filter="url(#cardShadow)">
+    <rect x="734" y="144" width="200" height="126" rx="14" fill="url(#blueGrad)" />
+    <rect x="750" y="160" width="92" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.18" />
+    <text x="796" y="175" text-anchor="middle" fill="#FFFFFF" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="11.5" font-weight="600">天衍量子云</text>
+    <text x="750" y="205" fill="#FFFFFF" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="16" font-weight="600">超导真机执行</text>
+    <text x="750" y="229" fill="#DCE8FF" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">天衍-287 芯片密钥直连</text>
+    <text x="750" y="249" fill="#DCE8FF" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">真机与云端配对采样回执</text>
+  </g>
+
+  <!-- Arrow 4->5 -->
+  <line x1="934" y1="207" x2="960" y2="207" stroke="#2B5AED" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+  <!-- Stage 5 -->
+  <g filter="url(#cardShadow)">
+    <rect x="966" y="144" width="198" height="126" rx="14" fill="#FFFFFF" stroke="#D9E4FA" stroke-width="1.4" />
+    <rect x="982" y="160" width="84" height="22" rx="11" fill="#EEF3FF" />
+    <text x="1024" y="175" text-anchor="middle" fill="#2B5AED" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="11.5" font-weight="600">实验审计官</text>
+    <text x="982" y="205" fill="#171717" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="16" font-weight="600">回执统计审计</text>
+    <text x="982" y="229" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">计数守恒与 TVD 散度校验</text>
+    <text x="982" y="249" fill="#525B6C" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" font-size="12.5">Holm 多重显著性核验</text>
+  </g>
+</svg>

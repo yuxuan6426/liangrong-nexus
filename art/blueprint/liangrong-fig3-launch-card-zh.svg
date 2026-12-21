@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="量融智枢 v2.1.0 开源发布蓝图卡片">
+  <defs>
+    <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F1F5F9" stroke-width="0.9"/>
+    </pattern>
+    <marker id="arr-signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0.5 1.5 L 9.2 5 L 0.5 8.5 z" fill="#C2410C"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="630" fill="#FFFFFF"/>
+  <rect x="18" y="18" width="1164" height="594" fill="url(#swiss-grid)" stroke="#0F172A" stroke-width="1.6"/>
+
+  <!-- Top Bar -->
+  <text x="52" y="58" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#C2410C" letter-spacing="1">FIG. 03 // LIANGRONG NEXUS v2.1.0 OPEN-SOURCE RELEASE BLUEPRINT</text>
+  <rect x="962" y="38" width="186" height="28" fill="#0F172A"/>
+  <text x="1055" y="57" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#FFFFFF">GNU AGPL-3.0 PUBLIC</text>
+  <line x1="52" y1="78" x2="1148" y2="78" stroke="#0F172A" stroke-width="1.2"/>
+
+  <!-- Hero Title & Corner-Bracketed Core Claim -->
+  <text x="52" y="138" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#0F172A">量融智枢 · LiangRong Nexus</text>
+  <text x="52" y="174" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#334155">量子-经典混合组合优化引擎 · 天衍-287 真机回执审计库 · Web / 桌面双端一致多智能体工作台</text>
+
+  <!-- Pipeline Ribbon (5 clean Swiss Drafting Blocks) -->
+  <rect x="52" y="206" width="194" height="64" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="149" y="232" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">01 行情与风险图</text>
+  <text x="149" y="254" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#475569">Tushare · Ledoit-Wolf</text>
+
+  <rect x="278" y="206" width="194" height="64" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
+  <path d="M 272 220 L 272 200 L 292 200" fill="none" stroke="#C2410C" stroke-width="2.4"/>
+  <path d="M 458 200 L 478 200 L 478 220" fill="none" stroke="#C2410C" stroke-width="2.4"/>
+  <path d="M 272 256 L 272 276 L 292 276" fill="none" stroke="#C2410C" stroke-width="2.4"/>
+  <path d="M 458 276 L 478 276 L 478 256" fill="none" stroke="#C2410C" stroke-width="2.4"/>
+  <text x="375" y="232" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#C2410C">02 QUBO-Ising 桥</text>
+  <text x="375" y="254" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F172A">4.16e-17 · 12,516 态</text>
+
+  <rect x="504" y="206" width="194" height="64" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="601" y="232" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">03 XY-QAOA 编译</text>
+  <text x="601" y="254" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#475569">0-SWAP · QCIS 导出</text>
+
+  <rect x="730" y="206" width="194" height="64" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.4"/>
+  <text x="827" y="232" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#1E3A5F">04 天衍-287 审计</text>
+  <text x="827" y="254" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#1E3A5F">1,000 线路 · Holm 检验</text>
+
+  <rect x="956" y="206" width="192" height="64" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="1052" y="232" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">05 双端 MCP 工作台</text>
+  <text x="1052" y="254" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#475569">4 Agents · 9 MCP Tools</text>
+
+  <!-- 4 Hardcore Evidence KPI Cards -->
+  <rect x="52" y="308" width="256" height="148" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+  <rect x="52" y="308" width="256" height="24" fill="#0F172A"/>
+  <text x="66" y="324" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">EVIDENCE 01 // HARDWARE</text>
+  <text x="66" y="376" font-family="'JetBrains Mono', Consolas, monospace" font-size="34" font-weight="700" fill="#0F172A">1,000 条</text>
+  <text x="66" y="406" font-family="'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#1E3A5F">天衍-287 超导真机线路</text>
+  <text x="66" y="430" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#475569">1,024,000 shots · 999 cloud pairs</text>
+
+  <rect x="332" y="308" width="256" height="148" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.8"/>
+  <rect x="332" y="308" width="256" height="24" fill="#C2410C"/>
+  <text x="346" y="324" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">EVIDENCE 02 // IDENTITY</text>
+  <text x="346" y="376" font-family="'JetBrains Mono', Consolas, monospace" font-size="34" font-weight="700" fill="#C2410C">4.16e-17</text>
+  <text x="346" y="406" font-family="'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">QUBO-Ising 双精度恒等</text>
+  <text x="346" y="430" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#475569">60 cases · 12,516 exact states</text>
+
+  <rect x="612" y="308" width="256" height="148" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.4"/>
+  <rect x="612" y="308" width="256" height="24" fill="#1E3A5F"/>
+  <text x="626" y="324" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">EVIDENCE 03 // REPRO</text>
+  <text x="626" y="376" font-family="'JetBrains Mono', Consolas, monospace" font-size="34" font-weight="700" fill="#1E3A5F">8 / 8 PASS</text>
+  <text x="626" y="406" font-family="'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">零 Token 离线科学复现</text>
+  <text x="626" y="430" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#475569">6,098 SHA-256 files · local CPU</text>
+
+  <rect x="892" y="308" width="256" height="148" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+  <rect x="892" y="308" width="256" height="24" fill="#0F172A"/>
+  <text x="906" y="324" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">EVIDENCE 04 // WORKBENCH</text>
+  <text x="906" y="376" font-family="'JetBrains Mono', Consolas, monospace" font-size="34" font-weight="700" fill="#0F172A">100% 一致</text>
+  <text x="906" y="406" font-family="'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">Web 与 Windows 桌面双端</text>
+  <text x="906" y="430" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#475569">9 MCP tools · 13 LLM platforms</text>
+
+  <!-- Bottom Access Strip -->
+  <rect x="52" y="486" width="1096" height="92" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="74" y="514" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#C2410C">REPO   :</text>
+  <text x="150" y="514" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700" fill="#0F172A">https://github.com/yuxuan6426/liangrong-nexus</text>
+
+  <text x="74" y="540" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#1E3A5F">PAGES  :</text>
+  <text x="150" y="540" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700" fill="#0F172A">https://yuxuan6426.github.io/liangrong-nexus/</text>
+
+  <text x="74" y="564" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#475569">CLIENT :</text>
+  <text x="150" y="564" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#334155">QF-Bot-0.1.184-setup.exe (261.87 MB · Zero-Leak Audited · Windows 10/11)</text>
+
+  <rect x="884" y="502" width="244" height="60" fill="#0F172A"/>
+  <text x="1006" y="527" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">即刻克隆复现 · 零门槛体验</text>
+  <text x="1006" y="549" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#FDBA74">6+1 SKILL.MD · AGPL-3.0</text>
+
+  <!-- HIGHEST Z-ORDER ROUTING ARROWS -->
+  <g id="routing" stroke-linejoin="miter" stroke-linecap="square">
+    <path d="M 246 238 L 275 238" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+    <path d="M 472 238 L 501 238" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+    <path d="M 698 238 L 727 238" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+    <path d="M 924 238 L 953 238" fill="none" stroke="#C2410C" stroke-width="2" marker-end="url(#arr-signal)"/>
+  </g>
+</svg>
