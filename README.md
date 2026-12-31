@@ -103,12 +103,10 @@ Copy-Item .env.example .env
 
 启动器支持多场景部署：
 
-| 命令 | 用途 |
-|---|---|
-| `.\scripts\start-qf-web.ps1` | 本机免配对后台常驻并直开 `http://127.0.0.1:8799` |
-| `.\scripts\start-qf-web.ps1 -Lan` | 同 Wi-Fi 局域网协作与答辩演示（打印配对链接） |
-| `.\scripts\start-qf-web.ps1 -PublicUrl https://...` | 对接宝塔 / Nginx / Caddy / cloudflared 公网反代 |
-| `.\scripts\start-qf-web.ps1 -Status` / `-Stop` | 查看服务与 Python 引擎状态，或一键停止后台服务 |
+- **`.\scripts\start-qf-web.ps1`** — 本机免配对后台常驻并直开 `http://127.0.0.1:8799`
+- **`.\scripts\start-qf-web.ps1 -Lan`** — 同 Wi-Fi 局域网协作与答辩演示（打印配对链接）
+- **`.\scripts\start-qf-web.ps1 -PublicUrl https://...`** — 对接宝塔 / Nginx / Caddy / cloudflared 公网反代
+- **`.\scripts\start-qf-web.ps1 -Status` / `-Stop`** — 查看服务与 Python 引擎状态，或一键停止后台服务
 
 ### 方式 2：下载 Windows 独立桌面客户端（零环境安装）
 

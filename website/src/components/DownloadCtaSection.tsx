@@ -30,12 +30,12 @@ export function DownloadCtaSection() {
         {/* Horizontal 3-channel download bar (no modal) */}
         <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
           {/* Primary Channel: 天翼云盘 + inline copyable access code */}
-          <div className="inline-flex h-[48px] items-stretch overflow-hidden rounded-[8px] shadow-[0_10px_24px_-8px_rgba(43,90,237,0.48)]">
+          <div className="inline-flex max-w-full flex-wrap items-stretch overflow-hidden rounded-[8px] shadow-[0_10px_24px_-8px_rgba(43,90,237,0.48)] sm:h-[48px] sm:flex-nowrap">
             <a
               href={DOWNLOAD_CONFIG.downloadUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex cursor-pointer items-center gap-2 bg-[#2B5AED] px-6 text-[15px] font-medium text-white transition-colors hover:bg-[#1F4CE0]"
+              className="inline-flex min-h-[46px] flex-1 cursor-pointer items-center justify-center gap-2 bg-[#2B5AED] px-5 text-[15px] font-medium text-white transition-colors hover:bg-[#1F4CE0] sm:flex-none sm:px-6"
             >
               <CloudDownload className="size-4 shrink-0" />
               <span>天翼云盘下载</span>
@@ -44,7 +44,7 @@ export function DownloadCtaSection() {
               type="button"
               onClick={handleCopyCode}
               title="点击复制天翼云盘访问码"
-              className={`inline-flex cursor-pointer items-center gap-1.5 border-l px-4 font-mono text-[13.5px] font-medium transition-colors ${
+              className={`inline-flex min-h-[46px] cursor-pointer items-center justify-center gap-1.5 border-l px-4 font-mono text-[13.5px] font-medium transition-colors ${
                 copied
                   ? "border-emerald-400/40 bg-emerald-600 text-white"
                   : "border-white/20 bg-[#1E47CC] text-white/95 hover:bg-[#193DB3]"

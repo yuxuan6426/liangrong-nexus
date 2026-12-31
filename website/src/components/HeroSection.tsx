@@ -39,9 +39,9 @@ export function HeroSection() {
       {/* Main 640px Hero Banner matching mixin.zdxlz.com */}
       <div className="mx-hero-bg relative overflow-hidden">
         <div className="mx-container relative flex min-h-[580px] flex-col justify-center px-4 pb-16 pt-14 sm:px-6 lg:min-h-[640px] lg:py-0 xl:px-0">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             {/* Left ~50% copy + pill CTAs */}
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <p className="text-[17px] leading-7 text-[#171717] sm:text-[18px]">
                 {slide.eyebrowPrefix}
                 <span className="font-semibold text-[#2B5AED]">{slide.eyebrowHighlight}</span>
@@ -112,7 +112,7 @@ export function HeroSection() {
             </div>
 
             {/* Right ~50% floating 3D blue-white tech visual */}
-            <div className="flex items-center justify-center lg:col-span-6 lg:justify-end">
+            <div className="flex min-w-0 items-center justify-center lg:col-span-6 lg:justify-end">
               <img
                 key={slide.id}
                 src={slide.image}

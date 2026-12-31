@@ -84,9 +84,9 @@ export function ScenariosSection() {
         </div>
 
         {/* Asymmetric interlocking bento grid modeled on mixin.zdxlz.com 多场景触达 */}
-        <div className="grid gap-5 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
           {/* Column 1: Tall + Short */}
-          <div className="flex flex-col gap-5">
+          <div className="flex min-w-0 flex-col gap-5">
             <BentoCard card={portfolio} className="h-[340px]" />
             <BentoCard card={risk} className="h-[220px]" />
           </div>

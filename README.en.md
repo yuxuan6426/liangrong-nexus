@@ -103,12 +103,10 @@ Copy-Item .env.example .env
 
 Web launcher modes:
 
-| Command | Purpose |
-|---|---|
-| `.\scripts\start-qf-web.ps1` | Background local daemon opening `http://127.0.0.1:8799` |
-| `.\scripts\start-qf-web.ps1 -Lan` | Wi-Fi LAN pairing link for teammates & live demos |
-| `.\scripts\start-qf-web.ps1 -PublicUrl https://...` | Reverse-proxy mode for Nginx / Caddy / cloudflared |
-| `.\scripts\start-qf-web.ps1 -Status` / `-Stop` | Check live server & Python status or stop daemon |
+- **`.\scripts\start-qf-web.ps1`** — Background local daemon opening `http://127.0.0.1:8799`
+- **`.\scripts\start-qf-web.ps1 -Lan`** — Wi-Fi LAN pairing link for teammates & live demos
+- **`.\scripts\start-qf-web.ps1 -PublicUrl https://...`** — Reverse-proxy mode for Nginx / Caddy / cloudflared
+- **`.\scripts\start-qf-web.ps1 -Status` / `-Stop`** — Check live server & Python status or stop daemon
 
 ### Option 2: Standalone Windows Desktop Installer (Zero Environment Setup)
 

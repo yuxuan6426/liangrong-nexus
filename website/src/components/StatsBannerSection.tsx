@@ -24,7 +24,7 @@ export function StatsBannerSection() {
           </p>
         </div>
 
-        <div className="grid items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {STATS_ITEMS.map((item) => (
             <div
               key={item.label}

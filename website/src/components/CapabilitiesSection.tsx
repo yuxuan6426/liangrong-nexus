@@ -51,9 +51,9 @@ export function CapabilitiesSection() {
           </p>
         </div>
 
-        <div className="grid items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
+        <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Left vertical accordion aligned to stage height */}
-          <div className="flex flex-col justify-between gap-3 lg:col-span-4">
+          <div className="flex min-w-0 flex-col justify-between gap-3 lg:col-span-4">
             {CAPABILITY_TABS.map((tab) => {
               const isSelected = tab.id === active.id;
               return (
@@ -102,13 +102,13 @@ export function CapabilitiesSection() {
           </div>
 
           {/* Right locked 3:2 #EBF0FC showcase stage — zero layout shift across all 4 tabs */}
-          <div className="flex flex-col rounded-[16px] bg-[#EBF0FC] p-5 sm:p-6 lg:col-span-8">
-            <div className="mb-4 flex items-center justify-between gap-3">
-              <div className="flex min-w-0 items-center gap-2.5">
+          <div className="flex min-w-0 flex-col rounded-[16px] bg-[#EBF0FC] p-4 sm:p-6 lg:col-span-8">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2.5 sm:flex-nowrap sm:gap-3">
+              <div className="flex min-w-0 flex-wrap items-center gap-2 sm:flex-nowrap sm:gap-2.5">
                 <span className="shrink-0 rounded-full bg-white px-3 py-1 text-[12.5px] font-medium text-[#2B5AED] shadow-2xs">
                   {active.stageBadge}
                 </span>
-                <span className="truncate text-[14px] text-[#404040]">{active.stageCaption}</span>
+                <span className="text-[13.5px] leading-snug text-[#404040] sm:text-[14px]">{active.stageCaption}</span>
               </div>
               <button
                 type="button"
